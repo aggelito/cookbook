@@ -27,6 +27,7 @@ const recipeTag = z.enum([
   'Soppa',
   'Svenskt',
   'Thailändskt',
+  'Tillbehör',
   'Vardagsmat',
   'Vietnamesiskt',
   'Vilt',
