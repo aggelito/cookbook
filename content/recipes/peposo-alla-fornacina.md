@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-11-29T16:04:25+01:00"
-updated: "2026-11-29T16:04:25+01:00"
+updated: "2026-11-29T16:11:08+01:00"
 
 title: Peposo alla fornacina
 basePortions: 4
@@ -12,56 +12,92 @@ tags:
 rating: 0
 description: >-
   Toskanskt peposo från Impruneta. Nötlägg täckt av Chianti och mycket
-  svartpeppar. Ingen lök, ingen tomat och ingen olja. Köttet ska bli så
-  mört att det kan bredas på rostat bröd. 4 port, ungefär 3 timmar.
-ingredients:
-  - name: Nötlägg, urbenad
-    amount: 800
-    unit: g
-  - name: Chianti, eller annat mustigt rött
-    amount: 7
-    unit: dl
-  - name: Svartpeppar, grovkrossad
-    amount: 1
-    unit: msk
-  - name: Salt
-    amount: 1
-    unit: tsk
-  - name: Bröd, gärna osaltat
-    amount: 4
-    unit: st
-steps:
-  - title: Skär köttet
-    description: >-
-      Skär nötlägget i valnötsstora bitar. Behåll fettet. Klappa bitarna
-      torra. Använd en trång, tung gryta, helst av lera, så att vinet
-      räcker till att täcka.
-  - title: Bryn i eget fett
-    description: >-
-      Bryn köttet i grytan på medelvärme tills det fått färg. Ingen olja.
-      Rör så att det inte bränns fast.
-  - title: Täck med vin och peppar
-    description: >-
-      Häll på vinet så att det täcker köttet ordentligt. Rör i pepparn
-      och saltet. Pepparn ska kännas. Det är den som namnet kommer av.
-      Ingen tomat och ingen lök. Några hela vitlöksklyftor är en vanlig
-      tillsats, men de hör inte till den strikta listan.
-  - title: Sjud knappt
-    description: >-
-      Sjud på lägsta värme med flamskydd, eller i ugn på 150 °C med lock,
-      i ungefär 3 timmar. Ytan ska knappt röra sig. Skvätta i mer av
-      samma vin om det torrkokar, inte vatten. Fortsätt tills köttet
-      faller sönder och såsen är tjock och krämig. Segt kött är inte
-      klart, även om klockan säger tre timmar.
-  - title: Servera
-    description: >-
-      Smaka av med salt. Rosta brödet och bred eller lägg köttet på det.
-      Såsen ska klä bitarna, inte vara en tunn spad.
+  svartpeppar. Ingen lök, ingen tomat och ingen olja. Vitlök och
+  potatismos är valfria. 4 port, ungefär 3 timmar.
+ingredientGroups:
+  - groupName: Peposo
+    ingredients:
+      - name: Nötlägg, urbenad
+        amount: 800
+        unit: g
+      - name: Chianti, eller annat mustigt rött
+        amount: 7
+        unit: dl
+      - name: Svartpeppar, grovkrossad
+        amount: 1
+        unit: msk
+      - name: Salt, till köttet
+        amount: 1
+        unit: tsk
+      - name: Vitlök, valfritt
+        amount: 10
+        unit: klyfta
+      - name: Bröd, gärna osaltat
+        amount: 4
+        unit: st
+  - groupName: Potatismos, valfritt
+    ingredients:
+      - name: Potatis, mjölig
+        amount: 800
+        unit: g
+      - name: Smör
+        amount: 50
+        unit: g
+      - name: Mjölk
+        amount: 1.5
+        unit: dl
+      - name: Salt, till moset
+        amount: 1
+        unit: tsk
+stepGroups:
+  - groupName: Peposo
+    steps:
+      - title: Skär köttet
+        description: >-
+          Skär nötlägget i valnötsstora bitar. Behåll fettet. Klappa
+          bitarna torra. Använd en trång, tung gryta, helst av lera, så
+          att vinet räcker till att täcka.
+      - title: Bryn i eget fett
+        description: >-
+          Bryn köttet i grytan på medelvärme tills det fått färg. Ingen
+          olja. Rör så att det inte bränns fast.
+      - title: Täck med vin och peppar
+        description: >-
+          Häll på vinet så att det täcker köttet ordentligt. Rör i
+          pepparn och saltet till köttet. Pepparn ska kännas. Det är den
+          som namnet kommer av. Ingen tomat och ingen lök. Vill du ha
+          vitlök, lägg i klyftorna hela. Hoppa över raden om du vill ha
+          den strikta varianten.
+      - title: Sjud knappt
+        description: >-
+          Sjud på lägsta värme med flamskydd, eller i ugn på 150 °C med
+          lock, i ungefär 3 timmar. Ytan ska knappt röra sig. Skvätta i
+          mer av samma vin om det torrkokar, inte vatten. Fortsätt tills
+          köttet faller sönder och såsen är tjock och krämig. Segt kött
+          är inte klart, även om klockan säger tre timmar.
+  - groupName: Potatismos, valfritt
+    steps:
+      - title: Koka potatisen
+        description: >-
+          Skala potatisen och koka den mjuk i saltat vatten. Häll av
+          ordentligt.
+      - title: Mosa
+        description: >-
+          Mosa potatisen med smöret och den varma mjölken. Salta med
+          saltet till moset och smaka av. Moset ska vara mjukt, inte
+          löst. Gör det medan köttet sjuder färdigt.
+  - groupName: Servering
+    steps:
+      - title: Servera
+        description: >-
+          Smaka av köttet med salt. Rosta brödet och bred köttet på det,
+          eller lägg det bredvid moset. Såsen ska klä bitarna, inte vara
+          en tunn spad. Moset är en sidorätt, inte en del av grytan.
 dietaryInfo:
   vegetarian: false
   vegan: false
   glutenFree: false
-  dairyFree: true
+  dairyFree: false
   nutFree: true
   lowCarb: false
 ---
