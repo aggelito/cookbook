@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-11-29T16:04:25+01:00"
-updated: "2026-11-29T18:12:02+01:00"
+updated: "2026-11-29T19:09:19+01:00"
 
 title: Peposo alla fornacina
 basePortions: 4
@@ -68,11 +68,12 @@ stepGroups:
           som namnet kommer av. Lägg i vitlöken hel om du använder den.
       - title: Sjud knappt
         description: >-
-          Sjud på lägsta värme med flamskydd, eller i ugn på 150 °C med
-          lock, i ungefär 3 timmar. Ytan ska knappt röra sig. Skvätta i
-          mer av samma vin om det torrkokar. Fortsätt tills
-          köttet faller sönder och såsen är tjock och krämig. Segt kött
-          är inte klart, även om klockan säger tre timmar.
+          Sjud på lägsta värme med flamskydd i ungefär 3 timmar. I ugn,
+          börja på 120 °C med lock. Gjutjärn håller värmen, så sänk till
+          110 °C om det kokar. Ytan ska knappt röra sig. Skvätta i mer
+          av samma vin om det torrkokar. Fortsätt tills köttet faller
+          sönder och såsen är tjock och krämig. Segt kött är inte klart,
+          även om klockan säger tre timmar.
   - groupName: Potatismos, valfritt
     steps:
       - title: Koka potatisen
