@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-11-29T16:04:25+01:00"
-updated: "2026-11-29T16:11:08+01:00"
+updated: "2026-11-29T18:12:02+01:00"
 
 title: Peposo alla fornacina
 basePortions: 4
@@ -12,8 +12,8 @@ tags:
 rating: 0
 description: >-
   Toskanskt peposo från Impruneta. Nötlägg täckt av Chianti och mycket
-  svartpeppar. Ingen lök, ingen tomat och ingen olja. Vitlök och
-  potatismos är valfria. 4 port, ungefär 3 timmar.
+  svartpeppar. Vitlök och potatismos är valfria. 4 port, ungefär 3
+  timmar.
 ingredientGroups:
   - groupName: Peposo
     ingredients:
@@ -59,20 +59,18 @@ stepGroups:
           att vinet räcker till att täcka.
       - title: Bryn i eget fett
         description: >-
-          Bryn köttet i grytan på medelvärme tills det fått färg. Ingen
-          olja. Rör så att det inte bränns fast.
+          Bryn köttet i grytan på medelvärme tills det fått färg. Rör så
+          att det inte bränns fast.
       - title: Täck med vin och peppar
         description: >-
           Häll på vinet så att det täcker köttet ordentligt. Rör i
           pepparn och saltet till köttet. Pepparn ska kännas. Det är den
-          som namnet kommer av. Ingen tomat och ingen lök. Vill du ha
-          vitlök, lägg i klyftorna hela. Hoppa över raden om du vill ha
-          den strikta varianten.
+          som namnet kommer av. Lägg i vitlöken hel om du använder den.
       - title: Sjud knappt
         description: >-
           Sjud på lägsta värme med flamskydd, eller i ugn på 150 °C med
           lock, i ungefär 3 timmar. Ytan ska knappt röra sig. Skvätta i
-          mer av samma vin om det torrkokar, inte vatten. Fortsätt tills
+          mer av samma vin om det torrkokar. Fortsätt tills
           köttet faller sönder och såsen är tjock och krämig. Segt kött
           är inte klart, även om klockan säger tre timmar.
   - groupName: Potatismos, valfritt
@@ -91,8 +89,7 @@ stepGroups:
       - title: Servera
         description: >-
           Smaka av köttet med salt. Rosta brödet och bred köttet på det,
-          eller lägg det bredvid moset. Såsen ska klä bitarna, inte vara
-          en tunn spad. Moset är en sidorätt, inte en del av grytan.
+          eller lägg det bredvid moset. Såsen ska klä bitarna.
 dietaryInfo:
   vegetarian: false
   vegan: false
