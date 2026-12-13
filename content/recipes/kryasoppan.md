@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-05-07T19:20:00+02:00"
-updated: "2026-05-07T19:20:00+02:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: Kryasoppan
 basePortions: 4
@@ -90,15 +90,29 @@ ingredients:
     unit: dl
 steps:
   - title: Förberedelse
-    description: Skär kycklinglårfilén i strimlor. Tärna morötter, gul lök och selleri. Finhacka vitlöken. Strimla salladslöken och halvera körsbärstomaterna.
+    description: >-
+      Skär {{kycklinglarfile}} i strimlor. Tärna {{morotter}}, {{gul-lok}} och
+      {{selleristjalkar}}. Finhacka {{vitlok}}. Strimla {{salladslok}} och halvera
+      {{korsbarstomater}}.
   - title: Stek kyckling och grönsaker
-    description: Fräs kycklingstrimlorna i smör och rapsolja i en stor gryta tills de fått färg. Tillsätt morot, gul lök, selleri och vitlök. Fräs på medelvärme tills grönsakerna mjuknat utan att brännas.
+    description: >-
+      Fräs kycklingen i {{smor}} och {{rapsolja}} i en stor gryta tills den fått
+      färg. Tillsätt morötterna, löken, sellerin och vitlöken. Fräs på medelvärme
+      tills grönsakerna mjuknat utan att brännas.
   - title: Bygg buljongen
-    description: Rör ner tomatpurén och låt den fräsa med i en minut. Tillsätt timjan, oregano, rosmarin, japansk soja, salt, svartpeppar och chiliflakes. Häll på vattnet och smula ner svamp- och grönsaksbuljongtärningarna.
+    description: >-
+      Rör ner {{tomatpure}} och låt den fräsa med i en minut. Tillsätt {{timjan}},
+      {{oregano}}, {{rosmarin}}, {{japansk-soja}}, {{salt}}, {{svartpeppar}} och
+      {{chiliflakes}}. Häll på {{vatten}} och smula ner {{svampbuljongtarning}} och
+      {{gronsaksbuljongtarning}}.
   - title: Låt sjuda
     description: Låt soppan sjuda under lock i 20–30 minuter tills grönsakerna är mjuka och kycklingen börjar falla isär.
   - title: Pasta och avslutning
-    description: Tillsätt färsk tortellini de sista 3–5 minuterna, eller risoni enligt koktiden på förpackningen. Rör ner crème fraîche och pressa i citron efter smak. Smaka av och toppa med bladpersilja och riven parmesan.
+    description: >-
+      Tillsätt {{farsk-tortellini-eller-risoni}} de sista 3–5 minuterna, eller följ
+      koktiden på förpackningen om du valt risoni. Rör ner {{creme-fraiche}} och
+      pressa i {{citron}} efter smak. Smaka av och toppa med {{bladpersilja}} och
+      riven {{parmesan}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

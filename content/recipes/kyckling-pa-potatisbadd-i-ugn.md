@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-05-08T17:38:44+02:00"
-updated: "2026-05-08T17:38:44+02:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: Kyckling på potatisbädd i ugn
 basePortions: 4
@@ -76,17 +76,26 @@ stepGroups:
       - title: Sätt ugnen på
         description: Sätt ugnen på 225°C över- och undervärme.
       - title: Förbered potatisbädden
-        description: Skala potatisen och skiva den tunt. Skala löken och skiva den. Finhacka vitlöken.
+        description: >-
+          Skala {{potatisbadd-potatis}} och skiva den tunt. Skala {{potatisbadd-gul-lok}}
+          och skiva den. Finhacka {{potatisbadd-vitloksklyftor}}.
       - title: Lägg i formen
-        description: Lägg potatis, lök och vitlök i en stor ugnsform. Ringla över olivolja och krydda med timjan, salt och svartpeppar. Blanda runt.
+        description: >-
+          Lägg potatisen, löken och vitlöken i en stor ugnsform. Ringla över
+          {{potatisbadd-olivolja}} och krydda med {{potatisbadd-torkad-timjan}},
+          {{potatisbadd-salt}} och {{potatisbadd-svartpeppar}}. Blanda runt.
       - title: Förgrädda
         description: Förgrädda potatisbädden mitt i ugnen i 15–20 minuter så att potatisen får ett försprång.
   - groupName: Kyckling och sås
     steps:
       - title: Krydda kycklingen
-        description: Krydda kycklingfiléerna med paprikapulver, oregano, salt och svartpeppar.
+        description: >-
+          Krydda {{kyckling-kycklingfile}} med {{kyckling-paprikapulver}},
+          {{kyckling-torkad-oregano}}, {{kyckling-salt}} och {{kyckling-svartpeppar}}.
       - title: Blanda såsen
-        description: Rör ihop vispgrädde, crème fraiche, dijonsenap, salt och svartpeppar i en skål.
+        description: >-
+          Rör ihop {{sas-vispgradde}}, {{sas-creme-fraiche}}, {{sas-dijonsenap}},
+          {{sas-salt}} och {{sas-svartpeppar}}.
   - groupName: Gräddning
     steps:
       - title: Lägg ihop rätten

@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-02-22T11:35:56+01:00"
-updated: "2026-07-02T13:34:50+02:00"
+updated: "2026-12-13T16:40:00+01:00"
 
 title: Tonfiskpastasallad
 description: En enkel och krämig tonfiskpastasallad, perfekt för lunch, matlåda eller snabb middag.
@@ -63,23 +63,33 @@ stepGroups:
   - groupName: Tillagning
     steps:
       - title: Koka pastan
-        description: Koka pastan i rejält saltat vatten enligt anvisning.
+        description: >-
+          Koka {{bas-pasta-garna-fusilli-eller-penne}} i rejält saltat vatten enligt
+          anvisning.
       - title: Skölj och låt rinna av
         description: Skölj pastan kall och låt rinna av ordentligt.
       - title: Blanda såsen
-        description: Blanda majonnäs, dijonsenap och citronjuice i en stor skål.
+        description: >-
+          Blanda {{bas-majonnas}}, {{smaksattning-dijonsenap}} och
+          {{smaksattning-citronsaft-eller-lite-lag-fran-smorgasgurka}} i en stor skål.
       - title: Tillsätt ingredienser
-        description: Låt tonfisken rinna av. Hacka smörgåsgurka, rödlök, selleri och kapris och blanda ner.
+        description: >-
+          Låt {{bas-tonfisk-i-vatten-avrunnen}} rinna av. Hacka
+          {{bas-smorgasgurka-eller-pickles}}, {{bas-rodlok}},
+          {{smakforstarkare-stjalkselleri}} och {{smakforstarkare-kapris}} och blanda
+          ner.
       - title: Rör ner parmesan
-        description: Rör ner parmesan.
+        description: Rör ner {{smakforstarkare-finriven-parmesan}}.
       - title: Vänd ner pastan
         description: Vänd försiktigt ner pastan.
       - title: Smaka av
-        description: Smaka av med salt, peppar och ev. lite mer citron.
+        description: >-
+          Smaka av med {{smaksattning-salt}}, {{smaksattning-svartpeppar}} och
+          eventuellt mer citron.
       - title: Låt stå i kylen
         description: Låt gärna stå i kylen ca 30 minuter före servering.
       - title: Ringla över olivolja
-        description: Ringla över lite olivolja vid servering, om så önskas.
+        description: Ringla över {{bas-olivolja}} vid servering, om du vill.
 
 dietaryInfo:
   vegetarian: false

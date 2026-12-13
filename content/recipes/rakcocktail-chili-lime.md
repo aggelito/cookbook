@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-04-19T21:21:40+02:00"
-updated: "2026-04-19T21:21:40+02:00"
+updated: "2026-12-13T16:40:00+01:00"
 
 title: Räkcocktail med chili, lime och koriander
 basePortions: 4
@@ -62,15 +62,20 @@ stepGroups:
     steps:
       - title: Skala räkorna
         description: >
-          Skala räkorna om du köpt hela räkor. Lägg dem i en skål.
+          Skala {{rakblandning-handskalade-rakor}} om de fortfarande har skal. Lägg dem i en skål.
       - title: Hacka ingredienserna
         description: >
-          Kärna ur och finhacka chilin. Finhacka koriandern. Dela gurkan på längden, skrapa ur kärnhuset med en sked och tärna sedan gurkan smått. Finhacka rödlöken.
+          Kärna ur och finhacka {{rakblandning-rod-chilifrukt}}. Finhacka
+          {{rakblandning-farsk-koriander}}. Dela {{gronsaksbas-gurka}} på längden,
+          skrapa ur kärnhuset med en sked och tärna den sedan smått. Finhacka
+          {{gronsaksbas-rodlok}}.
   - groupName: Marinering
     steps:
       - title: Blanda marinaden
         description: >
-          Blanda chili, koriander, pressad juice från limen och olivolja i en skål. Smaka av med salt och peppar.
+          Blanda chilin, koriandern, saften från {{rakblandning-lime}} och
+          {{rakblandning-olivolja}}. Smaka av med {{rakblandning-salt}} och
+          {{rakblandning-svartpeppar}}.
       - title: Marinera räkorna
         description: >
           Vänd ner räkorna i marinaden och låt stå svalt i ca 10 minuter.
@@ -78,13 +83,15 @@ stepGroups:
     steps:
       - title: Förbered grönsakerna
         description: >
-          Tärna avokadon. Strimla eller plocka salladen.
+          Tärna {{gronsaksbas-avokado}}. Strimla eller plocka
+          {{gronsaksbas-plocksallad-eller-romansallad}}.
       - title: Lägg upp
         description: >
           Fördela salladen i botten av fyra glas eller skålar. Lägg på gurka, rödlök och avokado. Toppa med de marinerade räkorna och ringla över den kvarvarande marinaden.
       - title: Servera
         description: >
-          Servera direkt med nachochips eller en skiva bröd och en extra limeklyfta.
+          Servera direkt med {{servering-nachochips-eller-ljust-brod}} och
+          {{servering-limeklyftor}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

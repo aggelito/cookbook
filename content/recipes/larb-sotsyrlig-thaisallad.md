@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-07-27T15:11:42+02:00"
-updated: "2026-07-27T15:11:42+02:00"
+updated: "2026-12-13T16:40:00+01:00"
 
 title: "Larb – sötsyrlig thaisallad"
 basePortions: 4
@@ -67,8 +67,9 @@ stepGroups:
     steps:
       - title: "Rosta riset"
         description: >
-          Hetta upp en torr stekpanna på medelvärme. Tillsätt det okokta jasminriset och rosta
-          under omrörning tills det är gyllene och doftar nötigt.
+          Hetta upp en torr stekpanna på medelvärme. Tillsätt
+          {{larb-jasminris-till-rostat-rispulver}} och rosta under omrörning tills det
+          är gyllene och doftar nötigt.
       - title: "Mortla riset"
         description: >
           Låt riset svalna och mortla eller mixa det sedan till ett grovt pulver.
@@ -76,16 +77,20 @@ stepGroups:
     steps:
       - title: "Förbered grönsaker och örter"
         description: >
-          Finhacka chilin. Skiva salladslök och schalottenlök tunt. Grovhacka koriander och mynta.
+          Finhacka {{larb-rod-chilifrukt}}. Skiva {{larb-salladslokar}} och
+          {{larb-stora-schalottenlokar}} tunt. Grovhacka {{larb-farsk-koriander}} och
+          {{larb-farsk-mynta}}.
       - title: "Stek färsen"
         description: >
-          Hetta upp rapsoljan i en stekpanna på medelvärme. Stek fläskfärsen tills den är smulig,
-          har fått lite färg och är helt genomstekt. Tillsätt schalottenlöken och stek i ytterligare
-          någon minut. Låt överflödig vätska koka bort.
+          Hetta upp {{larb-rapsolja}} i en stekpanna på medelvärme. Stek
+          {{larb-flaskfars}} tills den är smulig, har fått lite färg och är helt
+          genomstekt. Tillsätt schalottenlöken och stek i ytterligare någon minut.
+          Låt överflödig vätska koka bort.
       - title: "Smaksätt"
         description: >
-          Ta pannan från värmen. Blanda ner fisksås, limesaft, socker och chili medan färsen
-          fortfarande är varm. Smaka av och justera sälta, syra, sötma och hetta.
+          Ta pannan från värmen. Blanda ner {{larb-fisksas}}, {{larb-limesaft}},
+          {{larb-strosocker-eller-palmsocker}} och chilin medan färsen fortfarande är
+          varm. Smaka av med {{larb-salt}} och justera sälta, syra, sötma och hetta.
       - title: "Vänd ner örterna"
         description: >
           Vänd försiktigt ner salladslök, koriander, mynta och det rostade rispulvret.
@@ -93,8 +98,10 @@ stepGroups:
     steps:
       - title: "Lägg upp"
         description: >
-          Lägg upp larben på ett fat eller i salladsblad. Servera direkt med kokt jasminris och
-          limeklyftor vid sidan.
+          Lägg upp larben på ett fat eller i blad av
+          {{till-servering-romansallad-hjartsallad-eller-isbergssallad}}. Servera
+          direkt med {{till-servering-kokt-jasminris}} och {{till-servering-lime}}
+          vid sidan.
 dietaryInfo:
   vegetarian: false
   vegan: false

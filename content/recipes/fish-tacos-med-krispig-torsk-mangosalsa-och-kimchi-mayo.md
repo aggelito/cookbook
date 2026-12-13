@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-09T21:35:00+01:00"
-updated: "2025-11-15T21:14:41+01:00"
+updated: "2026-12-13T19:30:00+01:00"
 
 title: Fish tacos med krispig torsk, mangosalsa & kimchi-mayo
 basePortions: 4
@@ -107,25 +107,31 @@ stepGroups:
     steps:
       - title: Förbered fisken
         description: >
-          Torka torsken ordentligt torr med hushållspapper. Skär ev. i mindre bitar för jämnare stekning.
+          Torka {{krispig-torsk-torskfile}} ordentligt torr med hushållspapper. Skär
+          den i mindre bitar om den är ojämn.
       - title: Krydda mjölet
         description: >
-          Blanda vetemjöl med salt, svartpeppar och paprikapulver i en djup tallrik.
+          Blanda {{krispig-torsk-vetemjol}} med {{krispig-torsk-salt}},
+          {{krispig-torsk-svartpeppar}} och {{krispig-torsk-paprikapulver}}.
       - title: Panera
         description: >
-          Vänd fisken i mjöl, doppa sedan i uppvispat ägg och avsluta i panko. Tryck till så paneringen fäster.
+          Vänd fisken i mjölet, doppa sedan i uppvispat {{krispig-torsk-agg}} och
+          avsluta i {{krispig-torsk-panko}}. Tryck till så paneringen fäster.
       - title: Stek
         description: >
-          Stek i rikligt med olja (ev. en klick smör för smak) på medelhög värme, ca 2–3 min per sida
-          tills gyllene och krispig. Låt rinna av på hushållspapper.
+          Stek i {{krispig-torsk-neutral-olja-till-stekning}} och
+          {{krispig-torsk-smor}} på medelhög värme, cirka 2–3 minuter per sida, tills
+          den är gyllene och krispig. Låt rinna av på hushållspapper.
       - title: Smaksätt
         description: >
-          Pressa över lite lime direkt efter stekning.
+          Pressa över {{krispig-torsk-lime-till-servering}} direkt efter stekning.
   - groupName: Mangosalsa
     steps:
       - title: Blanda salsan
         description: >
-          Blanda mango, rödlök, koriander, limesaft och en nypa salt i en skål.
+          Blanda {{mangosalsa-mango}}, {{mangosalsa-rodlok}},
+          {{mangosalsa-farsk-koriander}}, saften från {{mangosalsa-lime}},
+          {{mangosalsa-salt}} och eventuell {{mangosalsa-farsk-chili-valfritt}}.
       - title: Vila
         description: >
           Låt stå 10–15 minuter så smakerna hinner gifta sig.
@@ -133,10 +139,13 @@ stepGroups:
     steps:
       - title: Rör ihop
         description: >
-          Blanda majonnäs med finhackad kimchi (eller kimchijuice), sesamolja och några droppar limejuice.
+          Blanda {{kimchi-mayo-majonnas}} med finhackad {{kimchi-mayo-kimchi}},
+          {{kimchi-mayo-sesamolja}} och saften från {{kimchi-mayo-lime}}.
       - title: Smaka av
         description: >
-          Justera syran med mer lime, rundheten med lite extra mayo och sötman med en aning socker/honung.
+          Justera syran med mer lime och sötman med
+          {{kimchi-mayo-socker-eller-honung-valfritt}}. Smaka av med
+          {{kimchi-mayo-salt}}.
       - title: Förvara
         description: >
           För över till burk och förvara i kylen (håller 3–4 dagar).
@@ -144,13 +153,16 @@ stepGroups:
     steps:
       - title: Värm tortillabröd
         description: >
-          Värm bröden snabbt i torr panna eller ugn.
+          Värm {{servering-sma-tortillabrod}} snabbt i en torr panna eller i ugnen.
       - title: Montera
         description: >
-          Lägg sallad/kål i botten av brödet. Toppa med krispig torsk, en rejäl sked mangosalsa och en klick kimchi-mayo.
+          Lägg {{servering-sallad-eller-kal}} i botten av brödet. Toppa med den
+          krispiga torsken, en rejäl sked mangosalsa och en klick kimchi-mayo.
       - title: Toppa och ät
         description: >
-          Avsluta med koriander och ev. extra chili. Servera med limeklyftor. Vik, ät och njut.
+          Avsluta med {{servering-farsk-koriander-topping}} och eventuell
+          {{servering-farsk-chili-topping-valfritt}}. Servera med
+          {{servering-lime-topping}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

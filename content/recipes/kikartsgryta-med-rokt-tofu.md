@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-10-01T17:12:06+02:00"
-updated: "2026-10-01T17:12:06+02:00"
+updated: "2026-12-13T16:40:00+01:00"
 
 title: Kikärtsgryta med rökt tofu
 basePortions: 4
@@ -77,34 +77,35 @@ ingredients:
 steps:
   - title: Koka riset
     description: >-
-      Koka riset enligt anvisningarna på förpackningen.
+      Koka {{jasminris-eller-basmatiris}} enligt anvisningarna på förpackningen.
   - title: Förbered ingredienserna
     description: >-
-      Tärna tofun. Skölj kikärtorna och låt rinna av. Hacka löken. Finhacka
-      vitlök och riv ingefäran.
+      Tärna {{rokt-tofu}}. Skölj {{kikartor-kokta}} och låt rinna av. Hacka
+      {{gul-lok}}. Finhacka {{vitloksklyftor}} och riv {{farsk-ingefara}}.
   - title: Stek tofun
     description: >-
-      Hetta upp 1 msk olja i en stor gryta eller stekpanna på ganska hög värme.
-      Stek tofun tills den fått färg på flera sidor. Lyft ur.
+      Hetta upp hälften av {{neutral-olja}} i en stor gryta eller stekpanna på
+      ganska hög värme. Stek tofun tills den fått färg på flera sidor. Lyft ur.
   - title: Fräs lök och kryddor
     description: >-
-      Sänk till medelvärme och häll i resterande olja. Fräs löken mjuk, cirka
-      4 minuter. Tillsätt vitlök, ingefära, curry, rökt paprikapulver,
-      spiskummin och tomatpuré. Fräs 1 minut tills det doftar.
+      Sänk till medelvärme och häll i resten av oljan. Fräs löken mjuk, cirka
+      4 minuter. Tillsätt vitlöken, ingefäran, {{gul-curry}},
+      {{rokt-paprikapulver}}, {{spiskummin}} och {{tomatpure}}. Fräs 1 minut
+      tills det doftar.
   - title: Koka grytan
     description: >-
-      Häll i krossade tomater, kokosmjölk, vatten, kikärtor, salt, peppar och
-      sambal oelek. Låt sjuda utan lock i 12–15 minuter tills såsen tjocknar
-      något.
+      Häll i {{krossade-tomater}}, {{kokosmjolk}}, {{vatten}}, kikärtorna,
+      {{salt}}, {{svartpeppar}} och {{sambal-oelek}}. Låt sjuda utan lock i
+      12–15 minuter tills såsen tjocknar något.
   - title: Lägg i tofu och smaka av
     description: >-
-      Vänd ner tofun. Lägg i spenaten om du använder den och låt den sjunka ihop.
-      Pressa i saften från halva limen. Smaka av med mer salt, chili eller lime.
-      Rökt tofu är ofta salt, så salta försiktigt.
+      Vänd ner tofun. Lägg i {{babyspenat-valfritt}} om du använder den och låt
+      den sjunka ihop. Pressa i saften från halva {{lime}}. Smaka av med mer
+      salt, chili eller lime. Rökt tofu är ofta salt, så salta försiktigt.
   - title: Servera
     description: >-
-      Servera grytan över ris. Toppa med koriander och lägg resterande lime
-      vid sidan.
+      Servera grytan över riset. Toppa med {{farsk-koriander-valfritt}} och lägg
+      resten av limen vid sidan.
 dietaryInfo:
   vegetarian: true
   vegan: true

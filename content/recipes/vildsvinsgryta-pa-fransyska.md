@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-07T22:19:58+01:00"
-updated: "2025-11-12T19:33:50+01:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: Vildsvinsgryta på fransyska
 basePortions: 6
@@ -63,32 +63,35 @@ ingredients:
 steps:
   - title: Förbered köttet
     description: >-
-      Torka av köttet med hushållspapper, skär i cirka 3×3 cm stora bitar och
-      krydda generöst med salt och svartpeppar.
+      Torka av {{vildsvinsfransyska}} med hushållspapper, skär i cirka 3×3 cm stora
+      bitar och krydda med {{salt}} och {{svartpeppar}}.
   - title: Bryn köttet
     description: >-
-      Hetta upp smör eller olja i en gryta och bryn köttet i omgångar tills det
-      får fin färg. Lyft över på ett fat medan du fortsätter med resten.
+      Hetta upp {{smor-och-eller-olja-till-stekning}} i en gryta och bryn köttet i
+      omgångar tills det får fin färg. Lyft över på ett fat medan du fortsätter
+      med resten.
   - title: Fräs grönsakerna
     description: >-
-      Stek lök, morot och vitlök i samma gryta tills de mjuknar och börjar få
-      färg. Tillsätt mer fett vid behov.
+      Stek {{gula-lokar}}, {{morotter}} och {{vitloksklyftor}} i samma gryta tills
+      de mjuknar och börjar få färg. Tillsätt mer fett vid behov.
   - title: Rosta tomatpurén
     description: >-
-      Rör ner tomatpurén och låt den fräsa någon minut för att runda av smaken.
+      Rör ner {{tomatpure}} och låt den fräsa någon minut för att runda av smaken.
   - title: Deglacera med vin
     description: >-
-      Häll i rödvinet, låt koka upp och reducera någon minut medan du skrapar
+      Häll i {{rodvin}}, låt koka upp och reducera någon minut medan du skrapar
       loss eventuella stekrester från botten.
   - title: Låt grytan sjuda
     description: >-
-      Lägg tillbaka köttet i grytan. Tillsätt fond, timjan, lagerblad och lätt
-      krossade enbär. Sänk värmen och låt sjuda under lock 2,5–3 timmar. Rör om
-      då och då och fyll på lite vatten eller buljong om det behövs.
+      Lägg tillbaka köttet i grytan. Tillsätt {{viltfond-eller-kottbuljong}},
+      {{torkad-timjan}}, {{lagerblad}} och lätt krossade {{enbar}}. Sänk värmen
+      och låt sjuda under lock 2,5–3 timmar. Rör om då och då och fyll på lite
+      vatten eller buljong om det behövs.
   - title: Avsluta och smaka av
     description: >-
-      När köttet är riktigt mört, smaka av med salt, peppar och eventuellt lite
-      vinbärsgelé eller en skvätt grädde/messmör för rundare smak.
+      När köttet är riktigt mört, smaka av med mer salt och peppar och eventuellt
+      {{vinbarsgele-valfritt}} eller {{vispgradde-eller-messmor-valfritt}} för
+      rundare smak.
   - title: Servera
     description: >-
       Servera grytan med potatispuré eller rotmos, gott surdegsbröd och gärna ett

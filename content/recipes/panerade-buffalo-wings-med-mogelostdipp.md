@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-09-19T19:15:19+02:00"
-updated: "2026-09-19T19:15:19+02:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: Panerade Buffalo wings med mögelostdipp
 basePortions: 4
@@ -93,23 +93,31 @@ stepGroups:
     steps:
       - title: Blanda dippen
         description: >-
-          Mosa två tredjedelar av osten med majonnäs och gräddfil. Rör ner
-          citronjuice och fint riven vitlök. Smula i resten av osten så att dippen
-          behåller lite bitar. Peppra och smaka försiktigt av med salt.
+          Mosa två tredjedelar av {{mogelostdipp-adelost-eller-danish-blue}} med
+          {{mogelostdipp-majonnas}} och {{mogelostdipp-graddfil}}. Rör ner
+          {{mogelostdipp-farskpressad-citronjuice}} och fint riven
+          {{mogelostdipp-vitlok}}. Smula i resten av osten så att dippen behåller
+          lite bitar. Peppra med {{mogelostdipp-svartpeppar}} och smaka försiktigt
+          av med {{mogelostdipp-salt}}.
       - title: Låt smaken sätta sig
         description: >-
-          Späd dippen med mjölk till önskad konsistens. Täck och låt stå i kylen
-          i minst 1 timme.
+          Späd dippen med {{mogelostdipp-mjolk}} till önskad konsistens. Täck och låt
+          stå i kylen i minst 1 timme.
   - groupName: Panerade kycklingvingar
     steps:
       - title: Marinera vingarna
         description: >-
-          Torka vingarna och lägg dem i filmjölken. Vänd runt ordentligt och låt
-          stå i 30 minuter, eller upp till ett par timmar i kylen.
+          Torka {{kyckling-och-panering-kycklingvingar-delade-i-tva-delar}} och lägg
+          dem i {{kyckling-och-panering-filmjolk}}. Vänd runt ordentligt och låt stå
+          i 30 minuter, eller upp till ett par timmar i kylen.
       - title: Förbered paneringen
         description: >-
-          Blanda vetemjöl, majsstärkelse, paprikapulver, salt, vitlökspulver,
-          lökpulver, svartpeppar och eventuell cayennepeppar i en rymlig bunke.
+          Blanda {{kyckling-och-panering-vetemjol}},
+          {{kyckling-och-panering-majsstarkelse}},
+          {{kyckling-och-panering-paprikapulver}}, {{kyckling-och-panering-salt}},
+          {{kyckling-och-panering-vitlokspulver}}, {{kyckling-och-panering-lokpulver}},
+          {{kyckling-och-panering-svartpeppar}} och eventuell
+          {{kyckling-och-panering-cayennepeppar-valfritt}} i en rymlig bunke.
       - title: Panera kycklingen
         description: >-
           Lyft en vinge i taget ur filmjölken och låt överskottet droppa av.
@@ -117,8 +125,9 @@ stepGroups:
           och låt paneringen sätta sig i 10–15 minuter.
       - title: Värm frityroljan
         description: >-
-          Häll oljan i en rymlig, tjockbottnad gryta och värm till 175 °C. Fyll
-          aldrig grytan mer än till hälften och ha ett lock nära till hands.
+          Häll {{kyckling-och-panering-neutral-frityrolja-exempelvis-rapsolja}} i en
+          rymlig, tjockbottnad gryta och värm till 175 °C. Fyll aldrig grytan mer
+          än till hälften och ha ett lock nära till hands.
       - title: Fritera i omgångar
         description: >-
           Fritera några vingar åt gången i 10–14 minuter tills paneringen är djupt
@@ -129,7 +138,8 @@ stepGroups:
     steps:
       - title: Blanda Buffalo-såsen
         description: >-
-          Smält smöret på låg värme och vispa ihop det med den starka såsen utan
+          Smält {{buffalo-sas-osaltat-smor}} på låg värme och vispa ihop det med
+          {{buffalo-sas-frank-s-redhot-original-eller-annan-tunn-cayennesas}} utan
           att låta blandningen stormkoka.
       - title: Såsa vingarna
         description: >-
@@ -138,8 +148,9 @@ stepGroups:
           maximalt krisp kan all Buffalo-sås serveras som dipp i stället.
       - title: Servera direkt
         description: >-
-          Skär selleri och eventuella morötter i stavar. Servera vingarna genast
-          med den kalla mögelostdippen, grönsaksstavarna och extra Buffalo-sås.
+          Skär {{servering-selleristjalkar}} och eventuella
+          {{servering-morotter-valfritt}} i stavar. Servera vingarna genast med den
+          kalla mögelostdippen, grönsaksstavarna och extra Buffalo-sås.
 dietaryInfo:
   vegetarian: false
   vegan: false

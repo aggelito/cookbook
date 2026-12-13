@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-11-29T13:45:20+01:00"
-updated: "2026-11-29T13:45:20+01:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: Ragù alla bolognese
 basePortions: 6
@@ -68,45 +68,44 @@ stepGroups:
     steps:
       - title: Hacka för hand
         description: >-
-          Skär pancettan i tärningar och hacka den fin. Finhacka lök,
-          morot och selleri på skärbräda, inte i mixer. Löken ska smälta
+          Skär {{ragu-pancetta-farsk-eller-rullad-inte-rokt}} i tärningar och hacka
+          den fin. Finhacka {{ragu-gul-lok}}, {{ragu-morot}} och
+          {{ragu-stjalkselleri}} på skärbräda, inte i mixer. Löken ska smälta
           in, inte ta färg.
       - title: Fräs soffritton
         description: >-
-          Smält pancettan med olivoljan i en tung gryta, 24–26 cm. Rör
-          ner grönsakerna och fräs på medel-låg värme tills de är mjuka
-          och glansiga. Rör med träslev. Löken får inte smaka bränt.
+          Smält pancettan med {{ragu-olivolja}} i en tung gryta, 24–26 cm. Rör ner
+          grönsakerna och fräs på medel-låg värme tills de är mjuka och glansiga.
+          Rör med träslev. Löken får inte smaka bränt.
       - title: Koka färsen tills den fräser
         description: >-
-          Höj värmen, lägg i nötfärsen och rör noga i ungefär 10 minuter
-          tills den fräser. Den ska inte bara stekas hård och mörk.
-          Kalvfärs, enbart fläskfärs och rökt bacon hör inte hemma. En
-          tillåten variant är 60 procent nöt och 40 procent fläskkarré.
+          Höj värmen, lägg i {{ragu-notfars-grovmalen-av-bog-eller-hogrev}} och rör
+          noga i ungefär 10 minuter tills den fräser. Den ska inte bara stekas hård
+          och mörk. En tillåten variant är 60 procent nöt och 40 procent fläskkarré.
       - title: Koka bort vinet
         description: >-
-          Häll i vinet och låt det koka bort helt, tills det inte längre
-          luktar vin. Rör ner tomatpuré och passata.
+          Häll i {{ragu-rott-vin-vitt-gar-lika-bra}} och låt det koka bort helt,
+          tills det inte längre luktar vin. Rör ner {{ragu-tomatpure}} och
+          {{ragu-passata}}.
       - title: Sjud under lock
         description: >-
-          Häll i den heta startbuljongen. Vatten går lika bra. Sjud under
-          lock på låg värme i ungefär 2 timmar, upp till 3 om köttet
-          behöver det. Fyll på med den varma spädbuljongen när såsen
-          tjocknar. Den ska bli mörkt orange, sammetslen och krämig,
+          Häll i den heta {{ragu-latt-buljong-till-start}}. Vatten går lika bra.
+          Sjud under lock på låg värme i ungefär 2 timmar, upp till 3 om köttet
+          behöver det. Fyll på med den varma {{ragu-latt-buljong-att-spada-med}}
+          när såsen tjocknar. Den ska bli mörkt orange, sammetslen och krämig,
           inte röd och vattnig och inte torr.
       - title: Rör i mjölken
         description: >-
-          Efter ungefär halva tiden kan du röra i mjölken och låta den
-          koka bort helt. Hoppa över den om du vill. Salta och peppra
-          först när såsen är klar. Pancettan är redan salt. Ingen
-          vitlök, oregano, basilika, lagerblad eller mjöl. En nypa
-          muskot är den enda kryddan som ryms.
+          Efter ungefär halva tiden kan du röra i {{ragu-standardmjolk-valfritt}}
+          och låta den koka bort helt. Hoppa över den om du vill. Smaka av med
+          {{ragu-salt}} och {{ragu-svartpeppar}} först när såsen är klar.
+          Pancettan är redan salt. En nypa muskot är den enda kryddan som ryms.
   - groupName: Pasta
     steps:
       - title: Koka tagliatellen
         description: >-
-          Koka tagliatellen i rikligt saltat vatten tills den är al
-          dente. Färska äggtagliatelle är det traditionella valet.
-          Spaghetti är det inte.
+          Koka {{servering-tagliatelle-torkade}} i rikligt saltat vatten tills den
+          är al dente. Färska äggtagliatelle är det traditionella valet.
       - title: Blanda och servera
         description: >-
           Vänd pastan med ragùn i grytan så att såsen klär den, inte

@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-04-22T17:12:09+02:00"
-updated: "2026-04-22T18:05:30+02:00"
+updated: "2026-12-13T16:35:44+01:00"
 
 title: Caesarsallad
 basePortions: 4
@@ -85,15 +85,24 @@ stepGroups:
           Sätt ugnen på 200°C.
       - title: Skär och rosta brödet
         description: |
-          Skär brödet i tärningar (ca 2 cm). Blanda med olivolja och pressad vitlök i en bunke. Sprid ut på en plåt med bakplåtspapper. Grädda 10–12 minuter tills de är gyllenbruna och krispiga. Vänd halvvägs så de rostas jämnt.
+          Skär {{krutonger-ljust-brod-garna-ciabatta}} i tärningar, cirka 2 cm. Blanda med
+          {{krutonger-olivolja}} och pressad {{krutonger-vitloksklyfta}}. Sprid ut på en
+          plåt med bakplåtspapper. Grädda 10–12 minuter tills de är gyllenbruna och
+          krispiga. Vänd halvvägs så de rostas jämnt.
   - groupName: Bacon & kyckling
     steps:
       - title: Stek bacon
         description: |
-          Lägg baconskivorna i en kall stekpanna och höj sedan värmen till medel. Stek långsamt 6–8 minuter tills baconet är krispigt och fettet smält ut. Lyft upp baconet på hushållspapper så det rinner av. Spara gärna 1 msk av baconfettet i pannan.
+          Lägg {{bacon-kyckling-bacon-rokt-skivad}} i en kall stekpanna och höj sedan
+          värmen till medel. Stek långsamt 6–8 minuter tills baconet är krispigt och
+          fettet smält ut. Lyft upp baconet på hushållspapper så det rinner av. Spara
+          gärna 1 msk av baconfettet i pannan.
       - title: Stek kycklingen
         description: |
-          Salta och peppra kycklingbrösten. Hetta upp en stekpanna med olivolja och eventuellt baconfett. Stek kycklingen 5–6 minuter per sida tills den har fin färg och är genomstekt, ca 70°C innertemperatur.
+          Salta och peppra {{bacon-kyckling-kycklingbrost}}. Hetta upp en stekpanna med
+          {{bacon-kyckling-olivolja}} och eventuellt baconfett. Stek kycklingen 5–6
+          minuter per sida tills den har fin färg och är genomstekt, cirka 70 °C
+          innertemperatur.
       - title: Låt vila och skiva
         description: |
           Låt kycklingen vila i 5 minuter under lös folie. Skär sedan i skivor strax före servering så att köttet behåller saftigheten.
@@ -101,21 +110,30 @@ stepGroups:
     steps:
       - title: Förbered dressingsbasen
         description: |
-          Finhacka sardeller och riv vitlök till en slät pasta (mortel eller fin kniv). Lägg i en bunke med äggulorna.
+          Finhacka {{caesardressing-sardeller-i-olja}} och riv
+          {{caesardressing-vitloksklyftor}} till en slät pasta, med mortel eller fin
+          kniv. Lägg i en bunke med {{caesardressing-aggulor-rumstempererade}}.
       - title: Emulgera dressingen
         description: |
-          Tillsätt Dijon, pressad citron, Worcestershiresås och riven parmesan. Börja sedan vispa medan du långsamt droppar i olivoljan i en tunn stråle — precis som en majonnäs — tills dressingen tjocknar och blir krämig. Smaka av med salt och svartpeppar.
+          Tillsätt {{caesardressing-dijonsenap}}, saften från {{caesardressing-citron}},
+          {{caesardressing-worcestershiresas}} och {{caesardressing-riven-parmesan}}.
+          Vispa sedan medan du långsamt droppar i {{caesardressing-olivolja}} i en tunn
+          stråle, precis som en majonnäs, tills dressingen tjocknar och blir krämig.
+          Smaka av med {{caesardressing-salt}} och {{caesardressing-svartpeppar}}.
   - groupName: Montering
     steps:
       - title: Förbered salladsbladen
         description: |
-          Dela romansalladen och tvätta bladen noga. Torka torrt, eftersom våta blad gör dressingen tunn. Riv större blad i mindre bitar.
+          Dela {{salladsblad-romansallad}} och tvätta bladen noga. Torka torrt, eftersom
+          våta blad gör dressingen tunn. Riv större blad i mindre bitar.
       - title: Vänd salladen
         description: |
           Lägg romansalladen i en stor bunke. Häll över hälften av dressingen och vänd försiktigt med tång så att bladen täcks. Lägg salladen på ett fat eller tallrikar.
       - title: Finish
         description: |
-          Fördela krutonger, skivad kyckling och frasigt bacon över salladen. Strö över parmesan och dra över ordentligt med svartpeppar. Servera omedelbart — en caesarsallad väntar ingen.
+          Fördela krutonger, skivad kyckling och frasigt bacon över salladen. Strö över
+          {{garnering-riven-parmesan}} och dra över {{garnering-svartpeppar}}. Servera
+          omedelbart.
 dietaryInfo:
   vegetarian: false
   vegan: false

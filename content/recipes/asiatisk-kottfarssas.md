@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-05-17T19:23:14+02:00"
-updated: "2026-05-17T19:23:14+02:00"
+updated: "2026-12-13T16:35:44+01:00"
 
 title: "Asiatisk köttfärssås"
 basePortions: 4
@@ -73,23 +73,40 @@ stepGroups:
   - groupName: "Förberedelser"
     steps:
       - title: "Koka riset"
-        description: "Koka jasminriset enligt anvisningen på förpackningen."
+        description: >-
+          Koka {{kottfarssas-och-ris-jasminris}} enligt anvisningen på förpackningen.
       - title: "Förbered grönsakerna"
-        description: "Strimla vitkålen tunt, finstrimla morötterna och salladslöken, riv skalet från limen till salladen och pressa saften från all lime."
+        description: >-
+          Strimla {{vitkalssallad-vitkal}} tunt och finstrimla {{vitkalssallad-morotter}}
+          och {{till-servering-salladslokar}}. Riv skalet från {{vitkalssallad-lime}} och
+          pressa saften från den och från {{kottfarssas-och-ris-lime}}.
   - groupName: "Köttfärssås"
     steps:
       - title: "Stek färsen"
-        description: "Stek blandfärsen i en stor stekpanna på medelhög värme tills den är finfördelad, genomstekt och börjar få färg."
+        description: >-
+          Stek {{kottfarssas-och-ris-blandfars}} i en stor stekpanna på medelhög värme
+          tills den är finfördelad, genomstekt och börjar få färg.
       - title: "Smaksätt"
-        description: "Tillsätt sambal oelek, pressad vitlök, fisksås, strösocker och japansk soja. Stek 2–3 minuter till så att smakerna går ihop."
+        description: >-
+          Tillsätt {{kottfarssas-och-ris-sambal-oelek}}, pressade
+          {{kottfarssas-och-ris-vitloksklyftor}}, {{kottfarssas-och-ris-fisksas}},
+          {{kottfarssas-och-ris-strosocker}} och {{kottfarssas-och-ris-japansk-soja}}.
+          Stek 2–3 minuter till så att smakerna går ihop.
       - title: "Smaka av"
-        description: "Smaka av färsen med limesaft och svartpeppar. Börja med lite lime och tillsätt mer tills såsen blir pigg men inte för syrlig."
+        description: >-
+          Smaka av färsen med limesaften och {{kottfarssas-och-ris-svartpeppar}}. Börja
+          med lite lime och tillsätt mer tills såsen blir pigg men inte för syrlig.
   - groupName: "Vitkålssallad och servering"
     steps:
       - title: "Blanda salladen"
-        description: "Blanda vitkål, morötter och rostade sesamfrön. Vänd runt med limeskal, limesaft och sesamolja. Smaka av med salt."
+        description: >-
+          Blanda kålen, morötterna och {{vitkalssallad-rostade-sesamfron}}. Vänd runt
+          med limeskal, limesaft och {{vitkalssallad-sesamolja}}. Smaka av med
+          {{vitkalssallad-salt}}.
       - title: "Servera"
-        description: "Servera köttfärssåsen med jasminris och vitkålssallad. Toppa med salladslök och färsk koriander."
+        description: >-
+          Servera köttfärssåsen med riset och vitkålssalladen. Toppa med salladslöken
+          och {{till-servering-farsk-koriander}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-19T08:14:09+01:00"
-updated: "2025-11-19T08:15:00+01:00"
+updated: "2026-12-13T16:35:44+01:00"
 
 title: "Pad Krapao"
 basePortions: 3
@@ -61,21 +61,38 @@ stepGroups:
   - groupName: "Instruktioner"
     steps:
       - title: "Blanda såsen"
-        description: "Rör ihop ljus soja, mörk soja, fisksås, ostronsås och palmsocker eller farinsocker."
+        description: >-
+          Rör ihop {{sasblandning-ljus-soja}}, {{sasblandning-mork-soja}},
+          {{sasblandning-fisksas}}, {{sasblandning-ostronsas}} och
+          {{sasblandning-palmsocker-eller-farinsocker}}.
       - title: "Mortla chili & vitlök"
-        description: "Mortla till en grov pasta. (Eller hacka fint om du inte har mortel.)"
+        description: >-
+          Mortla {{wok-ovrigt-rod-thai-chili}} och {{wok-ovrigt-vitloksklyftor}} till en
+          grov pasta. Hacka fint om du inte har mortel.
       - title: "Stek äggen"
-        description: "Hetta upp oljan i en wok eller stekpanna. Knäck i äggen och stek dem på hög värme tills kanterna blir krispiga och gulan fortfarande är rinnig. Ta upp äggen och häll av oljan så att cirka 2 msk är kvar i pannan."
+        description: >-
+          Hetta upp {{wok-ovrigt-neutral-olja}} i en wok eller stekpanna. Knäck i
+          {{wok-ovrigt-agg}} och stek dem på hög värme tills kanterna blir krispiga
+          och gulan fortfarande är rinnig. Ta upp äggen och häll av oljan så att
+          cirka 2 msk är kvar i pannan.
       - title: "Fräs chili–vitlökspastan"
         description: "Fräs pastan snabbt, under 1 minut, tills den doftar rejält utan att vitlöken bränns."
       - title: "Tillsätt färsen"
-        description: "Stek tills vätskan kokat bort och fettet börjar fräsa och ge färg."
+        description: >-
+          Stek {{wok-ovrigt-flaskfars-kycklingfars-eller-notfars}} tills vätskan kokat
+          bort och fettet börjar fräsa och ge färg.
       - title: "Lägg i bönor och sås"
-        description: "Rör runt och fräs 2–3 minuter."
+        description: >-
+          Lägg i {{wok-ovrigt-langbonor-eller-haricots-verts}} och såsen. Rör runt och
+          fräs 2–3 minuter.
       - title: "I med basilikan"
-        description: "Stek tills bladen sjunker ihop (1 minut)."
+        description: >-
+          Lägg i {{wok-ovrigt-thaibasilika-eller-helig-basilika}} och stek tills bladen
+          sjunker ihop, cirka 1 minut.
       - title: "Servera"
-        description: "Servera färsen direkt med hett jasminris och ett krispigt stekt ägg på toppen."
+        description: >-
+          Servera färsen direkt med {{wok-ovrigt-nykokt-jasminris}} och ett krispigt
+          stekt ägg på toppen.
 dietaryInfo:
   vegetarian: false
   vegan: false

@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-16T17:59:20+01:00"
-updated: "2025-11-16T17:59:20+01:00"
+updated: "2026-12-13T16:40:00+01:00"
 
 title: Krämig pasta med ostronskivling
 basePortions: 4
@@ -44,25 +44,30 @@ ingredients:
 steps:
   - title: Koka pastan
     description: |
-      Koka pastan enligt förpackningen. Spara 1-1,5 dl av pastavattnet.
+      Koka {{pasta-tagliatelle-eller-penne}} enligt förpackningen. Spara
+      {{pastavatten}}.
   - title: Förbered svampen
     description: |
-      Riv ostronskivlingen i långa bitar (bättre än att skära).
+      Riv {{ostronskivling}} i långa bitar. Det blir bättre än att skära.
   - title: Stek svampen
     description: |
-      Stek svampen på hög värme i smör/olja tills den får färg och släpper fukt.
+      Stek svampen på hög värme i {{smor-eller-olja}} tills den får färg och
+      släpper fukt.
   - title: Tillsätt lök och vitlök
     description: |
-      Hacka löken och vitlöken fint. Tillsätt till svampen och stek tills mjukt.
+      Hacka {{gul-lok}} och {{vitloksklyftor}} fint. Tillsätt till svampen och
+      stek tills det är mjukt.
   - title: Gör såsen krämig
     description: |
-      Ha i soja, grädde och en skvätt pastavatten tills det blir krämigt.
+      Ha i {{soja}}, {{matlagningsgradde}} och en skvätt av pastavattnet tills
+      det blir krämigt.
   - title: Smaka av
     description: |
-      Smaka av med salt och peppar – mycket peppar gör det extra gott.
+      Smaka av med {{salt}} och {{svartpeppar}}. Mycket peppar gör det extra gott.
   - title: Servera
     description: |
-      Blanda ihop med pastan. Toppa med persilja eller parmesan.
+      Blanda ihop med pastan. Toppa med
+      {{persilja-citronzest-eller-parmesan-valfritt}}.
 dietaryInfo:
   vegetarian: true
   vegan: false

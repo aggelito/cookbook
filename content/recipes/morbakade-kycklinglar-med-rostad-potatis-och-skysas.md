@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-08-16T12:49:26+02:00"
-updated: "2026-08-16T12:49:26+02:00"
+updated: "2026-12-13T19:30:00+01:00"
 
 title: Mörbakade kycklinglår med rostad potatis och skysås
 basePortions: 4
@@ -106,10 +106,12 @@ stepGroups:
     steps:
       - title: Torka och krydda
         description: >
-          Torka kycklinglåren noggrant med hushållspapper. Riv vitlöken och skalet
-          från den halva citronen. Blanda med salt, svartpeppar, timjan och
-          paprikapulver. Gnid kryddningen på köttsidan och försiktigt under skinnet,
-          men håll ovansidan av skinnet så torr som möjligt.
+          Torka {{kyckling-kycklinglar-med-ben-och-skinn}} noggrant med
+          hushållspapper. Riv {{kyckling-vitloksklyftor}} och skalet från
+          {{kyckling-citron}}. Blanda med {{kyckling-salt}}, {{kyckling-svartpeppar}},
+          {{kyckling-torkad-timjan}} och {{kyckling-paprikapulver}}. Gnid kryddningen
+          på köttsidan och försiktigt under skinnet, men håll ovansidan av skinnet
+          så torr som möjligt.
       - title: Låt skinnet torka
         description: >
           Låt gärna kycklingen stå utan täckning i kylen över natten för extra
@@ -120,22 +122,25 @@ stepGroups:
         description: Sätt ugnen på 190°C varmluft eller 210°C över- och undervärme.
       - title: Förkoka potatisen
         description: >
-          Dela potatisen i jämnstora bitar och förkoka den i saltat vatten i cirka
-          8 minuter. Häll av vattnet och skaka kastrullen så att potatisens yta blir
-          lätt ruggig.
+          Dela {{rostad-potatis-och-morotter-fast-potatis}} i jämnstora bitar och
+          förkoka den i saltat vatten i cirka 8 minuter. Häll av vattnet och skaka
+          kastrullen så att potatisens yta blir lätt ruggig.
       - title: Förbered plåten
         description: >
-          Skär morötterna i grova stavar och löken i klyftor. Lägg dem och potatisen
-          på en rymlig plåt. Blanda med olivolja, salt, svartpeppar och timjan eller
-          rosmarin.
+          Skär {{rostad-potatis-och-morotter-morotter}} i grova stavar och
+          {{rostad-potatis-och-morotter-gul-lok}} i klyftor. Lägg dem och potatisen
+          på en rymlig plåt. Blanda med {{rostad-potatis-och-morotter-olivolja}},
+          {{rostad-potatis-och-morotter-salt}},
+          {{rostad-potatis-och-morotter-svartpeppar}} och
+          {{rostad-potatis-och-morotter-torkad-timjan-eller-rosmarin}}.
   - groupName: Bryn och baka kycklingen
     steps:
       - title: Bryn skinnet långsamt
         description: >
           Lägg kycklinglåren med skinnsidan nedåt i en kall, ugnstålig stekpanna och
-          tillsätt den neutrala oljan. Sätt plattan på medelvärme och stek i 10–12
-          minuter utan att flytta låren mer än nödvändigt. Vänd och stek köttsidan
-          i 2 minuter. Häll av och spara stekfettet till såsen.
+          tillsätt {{kyckling-neutral-olja}}. Sätt plattan på medelvärme och stek i
+          10–12 minuter utan att flytta låren mer än nödvändigt. Vänd och stek
+          köttsidan i 2 minuter. Häll av och spara stekfettet till såsen.
       - title: Rosta allt klart
         description: >
           Lägg kycklingen med skinnet uppåt ovanpå eller mellan grönsakerna. Se till
@@ -151,20 +156,23 @@ stepGroups:
     steps:
       - title: Fräs löken
         description: >
-          Finhacka schalottenlöken. Häll 2 msk av kycklingfettet i en kastrull och
-          fräs löken på medelvärme tills den mjuknat. Rör ner vetemjölet och låt det
-          fräsa i 1 minut.
+          Finhacka {{skysas-schalottenlok}}. Häll {{skysas-stekfett-fran-kycklingen}}
+          i en kastrull och fräs löken på medelvärme tills den mjuknat. Rör ner
+          {{skysas-vetemjol}} och låt det fräsa i 1 minut.
       - title: Koka ihop såsen
         description: >
-          Vispa ner vin, äppelmust eller extra buljong och därefter kycklingbuljongen.
-          Tillsätt soja, dijonsenap och svartvinbärsgelé eller honung. Låt sjuda i
-          8–10 minuter tills såsen är blank och lätt simmig. Vispa ner eventuell
-          steksky från den vilande kycklingen.
+          Vispa ner
+          {{skysas-torrt-vitt-vin-appelmust-eller-extra-kycklingbuljong}} och
+          därefter {{skysas-kycklingbuljong}}. Tillsätt {{skysas-kinesisk-soja}},
+          {{skysas-dijonsenap}} och {{skysas-svartvinbarsgele-eller-honung}}. Låt
+          sjuda i 8–10 minuter tills såsen är blank och lätt simmig. Vispa ner
+          eventuell steksky från den vilande kycklingen.
       - title: Smaka av och servera
         description: >
-          Ta kastrullen från värmen och vispa ner smöret. Smaka av med citron eller
-          äppelcidervinäger, svartpeppar och vid behov lite salt. Servera såsen runt
-          kycklingen, inte över det krispiga skinnet.
+          Ta kastrullen från värmen och vispa ner {{skysas-smor}}. Smaka av med
+          {{skysas-citron-eller-appelcidervinager}}, {{skysas-svartpeppar}} och vid
+          behov {{skysas-salt}}. Servera såsen runt kycklingen, inte över det
+          krispiga skinnet.
 dietaryInfo:
   vegetarian: false
   vegan: false

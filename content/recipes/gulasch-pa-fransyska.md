@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-10-10T14:17:37+02:00"
-updated: "2026-10-10T14:17:37+02:00"
+updated: "2026-12-13T16:35:44+01:00"
 
 title: Gulasch på fransyska
 basePortions: 6
@@ -54,42 +54,44 @@ ingredients:
 steps:
   - title: Skär köttet
     description: >-
-      Skär fransyskan i bitar på cirka 3 cm och putsa bort grova hinnor.
+      Skär {{fransyska}} i bitar på cirka 3 cm och putsa bort grova hinnor.
       Torka bitarna torra. Fransyska är mager, så den blir torr om den kokar hårt.
   - title: Bryn i omgångar
     description: >-
-      Bryn köttet i smör eller olja i en het gryta, i omgångar så att bitarna
+      Bryn köttet i {{smor-eller-olja}} i en het gryta, i omgångar så att bitarna
       får plats. De ska bara få yta, inte genomstekas. Lägg åt sidan. Ta mer
       fett om grytan blir torr.
   - title: Stek löken
     description: >-
-      Hacka löken och stek den i samma gryta på lägre värme tills den är mjuk
-      och börjar få färg, ungefär 10–15 minuter.
+      Hacka {{gul-lok-stor}} och stek den i samma gryta på lägre värme tills den
+      är mjuk och börjar få färg, ungefär 10–15 minuter.
   - title: Fräs aromer
     description: >-
-      Tillsätt hackad vitlök, lätt stött kummin och tomatpuré. Fräs någon minut.
-      Använd kummin, inte spiskummin.
+      Tillsätt hackad {{vitloksklyftor}}, lätt stött {{kummin-inte-spiskummin}} och
+      {{tomatpure}}. Fräs någon minut. Använd kummin, inte spiskummin.
   - title: Rör ner paprikapulver
     description: >-
-      Ta grytan från värmen och rör ner paprikapulvret. Häll direkt på en skvätt
-      buljong. Paprikapulver blir beskt om det bränns. Använd sött ungerskt
-      paprikapulver, inte rökt.
+      Ta grytan från värmen och rör ner {{paprikapulver-sott-ungerskt}}. Häll direkt
+      på en skvätt av {{oxbuljong}}. Paprikapulver blir beskt om det bränns. Använd
+      sött ungerskt paprikapulver, inte rökt.
   - title: Sjud försiktigt
     description: >-
-      Lägg tillbaka köttet och fyll på buljong tills det precis täcks. Låt sjuda
-      mycket försiktigt under lock i 2–3 timmar, ibland längre. Det ska småputtra,
-      inte koka. Rör då och då och fyll på lite vatten om det kokar torrt.
+      Lägg tillbaka köttet och fyll på resten av buljongen tills det precis täcks.
+      Låt sjuda mycket försiktigt under lock i 2–3 timmar, ibland längre. Det ska
+      småputtra, inte koka. Rör då och då och fyll på lite vatten om det kokar torrt.
   - title: Paprika och potatis
     description: >-
-      Lägg i paprikan i grova bitar när ungefär 30 minuter återstår. Vill du ha
-      potatis i grytan lägger du i den samtidigt, i bitar på cirka 3 cm.
+      Lägg i {{rod-paprika}} i grova bitar när ungefär 30 minuter återstår. Vill du
+      ha {{potatis-fast-valfritt-i-grytan}} i grytan lägger du i den samtidigt, i
+      bitar på cirka 3 cm.
   - title: Smaka av
     description: >-
-      Smaka av med salt, peppar och eventuellt lite chili. Oxbuljong är redan
-      salt, så salta försiktigt. Är grytan för tunn, låt den sjuda utan lock en
-      stund. Köttet ska lätt gå att dela med en gaffel. Är det segt behövs mer
-      tid på svag värme, inte högre temperatur. Servera med bröd eller kokt
-      potatis om potatisen inte ligger i grytan, och en klick gräddfil vid sidan.
+      Smaka av med {{salt}}, {{svartpeppar}} och eventuellt {{farsk-chili-valfritt}}.
+      Oxbuljong är redan salt, så salta försiktigt. Är grytan för tunn, låt den
+      sjuda utan lock en stund. Köttet ska lätt gå att dela med en gaffel. Är det
+      segt behövs mer tid på svag värme, inte högre temperatur. Servera med bröd
+      eller kokt potatis om potatisen inte ligger i grytan, och
+      {{graddfil-till-servering}} vid sidan.
 dietaryInfo:
   vegetarian: false
   vegan: false

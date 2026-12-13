@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-05-31T19:00:52+02:00"
-updated: "2026-05-31T19:00:52+02:00"
+updated: "2026-12-13T19:30:00+01:00"
 
 title: Italienska köttbullar i tomatsås med spagetti
 basePortions: 4
@@ -103,13 +103,17 @@ stepGroups:
     steps:
       - title: Sväll ströbrödet
         description: |
-          Blanda ströbröd och mjölk i en stor bunke. Låt svälla i 5 minuter så
-          köttbullarna blir saftiga.
+          Blanda {{kottbullar-strobrod-eller-panko}} och {{kottbullar-mjolk}} i en
+          stor bunke. Låt svälla i 5 minuter så köttbullarna blir saftiga.
       - title: Blanda färsen
         description: |
-          Riv eller finhacka löken till köttbullarna. Blanda ner färs, ägg,
-          parmesan, lök, finriven vitlök, oregano, basilika, chiliflakes, salt,
-          svartpeppar och persilja. Blanda varsamt tills smeten precis går ihop.
+          Riv eller finhacka {{kottbullar-gul-lok}}. Blanda ner
+          {{kottbullar-blandfars}}, {{kottbullar-agg}},
+          {{kottbullar-riven-parmesan}}, löken, finriven
+          {{kottbullar-vitloksklyftor}}, {{kottbullar-torkad-oregano}},
+          {{kottbullar-torkad-basilika}}, {{kottbullar-chiliflakes}},
+          {{kottbullar-salt}}, {{kottbullar-svartpeppar}} och
+          {{kottbullar-bladpersilja}}. Blanda varsamt tills smeten precis går ihop.
       - title: Rulla köttbullar
         description: |
           Rulla smeten till köttbullar, ungefär 20–24 stycken. Fukta händerna
@@ -118,38 +122,43 @@ stepGroups:
     steps:
       - title: Bryn köttbullarna
         description: |
-          Hetta upp olivolja i en stor stekpanna eller gryta. Bryn köttbullarna
-          runtom tills de får fin färg. De behöver inte bli genomstekta. Lyft upp
-          dem och lägg åt sidan.
+          Hetta upp {{kottbullar-olivolja}} i en stor stekpanna eller gryta. Bryn
+          köttbullarna runtom tills de får fin färg. De behöver inte bli
+          genomstekta. Lyft upp dem och lägg åt sidan.
       - title: Fräs lök och vitlök
         description: |
-          Finhacka löken till såsen. Fräs den i olivolja i samma panna 4–5
-          minuter tills den mjuknar. Tillsätt hackad vitlök och tomatpuré och
-          fräs 1 minut till.
+          Finhacka {{tomatsas-gul-lok}}. Fräs den i {{tomatsas-olivolja}} i samma
+          panna 4–5 minuter tills den mjuknar. Tillsätt hackade
+          {{tomatsas-vitloksklyftor}} och {{tomatsas-tomatpure}} och fräs 1 minut
+          till.
       - title: Koka upp såsen
         description: |
-          Häll i rött vin om du använder det och låt koka ner någon minut. Tillsätt
-          krossade tomater och oregano. Låt såsen sjuda 10 minuter och smaka av
-          med salt, svartpeppar och lite socker eller honung vid behov.
+          Häll i {{tomatsas-rott-vin}} om du använder det och låt koka ner någon
+          minut. Tillsätt {{tomatsas-krossade-tomater}} och
+          {{tomatsas-torkad-oregano}}. Låt såsen sjuda 10 minuter och smaka av med
+          {{tomatsas-salt}}, {{tomatsas-svartpeppar}} och
+          {{tomatsas-strosocker-eller-honung}} vid behov.
       - title: Sjud köttbullarna klara
         description: |
           Lägg tillbaka köttbullarna i tomatsåsen. Sjud försiktigt utan lock i
           20–25 minuter tills köttbullarna är genomlagade och såsen har tjocknat.
-          Rör varsamt då och då och avsluta med färsk basilika.
+          Rör varsamt då och då och avsluta med {{tomatsas-farsk-basilika}}.
   - groupName: Pasta och servering
     steps:
       - title: Koka spagettin
         description: |
-          Koka spagettin al dente i väl saltat vatten enligt anvisningen på
-          förpackningen. Spara 1–2 dl pastavatten innan du häller av pastan.
+          Koka {{till-servering-spagetti}} al dente i väl saltat vatten enligt
+          anvisningen på förpackningen. Spara 1–2 dl pastavatten innan du häller
+          av pastan.
       - title: Vänd ihop pastan
         description: |
           Vänd spagettin med en del av tomatsåsen och lite pastavatten tills den
           blir blank och saftig.
       - title: Servera
         description: |
-          Lägg upp pastan med köttbullar och extra tomatsås. Toppa med riven
-          parmesan, färsk basilika eller bladpersilja och nymalen svartpeppar.
+          Lägg upp pastan med köttbullar och extra tomatsås. Toppa med
+          {{till-servering-riven-parmesan}} och
+          {{till-servering-farsk-basilika-eller-bladpersilja}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

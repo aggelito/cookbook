@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-08-04T16:30:19+02:00"
-updated: "2026-08-04T16:30:19+02:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: "Vietnamesisk biffgryta med citrongräs"
 basePortions: 4
@@ -77,17 +77,21 @@ stepGroups:
     steps:
       - title: "Skär köttet"
         description: >
-          Skär köttet i tunna strimlor mot fibrerna. Skiva paprika, sockerärtor och salladslök.
-          Koka jasminriset enligt anvisningarna på förpackningen.
+          Skär {{biffgryta-lovbiff-flankstek-eller-ryggbiff}} i tunna strimlor mot
+          fibrerna. Skiva {{biffgryta-rod-paprika}}, {{biffgryta-sockerartor}} och
+          {{till-servering-salladslokar}}. Koka {{till-servering-kokt-jasminris}}
+          enligt anvisningarna på förpackningen.
       - title: "Förbered aromaterna"
         description: >
-          Ta bort citrongräsets torra ytterblad och kapa den träiga toppen. Banka den ljusa,
-          mjuka delen med knivens baksida och finhacka den. Riv vitlök och ingefära, finhacka
-          chilin och skiva schalottenlöken tunt.
+          Ta bort de torra ytterbladen på {{biffgryta-citrongras}} och kapa den träiga
+          toppen. Banka den ljusa, mjuka delen med knivens baksida och finhacka den.
+          Riv {{biffgryta-vitloksklyftor}} och {{biffgryta-farsk-ingefara}}, finhacka
+          {{biffgryta-rod-chili}} och skiva {{biffgryta-schalottenlokar}} tunt.
       - title: "Bryn biffen"
         description: >
-          Hetta upp en stor stekpanna eller gryta ordentligt. Stek köttet hastigt i rapsolja,
-          gärna i två omgångar, tills det fått färg men fortfarande är rosa i mitten. Lägg åt sidan.
+          Hetta upp en stor stekpanna eller gryta ordentligt. Stek köttet hastigt i
+          {{biffgryta-rapsolja}}, gärna i två omgångar, tills det fått färg men
+          fortfarande är rosa i mitten. Lägg åt sidan.
   - groupName: "Gryta"
     steps:
       - title: "Fräs aromaterna"
@@ -96,23 +100,25 @@ stepGroups:
           samma panna i 2–3 minuter utan att vitlöken bränns.
       - title: "Koka såsen"
         description: >
-          Häll i kokosmjölk och vatten. Tillsätt fisksås och farinsocker. Låt sjuda utan lock
-          i cirka 8 minuter så att smakerna går ihop och såsen tjocknar något.
+          Häll i {{biffgryta-kokosmjolk}} och {{biffgryta-vatten}}. Tillsätt
+          {{biffgryta-fisksas}} och {{biffgryta-farinsocker}}. Låt sjuda utan lock i
+          cirka 8 minuter så att smakerna går ihop och såsen tjocknar något.
       - title: "Tillaga grönsakerna"
         description: >
           Lägg i paprika och sockerärtor. Sjud i 3–4 minuter så att de blir genomvarma men
           fortfarande har spänst.
       - title: "Avsluta med biff och lime"
         description: >
-          Lägg tillbaka köttet och eventuell köttsaft. Låt allt bli varmt i högst 1–2 minuter.
-          Ta grytan från värmen, pressa i saften från en lime och smaka av med mer fisksås,
-          socker eller lime vid behov.
+          Lägg tillbaka köttet och eventuell köttsaft. Låt allt bli varmt i högst 1–2
+          minuter. Ta grytan från värmen, pressa i saften från {{biffgryta-lime}}
+          och smaka av med mer fisksås, socker eller lime vid behov.
   - groupName: "Servering"
     steps:
       - title: "Lägg upp"
         description: >
-          Servera grytan direkt med jasminris. Toppa rikligt med koriander och salladslök och
-          lägg limeklyftor vid sidan.
+          Servera grytan direkt med riset. Toppa rikligt med
+          {{till-servering-farsk-koriander}} och salladslöken och lägg
+          {{till-servering-lime}} vid sidan.
 dietaryInfo:
   vegetarian: false
   vegan: false

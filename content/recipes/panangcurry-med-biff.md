@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-08-04T16:30:19+02:00"
-updated: "2026-08-04T16:30:19+02:00"
+updated: "2026-12-13T16:40:00+01:00"
 
 title: "Panangcurry med biff"
 basePortions: 4
@@ -68,36 +68,44 @@ stepGroups:
     steps:
       - title: "Skär köttet"
         description: >
-          Skär köttet i tunna strimlor mot fibrerna. Skiva paprikan, ansa bönorna och strimla
-          makrutlimebladen fint. Koka jasminriset enligt anvisningarna på förpackningen.
+          Skär {{panangcurry-lovbiff-flankstek-eller-ryggbiff}} i tunna strimlor mot
+          fibrerna. Skiva {{panangcurry-rod-paprika}}, ansa
+          {{panangcurry-haricots-verts}} och strimla {{panangcurry-makrutlimeblad}}
+          fint. Koka {{till-servering-kokt-jasminris}} enligt anvisningarna på
+          förpackningen.
       - title: "Bryn biffen"
         description: >
-          Hetta upp en stor stekpanna eller gryta ordentligt. Stek köttet hastigt i rapsolja,
-          gärna i två omgångar, tills det fått färg men fortfarande är rosa i mitten. Lägg åt sidan.
+          Hetta upp en stor stekpanna eller gryta ordentligt. Stek köttet hastigt i
+          {{panangcurry-rapsolja}}, gärna i två omgångar, tills det fått färg men
+          fortfarande är rosa i mitten. Lägg åt sidan.
   - groupName: "Curry"
     steps:
       - title: "Fräs currypastan"
         description: >
-          Sänk till medelvärme. Lägg ett par matskedar av den tjocka kokosgrädden från burkens
-          översta del i pannan och fräs currypastan i 1–2 minuter tills den doftar ordentligt.
+          Sänk till medelvärme. Lägg ett par matskedar av den tjocka grädden från
+          {{panangcurry-kokosmjolk}} i pannan och fräs {{panangcurry-panangcurrypasta}}
+          i 1–2 minuter tills den doftar ordentligt.
       - title: "Koka såsen"
         description: >
-          Häll i resten av kokosmjölken. Rör ner jordnötssmör, fisksås, socker och
-          makrutlimeblad. Låt sjuda utan lock i cirka 5 minuter.
+          Häll i resten av kokosmjölken. Rör ner {{panangcurry-jordnotssmor}},
+          {{panangcurry-fisksas}}, {{panangcurry-farinsocker-eller-palmsocker}} och
+          limebladen. Låt sjuda utan lock i cirka 5 minuter.
       - title: "Tillaga grönsakerna"
         description: >
-          Tillsätt paprika och haricots verts. Sjud i 4–5 minuter så att grönsakerna blir
+          Tillsätt paprikan och bönorna. Sjud i 4–5 minuter så att grönsakerna blir
           genomvarma men behåller lite spänst.
       - title: "Vänd ner köttet"
         description: >
-          Lägg tillbaka köttet och eventuell köttsaft. Låt allt bli varmt i högst 1–2 minuter
-          så att biffen inte blir seg. Smaka av med limesaft och justera sälta, sötma och hetta.
+          Lägg tillbaka köttet och eventuell köttsaft. Låt allt bli varmt i högst 1–2
+          minuter så att biffen inte blir seg. Smaka av med saften från
+          {{panangcurry-lime}} och justera sälta, sötma och hetta.
   - groupName: "Servering"
     steps:
       - title: "Lägg upp"
         description: >
-          Servera curryn direkt med jasminris. Toppa med grovhackade jordnötter, koriander och
-          tunt skivad chili.
+          Servera curryn direkt med riset. Toppa med grovhackade
+          {{till-servering-rostade-jordnotter}}, {{till-servering-farsk-koriander}} och
+          tunt skivad {{till-servering-rod-chili}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

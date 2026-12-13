@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-10T16:41:14+01:00"
-updated: "2025-11-15T21:14:41+01:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: "Krämiga misonudlar med klibbiga svampar"
 basePortions: 2
@@ -94,7 +94,9 @@ stepGroups:
     steps:
       - title: "Blanda marinaden"
         description: |
-          Rör ihop ljus soja, mörk soja, mirin och riven vitlök i en skål eller påse. Lägg i de kokta, skalade äggen.
+          Rör ihop {{agg-valfri-marinad-ljus-soja}}, {{agg-valfri-marinad-mork-soja}},
+          {{agg-valfri-marinad-mirin}} och riven {{agg-valfri-marinad-vitloksklyfta}}.
+          Lägg i de kokta, skalade {{agg-valfri-marinad-agg}}.
       - title: "Marinera"
         description: |
           Lägg ett hushållspapper ovanpå så att äggen hålls nedsänkta. Låt marinera i några timmar. Om de ska marinera längre eller över natten, späd med en skvätt vatten.
@@ -102,29 +104,45 @@ stepGroups:
     steps:
       - title: "Mixa buljongen"
         description: |
-          Mixa silkestofu och grönsaksbuljong slätt med stavmixer eller blender.
+          Mixa {{buljong-silkestofu}} och {{buljong-gronsaksbuljong}} slätt med
+          stavmixer eller blender.
       - title: "Fräs aromater"
         description: |
-          Hetta upp en skvätt olja i en kastrull, gryta eller wok. Tillsätt vitlök, ingefära och chili. För en slätare pastaliknande bas kan du först stöta detta i mortel. Fräs några minuter tills det doftar gott och precis börjar karamellisera.
+          Hetta upp en skvätt olja i en kastrull, gryta eller wok. Tillsätt
+          {{buljong-vitloksklyftor}}, {{buljong-ingefara}} och {{buljong-rod-chili}}.
+          För en slätare bas kan du först stöta detta i mortel. Fräs några minuter
+          tills det doftar gott och precis börjar karamellisera.
       - title: "Koka upp och smaksätt"
         description: |
-          Häll i tofu-buljongblandningen. Rör i miso, soja, risvinäger och en nypa socker. Låt sjuda försiktigt i ca 10 minuter så smakerna utvecklas. Smaka av med mer salt/soja, syra eller sötma vid behov.
+          Häll i tofu-buljongblandningen. Rör i {{buljong-misopasta}},
+          {{buljong-soja}}, {{buljong-risvinager}} och {{buljong-socker}}. Låt sjuda
+          försiktigt i cirka 10 minuter så smakerna utvecklas. Smaka av med mer
+          salt, soja, syra eller sötma vid behov.
   - groupName: "Stek svampen"
     steps:
       - title: "Bryn svampen"
         description: |
-          Hetta upp en stekpanna på hög värme. Tillsätt lite olja och stek svampen med snittytan nedåt tills den är krispig och gyllene. Vänd och stek andra sidan.
+          Hetta upp en stekpanna på hög värme. Tillsätt lite olja och stek
+          {{svamp-ostronskivling}} med snittytan nedåt tills den är krispig och
+          gyllene. Vänd och stek andra sidan.
       - title: "Gör den klibbig"
         description: |
-          Salta lätt, tillsätt en skvätt soja och ringla över honung/sirap. Låt puttra tills det blir klibbigt och karamelliserat.
+          Salta lätt, tillsätt en skvätt {{svamp-soja}} och ringla över
+          {{svamp-honung-eller-lonnsirap}}. Låt puttra tills det blir klibbigt och
+          karamelliserat.
   - groupName: "Montera"
     steps:
       - title: "Koka nudlar"
         description: |
-          Koka nudlarna enligt anvisningarna på förpackningen och sila av.
+          Koka {{till-servering-nudlar}} enligt anvisningarna på förpackningen och
+          sila av.
       - title: "Servera"
         description: |
-          Fördela nudlarna i skålar. Häll över buljongen. Toppa med den krispiga svampen och halverade marinerade ägg. Strö över salladslökens gröna delar och togarashi.
+          Fördela nudlarna i skålar. Häll över buljongen. Toppa med den krispiga
+          svampen och halverade marinerade ägg. Strö över
+          {{till-servering-salladslok-topping}} och {{till-servering-togarashi}}.
+          Avsluta med {{till-servering-havssalt}} och {{till-servering-svartpeppar}}
+          om du vill.
 dietaryInfo:
   vegetarian: true
   vegan: false

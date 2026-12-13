@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-04-20T09:32:11+02:00"
-updated: "2026-04-20T09:38:38+02:00"
+updated: "2026-12-13T16:35:44+01:00"
 
 title: Boeuf Bourguignon
 basePortions: 6
@@ -70,10 +70,12 @@ stepGroups:
     steps:
       - title: Förbered köttet
         description: >
-          Torka köttet ordentligt och skär i 3-4 cm stora tärningar. Salta och peppra.
+          Torka {{grytan-hogrev}} ordentligt och skär i 3-4 cm stora tärningar. Krydda med
+          {{grytan-salt}} och {{grytan-svartpeppar}}.
       - title: Stek fläsket
         description: >
-          Fräs det tärnade fläsket i en stor gryta tills det är knaperstekt. Ta ur fläsket men behåll fettet.
+          Fräs tärnad {{grytan-rokt-sidflask}} i en stor gryta tills det är knaperstekt. Ta
+          ur fläsket men behåll fettet.
       - title: Bryn köttet
         description: >
           Bryn köttet i omgångar i fläskfettet tills bitarna fått en mörkbrun yta. Lägg åt sidan.
@@ -81,18 +83,23 @@ stepGroups:
     steps:
       - title: Fräs grönsaker
         description: >
-          Sänk värmen och fräs skivade morötter och krossad vitlök. Pudra över vetemjöl och rör om.
+          Sänk värmen och fräs skivade {{grytan-morotter}} och krossade
+          {{grytan-vitloksklyftor}}. Pudra över {{grytan-vetemjol}} och rör om.
       - title: Sjud grytan
         description: >
-          Lägg tillbaka kött och fläsk. Tillsätt vin, buljong, tomatpuré och kryddor. Låt sjuda under lock i ca 2,5–3 timmar tills köttet är mört.
+          Lägg tillbaka kött och fläsk. Tillsätt {{grytan-rott-vin-garna-bourgogne}},
+          {{grytan-kottbuljong}}, {{grytan-tomatpure}}, {{grytan-timjan}} och
+          {{grytan-lagerblad}}. Låt sjuda under lock i ca 2,5–3 timmar tills köttet är mört.
   - groupName: Garnityr
     steps:
       - title: Förbered lök och svamp
         description: >
-          Bryn smålökarna och stek champinjonerna i smör i en separat panna tills de är gyllene.
+          Bryn {{garnityr-servering-smalok}} och stek {{garnityr-servering-champinjoner}} i
+          {{garnityr-servering-smor}} i en separat panna tills de är gyllene.
       - title: Slutför
         description: >
-          Vänd ner lök och svamp i grytan de sista 15 minuterna. Smaka av och toppa med persilja.
+          Vänd ner lök och svamp i grytan de sista 15 minuterna. Smaka av och toppa med
+          {{garnityr-servering-farsk-persilja}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

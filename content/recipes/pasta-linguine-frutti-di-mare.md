@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-05-25T17:44:27+02:00"
-updated: "2026-05-25T17:44:27+02:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: "Pasta linguine Frutti di Mare"
 basePortions: 4
@@ -66,29 +66,49 @@ stepGroups:
   - groupName: "Förberedelser"
     steps:
       - title: "Rensa musslorna"
-        description: "Skölj blåmusslorna noga. Släng trasiga musslor och musslor som inte stänger sig när du knackar på dem."
+        description: >-
+          Skölj {{pasta-och-skaldjur-farska-blamusslor}} noga. Släng trasiga musslor
+          och musslor som inte stänger sig när du knackar på dem.
       - title: "Förbered råvarorna"
-        description: "Hacka lök och vitlök. Halvera körsbärstomaterna, riv citronskalet, tärna fisken och hacka bladpersiljan."
+        description: >-
+          Hacka {{sas-gul-lok}} och {{sas-vitloksklyftor}}. Halvera
+          {{sas-korsbarstomater}}, riv skalet från {{sas-citron}}, tärna
+          {{pasta-och-skaldjur-blandad-fisk-till-exempel-lax-och-spatta}} och hacka
+          {{till-servering-bladpersilja}}.
   - groupName: "Musslor och sås"
     steps:
       - title: "Fräs lök och vitlök"
-        description: "Fräs lök och vitlök i rikligt med olivolja i en stor kastrull med lock i ett par minuter utan att de tar färg. Rör ner sardellcrèmen."
+        description: >-
+          Fräs löken och vitlöken i {{sas-olivolja}} i en stor kastrull med lock i ett
+          par minuter utan att de tar färg. Rör ner {{sas-sardellcreme}}.
       - title: "Koka musslorna"
-        description: "Höj värmen, tillsätt musslorna och rör om. Häll i vinet, lägg på lock och koka 3–4 minuter tills musslorna öppnat sig. Rör om någon gång under tiden."
+        description: >-
+          Höj värmen, tillsätt musslorna och rör om. Häll i {{sas-torrt-vitt-vin}},
+          lägg på lock och koka 3–4 minuter tills musslorna öppnat sig. Rör om någon
+          gång under tiden.
       - title: "Sila buljongen"
         description: "Lyft upp musslorna. Släng musslor som inte öppnat sig. Sila buljongen till en annan kastrull."
       - title: "Koka ihop såsen"
-        description: "Tillsätt körsbärstomaterna i buljongen och koka ihop 6–7 minuter. Smaka av med rivet citronskal, salt och svartpeppar."
+        description: >-
+          Tillsätt tomaterna i buljongen och koka ihop 6–7 minuter. Smaka av med det
+          rivna citronskalet, {{sas-salt}} och {{sas-svartpeppar}}.
   - groupName: "Pasta och servering"
     steps:
       - title: "Stek fisken"
-        description: "Stek fisken hastigt i olivolja på hög värme tills den får fin färg. Salta och peppra lätt."
+        description: >-
+          Stek fisken hastigt i olja på hög värme tills den får fin färg. Salta och
+          peppra lätt.
       - title: "Koka pastan"
-        description: "Koka linguinen al dente enligt anvisningen på förpackningen. Häll av pastan men spara gärna lite pastavatten."
+        description: >-
+          Koka {{pasta-och-skaldjur-linguine}} al dente enligt anvisningen på
+          förpackningen. Häll av pastan men spara gärna lite pastavatten.
       - title: "Värm musslorna"
         description: "Lägg tillbaka musslorna i såsen och värm försiktigt. Plocka gärna hälften av musslorna ur skalen om du vill göra pastan enklare att äta."
       - title: "Vänd ihop och servera"
-        description: "Vänd ner pastan i såsen tillsammans med räkor och stekt fisk. Späd med lite pastavatten om det behövs. Toppa med bladpersilja och ringla över olivolja."
+        description: >-
+          Vänd ner pastan i såsen tillsammans med {{pasta-och-skaldjur-skalade-rakor}}
+          och den stekta fisken. Späd med lite pastavatten om det behövs. Toppa med
+          persiljan och ringla över {{till-servering-olivolja}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

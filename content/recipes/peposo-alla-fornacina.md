@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-11-29T16:04:25+01:00"
-updated: "2026-11-29T19:09:19+01:00"
+updated: "2026-12-13T16:35:44+01:00"
 
 title: Peposo alla fornacina
 basePortions: 4
@@ -54,8 +54,8 @@ stepGroups:
     steps:
       - title: Skär köttet
         description: >-
-          Skär nötlägget i valnötsstora bitar. Behåll fettet. Klappa
-          bitarna torra. Använd en trång, tung gryta, helst av lera, så
+          Skär {{peposo-notlagg-urbenad}} i valnötsstora bitar. Behåll fettet.
+          Klappa bitarna torra. Använd en trång, tung gryta, helst av lera, så
           att vinet räcker till att täcka.
       - title: Bryn i eget fett
         description: >-
@@ -63,9 +63,11 @@ stepGroups:
           att det inte bränns fast.
       - title: Täck med vin och peppar
         description: >-
-          Häll på vinet så att det täcker köttet ordentligt. Rör i
-          pepparn och saltet till köttet. Pepparn ska kännas. Det är den
-          som namnet kommer av. Lägg i vitlöken hel om du använder den.
+          Häll på {{peposo-chianti-eller-annat-mustigt-rott}} så att det täcker
+          köttet ordentligt. Rör i {{peposo-svartpeppar-grovkrossad}} och
+          {{peposo-salt-till-kottet}}. Pepparn ska kännas. Det är den som
+          namnet kommer av. Lägg i {{peposo-vitlok-valfritt}} hel om du
+          använder den.
       - title: Sjud knappt
         description: >-
           Sjud på lägsta värme med flamskydd i ungefär 3 timmar. I ugn,
@@ -78,19 +80,21 @@ stepGroups:
     steps:
       - title: Koka potatisen
         description: >-
-          Skala potatisen och koka den mjuk i saltat vatten. Häll av
-          ordentligt.
+          Skala {{potatismos-valfritt-potatis-mjolig}} och koka den mjuk i
+          saltat vatten. Häll av ordentligt.
       - title: Mosa
         description: >-
-          Mosa potatisen med smöret och den varma mjölken. Salta med
-          saltet till moset och smaka av. Moset ska vara mjukt, inte
-          löst. Gör det medan köttet sjuder färdigt.
+          Mosa potatisen med {{potatismos-valfritt-smor}} och den varma
+          {{potatismos-valfritt-mjolk}}. Salta med
+          {{potatismos-valfritt-salt-till-moset}} och smaka av. Moset ska
+          vara mjukt, inte löst. Gör det medan köttet sjuder färdigt.
   - groupName: Servering
     steps:
       - title: Servera
         description: >-
-          Smaka av köttet med salt. Rosta brödet och bred köttet på det,
-          eller lägg det bredvid moset. Såsen ska klä bitarna.
+          Smaka av köttet med salt. Rosta {{peposo-brod-garna-osaltat}} och
+          bred köttet på det, eller lägg det bredvid moset. Såsen ska klä
+          bitarna.
 dietaryInfo:
   vegetarian: false
   vegan: false

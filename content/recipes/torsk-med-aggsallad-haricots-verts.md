@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-18T16:26:50+01:00"
-updated: "2025-11-18T16:26:50+01:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: Torsk med äggsallad & haricots verts
 basePortions: 4
@@ -66,31 +66,54 @@ stepGroups:
   - groupName: Äggsallad
     steps:
       - title: Koka ägg
-        description: Koka äggen 9–10 minuter så de blir fasta. Spola i kallt vatten och hacka grovt.
+        description: >-
+          Koka {{aggsallad-kramig-och-frasch-agg}} 9–10 minuter så de blir fasta.
+          Spola i kallt vatten och hacka grovt.
       - title: Blanda sås
-        description: Blanda majonnäs, dijon, citron, curry, dill och kapris.
+        description: >-
+          Blanda {{aggsallad-kramig-och-frasch-majonnas}},
+          {{aggsallad-kramig-och-frasch-dijonsenap}},
+          {{aggsallad-kramig-och-frasch-citronsaft}},
+          {{aggsallad-kramig-och-frasch-curry}},
+          {{aggsallad-kramig-och-frasch-dill-finhackad}} och
+          {{aggsallad-kramig-och-frasch-kapris-grovhackad}}.
       - title: Vänd ner ägg
         description: Rör ner äggen försiktigt i såsen.
       - title: Smaka av
-        description: Smaka av med salt och peppar. Låt gärna stå 10–15 min i kylen så smakerna sätter sig.
+        description: >-
+          Smaka av med {{aggsallad-kramig-och-frasch-salt}} och
+          {{aggsallad-kramig-och-frasch-peppar}}. Låt gärna stå 10–15 minuter i kylen
+          så smakerna sätter sig.
   - groupName: Torskfilé
     steps:
       - title: Förbered ugn
         description: Sätt ugnen på 125°C.
       - title: Krydda torsk
-        description: Salta och peppra torsken lätt och lägg den i en ugnsform.
+        description: >-
+          Krydda {{torskfile-saftig-och-mild-torskfile}} med
+          {{torskfile-saftig-och-mild-salt}} och
+          {{torskfile-saftig-och-mild-vitpeppar}} och lägg den i en ugnsform.
       - title: Tillsätt smör
-        description: Lägg en liten klick smör ovanpå torsken.
+        description: Lägg {{torskfile-saftig-och-mild-smor-eller-olja}} ovanpå torsken.
       - title: Baka
-        description: Baka tills innertemperaturen når 48–50°C (cirka 20–30 min beroende på tjocklek). Låt vila några minuter och pressa över lite citron vid servering.
+        description: >-
+          Baka tills innertemperaturen når 48–50 °C, cirka 20–30 minuter beroende på
+          tjocklek. Låt vila några minuter och pressa över
+          {{torskfile-saftig-och-mild-citron}} vid servering.
   - groupName: Haricots verts
     steps:
       - title: Koka vatten
         description: Koka upp lättsaltat vatten.
       - title: Sjud bönor
-        description: Sjud bönorna i 2 minuter tills de är klorofyll-gröna och fortfarande krispiga.
+        description: >-
+          Sjud {{haricots-verts-krispiga-och-grona-haricots-verts}} i 2 minuter tills
+          de är gröna och fortfarande krispiga.
       - title: Blanda med smör
-        description: Häll av och blanda direkt med lite smör/olja och en nypa salt. Riv gärna över lite citronzest eller svartpeppar.
+        description: >-
+          Häll av och blanda direkt med
+          {{haricots-verts-krispiga-och-grona-smor-eller-olivolja}} och
+          {{haricots-verts-krispiga-och-grona-salt}}. Riv gärna över lite citronzest
+          eller svartpeppar.
   - groupName: Servering
     steps:
       - title: Servera

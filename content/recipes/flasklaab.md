@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-12-12T19:46:27+01:00"
-updated: "2026-12-12T19:46:27+01:00"
+updated: "2026-12-13T16:35:44+01:00"
 
 title: Fläsklaab
 basePortions: 4
@@ -76,7 +76,7 @@ stepGroups:
     steps:
       - title: Rosta riset
         description: >-
-          Rosta det okokta jasminriset till rispulvret i en torr stekpanna på
+          Rosta {{laab-jasminris-okokt-till-rispulver}} i en torr stekpanna på
           medelvärme. Rör tills kornen är jämnt gyllene och doftar nötigt.
           Bränt ris smakar beskt.
       - title: Mortla
@@ -87,21 +87,23 @@ stepGroups:
     steps:
       - title: Blanda såsen
         description: >-
-          Plocka korianderbladen och spara dem hela till laaben. Finhacka
-          stammarna. Pressa limen och rör saften med fisksås, strösocker,
-          chiliflingor och stammarna tills sockret löst sig.
+          Plocka bladen från {{sas-koriander}} och spara dem hela till laaben.
+          Finhacka stammarna. Pressa {{sas-lime}} och rör saften med
+          {{sas-fisksas}}, {{sas-strosocker}}, {{sas-chiliflingor}} och stammarna
+          tills sockret löst sig.
   - groupName: Laab
     steps:
       - title: Förbered lök och mynta
         description: >-
-          Plocka myntabladen och spara dem hela. Finstrimla salladslök och
-          schalottenlök.
+          Plocka bladen från {{laab-mynta}} och spara dem hela. Finstrimla
+          {{laab-salladslok}} och {{laab-schalottenlok}}.
       - title: Stek färsen
         description: >-
-          Hetta upp oljan i en rymlig panna. Stek fläskfärsen på medelvärme
-          tills den är smulig, har fått lite färg och är genomstekt, utan
-          rosa. Rör ner den rivna vitlöken när färsen nästan är klar, så den
-          inte bränns. Salta lätt. Fisksåsen står för det mesta av sältan.
+          Hetta upp {{laab-neutral-olja}} i en rymlig panna. Stek {{laab-flaskfars}}
+          på medelvärme tills den är smulig, har fått lite färg och är
+          genomstekt, utan rosa. Rör ner riven {{laab-vitloksklyfta}} när färsen
+          nästan är klar, så den inte bränns. Salta med {{laab-salt}}. Fisksåsen
+          står för det mesta av sältan.
       - title: Vänd ner såsen
         description: >-
           Ta pannan från värmen. Vänd ner såsen, större delen av rispulvret,
@@ -112,12 +114,12 @@ stepGroups:
     steps:
       - title: Koka riset
         description: >-
-          Koka jasminriset till servering under tiden färsen steks.
+          Koka {{till-servering-jasminris}} under tiden färsen steks.
       - title: Lägg upp
         description: >-
-          Skiva avokado och gurka. Dela isbergssalladen i krispiga blad.
-          Servera laaben med riset och grönsakerna, och strö över resten av
-          rispulvret.
+          Skiva {{till-servering-avokado}} och {{till-servering-gurka}}. Dela
+          {{till-servering-isbergssallad}} i krispiga blad. Servera laaben med
+          riset och grönsakerna, och strö över resten av rispulvret.
 dietaryInfo:
   vegetarian: false
   vegan: false

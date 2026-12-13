@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-23T13:04:06+01:00"
-updated: "2025-11-23T13:04:06+01:00"
+updated: "2026-12-13T16:40:00+01:00"
 
 title: Klassisk pasta bolognese
 basePortions: 4
@@ -68,28 +68,37 @@ ingredients:
 steps:
   - title: Förbered grönsakerna
     description: |
-      Skala och finhacka lök, morot, selleri och vitlök. Ju finare du hackar desto mer "smälter" de in i såsen.
+      Skala och finhacka {{gul-lok}}, {{morot}}, {{stjalkselleri}} och
+      {{vitloksklyftor}}. Ju finare du hackar, desto mer smälter de in i såsen.
   - title: Fräs grönsakerna
     description: |
-      Hetta upp olivolja och smör i en stor gryta. Fräs lök, morot och selleri på medelvärme 5–10 minuter tills de blir mjuka och glansiga utan att ta för mycket färg. Tillsätt vitlöken mot slutet.
+      Hetta upp {{olivolja}} och {{smor}} i en stor gryta. Fräs löken, moroten
+      och sellerin på medelvärme 5–10 minuter tills de blir mjuka och glansiga
+      utan att ta för mycket färg. Tillsätt vitlöken mot slutet.
   - title: Bryn köttfärsen
     description: |
-      Höj värmen något, lägg i nötfärsen och bryn den ordentligt under omrörning så den blir smulig och får färg. Salta och peppra lätt.
+      Höj värmen något, lägg i {{notfars}} och bryn den ordentligt under
+      omrörning så den blir smulig och får färg. Salta och peppra lätt.
   - title: Tillsätt tomatpuré och vin
     description: |
-      Rör ner tomatpurén och låt fräsa 1–2 minuter. Häll i rött vin (om du använder det) och låt koka ner någon minut.
+      Rör ner {{tomatpure}} och låt fräsa 1–2 minuter. Häll i
+      {{rott-vin-kan-uteslutas}} om du använder det och låt koka ner någon minut.
   - title: Bygg upp såsen
     description: |
-      Tillsätt krossade tomater, buljong, mjölk, lagerblad, oregano och basilika. Rör om och låt koka upp.
+      Tillsätt {{krossade-tomater}}, {{notkottsbuljong}}, {{mjolk}},
+      {{lagerblad}}, {{torkad-oregano}} och {{torkad-basilika}}. Rör om och låt
+      koka upp.
   - title: Långsam sjudning
     description: |
       Sänk värmen så att såsen bara sjuder försiktigt utan lock. Låt puttra minst 60 minuter, gärna upp till 1,5–2 timmar. Rör om då och då och späd med lite vatten om det blir för tjockt.
   - title: Smaka av
     description: |
-      Ta upp lagerbladet. Smaka av med mer salt, svartpeppar och eventuellt lite extra oregano eller basilika.
+      Ta upp lagerbladet. Smaka av med {{salt}}, {{svartpeppar}} och eventuellt
+      lite mer oregano eller basilika.
   - title: Koka pastan
     description: |
-      Koka spaghetti enligt förpackningens anvisningar i väl saltat vatten. Spara gärna lite av pastavattnet.
+      Koka {{spaghetti}} enligt förpackningens anvisningar i väl saltat vatten.
+      Spara gärna lite av pastavattnet.
   - title: Servera
     description: |
       Blanda en del av köttfärssåsen med den nykokta pastan och lite pastavatten för en glansig och krämig känsla. Servera resten av såsen ovanpå. Toppa gärna med riven parmesan om du vill.

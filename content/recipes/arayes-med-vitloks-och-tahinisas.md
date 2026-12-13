@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-08-23T19:17:49+02:00"
-updated: "2026-08-23T19:17:49+02:00"
+updated: "2026-12-13T16:35:44+01:00"
 
 title: "Arayes med vitlöks- och tahinisås"
 basePortions: 4
@@ -112,14 +112,20 @@ stepGroups:
           Sätt ugnen på 175°C över- och undervärme.
       - title: "Gör köttfyllningen"
         description: >
-          Riv löken grovt och pressa ur så mycket vätska som möjligt. Riv vitlök och jalapeño fint.
-          Blanda nötfärs, lök, vitlök, jalapeño, tomatpuré, finhackad persilja och koriander,
-          olivolja, isvatten och samtliga kryddor. Arbeta ihop tills färsen är jämn och lätt klibbig.
+          Riv {{kottfyllning-gul-lok}} grovt och pressa ur så mycket vätska som möjligt. Riv
+          {{kottfyllning-vitloksklyftor}} och {{kottfyllning-jalapeno}} fint. Blanda
+          {{kottfyllning-notfars}}, löken, vitlöken, jalapeñon, {{kottfyllning-tomatpure}},
+          finhackad {{kottfyllning-farsk-bladpersilja}} och {{kottfyllning-farsk-koriander}},
+          {{kottfyllning-olivolja}}, {{kottfyllning-iskallt-vatten}}, {{kottfyllning-salt}},
+          {{kottfyllning-svartpeppar}}, {{kottfyllning-malen-spiskummin}},
+          {{kottfyllning-paprikapulver}}, {{kottfyllning-malen-kryddpeppar}},
+          {{kottfyllning-malen-koriander}}, {{kottfyllning-vitlokspulver}} och
+          {{kottfyllning-malen-kanel}}. Arbeta ihop tills färsen är jämn och lätt klibbig.
       - title: "Fyll pitabröden"
         description: >
-          Dela pitabröden och öppna fickorna försiktigt. Värm dem några sekunder i mikron om de
-          spricker lätt. Bred ut ett tunt, jämnt lager köttfyllning i varje halva, ända ut mot kanten.
-          Pensla utsidan med olivolja.
+          Dela {{pitabrod-pitabrod}} och öppna fickorna försiktigt. Värm dem några sekunder i mikron
+          om de spricker lätt. Bred ut ett tunt, jämnt lager köttfyllning i varje halva, ända ut mot
+          kanten. Pensla utsidan med {{pitabrod-olivolja-till-pensling}}.
   - groupName: "Tillaga"
     steps:
       - title: "Bryn arayes"
@@ -135,8 +141,12 @@ stepGroups:
     steps:
       - title: "Blanda såsen"
         description: >
-          Rör ihop yoghurt, tahini, fint riven vitlök, citronsaft, olivolja, salt och spiskummin.
-          Vänd ner finhackad persilja och koriander. Späd med lite vatten om såsen känns för tjock.
+          Rör ihop {{vitloks-och-tahinisas-grekisk-yoghurt}}, {{vitloks-och-tahinisas-tahini}},
+          fint riven {{vitloks-och-tahinisas-vitloksklyftor}}, saften från
+          {{vitloks-och-tahinisas-citron}}, {{vitloks-och-tahinisas-olivolja}},
+          {{vitloks-och-tahinisas-salt}} och {{vitloks-och-tahinisas-malen-spiskummin}}. Vänd ner
+          finhackad {{vitloks-och-tahinisas-farsk-bladpersilja}} och
+          {{vitloks-och-tahinisas-farsk-koriander}}. Späd med lite vatten om såsen känns för tjock.
       - title: "Servera"
         description: >
           Servera arayes varma och krispiga med vitlöks- och tahinisåsen vid sidan.

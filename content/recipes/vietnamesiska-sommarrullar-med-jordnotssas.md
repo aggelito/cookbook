@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-06-14T18:41:55+02:00"
-updated: "2026-06-14T18:41:55+02:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: "Vietnamesiska sommarrullar med jordnötssås"
 basePortions: 4
@@ -71,17 +71,34 @@ stepGroups:
   - groupName: "Förberedelser"
     steps:
       - title: "Gör såsen"
-        description: "Finhacka jordnötterna och blanda med hoisinsås, fisksås, pressad lime och vatten. Ställ åt sidan."
+        description: >-
+          Finhacka {{hoisin-och-jordnotssas-jordnotter}} och blanda med
+          {{hoisin-och-jordnotssas-hoisinsas}}, {{hoisin-och-jordnotssas-fisksas}},
+          saften från {{hoisin-och-jordnotssas-lime}} och
+          {{hoisin-och-jordnotssas-vatten}}. Ställ åt sidan.
       - title: "Förbered fyllningen"
-        description: "Koka glasnudlarna enligt anvisningen på förpackningen, skölj kallt och låt rinna av. Klipp dem gärna kortare så blir rullarna lättare att äta."
+        description: >-
+          Koka {{sommarrullar-glasnudlar}} enligt anvisningen på förpackningen, skölj
+          kallt och låt rinna av. Klipp dem gärna kortare så blir rullarna lättare att
+          äta.
       - title: "Skär grönsakerna"
-        description: "Riv salladen i bitar. Skär morot, gurka och salladslök i tunna strimlor. Plocka örterna."
+        description: >-
+          Riv {{sommarrullar-isbergssallad}} i bitar. Skär {{sommarrullar-morot}},
+          {{sommarrullar-gurka}} och {{sommarrullar-salladslokar}} i tunna strimlor.
+          Plocka {{sommarrullar-farsk-koriander}}, {{sommarrullar-farsk-mynta}} och
+          {{sommarrullar-thaibasilika}}.
   - groupName: "Montering"
     steps:
       - title: "Blöt rispappret"
-        description: "Fyll ett stort fat eller en skål med kallt vatten. Doppa ett rispapper i vattnet och vänd en gång, så att det blir blött men inte helt mjukt."
+        description: >-
+          Fyll ett stort fat eller en skål med kallt vatten. Doppa ett
+          {{sommarrullar-rispapper-stora}} i vattnet och vänd en gång, så att det blir
+          blött men inte helt mjukt.
       - title: "Fyll rullarna"
-        description: "Lägg rispappret på ett rent, slätt underlag. Lägg fyllningen ungefär 5 cm från kanten närmast dig: räkor, sallad, glasnudlar, böngroddar, morot, gurka, salladslök och färska örter."
+        description: >-
+          Lägg rispappret på ett rent, slätt underlag. Lägg fyllningen ungefär 5 cm
+          från kanten närmast dig: {{sommarrullar-skalade-rakor}}, sallad, nudlarna,
+          {{sommarrullar-bongroddar}}, morot, gurka, salladslök och örterna.
       - title: "Rulla ihop"
         description: "Rulla ett varv från dig, vik in sidorna och rulla sedan färdigt till en tät rulle. Upprepa med resten av rispappren och fyllningen."
       - title: "Servera"

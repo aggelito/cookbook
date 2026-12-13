@@ -1,6 +1,6 @@
 ---
 pubDate: "2021-05-04T11:22:00+02:00"
-updated: "2026-09-21T17:36:39+02:00"
+updated: "2026-12-13T16:35:44+01:00"
 
 title: Ugnsbakad lax med citron och chili
 basePortions: 4
@@ -53,25 +53,26 @@ ingredientGroups:
 steps:
   - title: Koka potatisen
     description: >-
-      Koka potatisen mjuk i lättsaltat vatten. Sätt samtidigt ugnen på 250 °C.
+      Koka {{citronpotatis-potatis}} mjuk i lättsaltat vatten. Sätt samtidigt ugnen
+      på 250 °C.
   - title: Förbered laxen
     description: >-
-      Ta bort eventuellt skinn från laxen och skär den i bitar, cirka 4 × 4 cm.
-      Lägg bitarna i en ugnsform.
+      Ta bort eventuellt skinn från {{lax-farsk-laxsida}} och skär den i bitar,
+      cirka 4 × 4 cm. Lägg bitarna i en ugnsform.
   - title: Smaksätt laxen
     description: >-
-      Tvätta och skiva en citron tunt och ta bort kärnorna. Skiva chilin. Lägg citron
-      och chili i formen, ringla över olivoljan och krydda med salt och 0,5 tsk
-      svartpeppar.
+      Tvätta och skiva {{lax-citron}} tunt och ta bort kärnorna. Skiva
+      {{lax-farsk-rod-chili}}. Lägg citron och chili i formen, ringla över
+      {{lax-olivolja}} och krydda med {{lax-salt}} och {{lax-svartpeppar}}.
   - title: Baka laxen
     description: >-
       Tillaga laxen mitt i ugnen i cirka 5 minuter, tills den precis är genomvarm och
       saftig. Ta ut formen och låt laxen vila övertäckt i cirka 5 minuter.
   - title: Blanda citronkrämen
     description: >-
-      Tvätta den andra citronen, finriv det yttersta skalet och pressa ur saften.
-      Blanda skal och saft med crème fraiche och 0,25 tsk svartpeppar. Smaka av med
-      salt.
+      Tvätta {{citronpotatis-citron}}, finriv det yttersta skalet och pressa ur
+      saften. Blanda skal och saft med {{citronpotatis-creme-fraiche-34}} och
+      {{citronpotatis-svartpeppar}}. Smaka av med {{citronpotatis-salt}}.
   - title: Gör citronpotatisen
     description: >-
       Häll av den färdigkokta potatisen och låt den ånga av. Låt potatisen vara kvar

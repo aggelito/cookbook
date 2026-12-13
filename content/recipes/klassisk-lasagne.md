@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-04-22T17:00:19+02:00"
-updated: "2026-04-22T17:00:19+02:00"
+updated: "2026-12-13T17:10:00+01:00"
 
 title: Klassisk lasagne
 basePortions: 6
@@ -88,35 +88,51 @@ stepGroups:
     steps:
       - title: Förbered grönsakerna
         description: |
-          Skala och finhacka gul lök, morot och stjälkselleri till samma storlek (soffritto). Finfördela vitlöksklyftorna. Mät upp samtliga ingredienser och ha dem redo.
+          Skala och finhacka {{bolognese-gul-lok}}, {{bolognese-morot}} och
+          {{bolognese-stjalkselleri}} till samma storlek. Finfördela
+          {{bolognese-vitloksklyftor}}.
   - groupName: Bolognese
     steps:
       - title: Svetta grönsakerna
         description: |
-          Hetta upp olivoljan i en stor tjockbottnad gryta på medelvärme. Tillsätt lök, morot och selleri. Svetta 8–10 minuter tills grönsakerna är mjuka och glansiga. Tillsätt vitlöken den sista minuten.
+          Hetta upp {{bolognese-olivolja}} i en stor tjockbottnad gryta på
+          medelvärme. Tillsätt löken, moroten och sellerin. Svetta 8–10 minuter
+          tills grönsakerna är mjuka och glansiga. Tillsätt vitlöken den sista
+          minuten.
       - title: Bryn nötfärsen
         description: |
-          Höj värmen och lägg i nötfärsen. Bryn under omrörning tills den är finfördelad och genomstekt, ca 5–7 minuter. Salta och peppra lätt.
+          Höj värmen och lägg i {{bolognese-notfars}}. Bryn under omrörning tills den
+          är finfördelad och genomstekt, cirka 5–7 minuter. Salta och peppra lätt.
       - title: Deglacera med vin
         description: |
-          Rör ner tomatpurén och fräs 1–2 minuter. Häll i rödvinet och skrapa loss stekrester från bottnen. Låt reducera 2–3 minuter tills vätskan nästan kokat bort.
+          Rör ner {{bolognese-tomatpure}} och fräs 1–2 minuter. Häll i
+          {{bolognese-rott-vin}} och skrapa loss stekrester från bottnen. Låt
+          reducera 2–3 minuter tills vätskan nästan kokat bort.
       - title: Bygg såsen
         description: |
-          Tillsätt krossade tomater, oregano och basilika. Rör om. Sänk värmen och låt puttra utan lock i minst 45 minuter under omrörning då och då.
+          Tillsätt {{bolognese-krossade-tomater}}, {{bolognese-torkad-oregano}} och
+          {{bolognese-torkad-basilika}}. Rör om. Sänk värmen och låt puttra utan
+          lock i minst 45 minuter.
       - title: Finish
         description: |
-          Rör i mjölken i slutet. Detta balanserar tomaternas syra och ger köttsåsen en rundare, mjukare karaktär. Smaka av med salt och peppar.
+          Rör i {{bolognese-mjolk}} i slutet. Det balanserar tomaternas syra. Smaka av
+          med {{bolognese-salt}} och {{bolognese-svartpeppar}}.
   - groupName: Béchamel
     steps:
       - title: Gör redning
         description: |
-          Smält smöret i en kastrull på medelvärme. När det slutat puttra, vispa ner vetemjölet och låt det fräs med under konstant omrörning i 1–2 minuter utan att ta färg (roux).
+          Smält {{bechamel-smor}} i en kastrull på medelvärme. När det slutat puttra,
+          vispa ner {{bechamel-vetemjol}} och låt det fräsa under konstant omrörning
+          i 1–2 minuter utan att ta färg.
       - title: Späd med mjölken gradvis
         description: |
-          Häll i mjölken i en tunn stråle under ständig vispning för att undvika klumpar. Fortsätt vispa tills såsen tjocknar och börjar koka.
+          Häll i {{bechamel-mjolk}} i en tunn stråle under ständig vispning så att det
+          inte blir klumpar. Fortsätt vispa tills såsen tjocknar och börjar koka.
       - title: Smaka av
         description: |
-          Dra kastrullen från värmen. Rör i muskotnöt, salt och vitpeppar. Konsistensen ska vara som en tunn gröt — den tjocknar ytterligare i ugnen.
+          Dra kastrullen från värmen. Rör i {{bechamel-muskotnot}}, {{bechamel-salt}}
+          och {{bechamel-vitpeppar}}. Konsistensen ska vara som en tunn gröt. Den
+          tjocknar ytterligare i ugnen.
   - groupName: Hopbakning och gräddning
     steps:
       - title: Förvärm ugnen
@@ -124,7 +140,11 @@ stepGroups:
           Sätt ugnen på 200°C varmluft.
       - title: Varva ingredienserna
         description: |
-          I en smord ugnsform (ca 30×20 cm): bred ut ett tunt lager bolognese i botten. Lägg ett lager lasagneplattor ovanpå. Fortsätt med bolognese, ett lager béchamel, riven parmesan och mozzarella. Upprepa 3–4 gånger och avsluta med béchamel och ost.
+          I en smord ugnsform, cirka 30×20 cm: bred ut ett tunt lager bolognese i
+          botten. Lägg ett lager {{ovrigt-lasagneplattor}} ovanpå. Fortsätt med
+          bolognese, ett lager béchamel, {{ovrigt-riven-parmesan}} och
+          {{ovrigt-riven-mozzarella}}. Upprepa 3–4 gånger och avsluta med béchamel
+          och ost.
       - title: Grädda
         description: |
           Grädda mitt i ugnen i 30–35 minuter tills ytan är gyllenbrun och bubblar.
