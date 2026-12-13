@@ -58,13 +58,17 @@ ingredients:
 steps:
   - title: Förbered kyckling och kryddor
     description: >-
-      Torka av kycklingen noga. För att maxa smaken, rosta de torra kryddorna
-      snabbt i en panna tills de doftar. Finhacka chilin (behåll kärnorna om du
-      vill ha äkta jamaicansk hetta, men var försiktig!).
+      Torka av {{kycklinglar-och-ben-viktigt-med-ben-for-morhet}} noga. Finhacka
+      {{scotch-bonnet-peppar-urkarnade-for-mindre-hetta}}. Behåll kärnorna om du
+      vill ha mer hetta.
   - title: Mixa jerk-pastan
     description: >-
-      Kör Scotch Bonnet, lök, salladslök, ingefära, vitlök, kryddor, soja, lime
-      och olja i en mixer till en grov pasta. Doften ska vara intensiv och kryddig.
+      Mixa chilin, {{gul-lok-hackad}}, {{salladslok}},
+      {{farsk-ingefara-skalad-och-hackad}}, {{vitloksklyftor}},
+      {{mald-kryddpeppar}}, {{farsk-timjan-eller-1-msk-torkad}},
+      {{brunt-socker-muscovadosocker-eller-farinsocker}}, {{japansk-soja}},
+      {{limejuice-farskpressad}}, {{rapsolja}}, {{salt}} och {{svartpeppar}} till
+      en grov pasta.
   - title: Långtidsmarinering
     description: >-
       Gör djupa snitt i kycklingen och massera in marinaden ordentligt, även

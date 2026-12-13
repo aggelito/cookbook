@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-06-04T13:04:45+02:00"
-updated: "2026-06-04T13:04:45+02:00"
+updated: "2026-12-13T12:50:42+01:00"
 
 title: Brasiliansk lemonad
 basePortions: 4
@@ -30,13 +30,13 @@ ingredients:
 steps:
   - title: Förbered limen
     description: >-
-      Skölj limen noga. Skär bort ändarna, dela limen i klyftor och ta bort
+      Skölj {{lime}} noga. Skär bort ändarna, dela limen i klyftor och ta bort
       kärnor och den tjockaste vita mittsträngen om den är tydlig.
   - title: Mixa snabbt
     description: >-
-      Lägg limeklyftor, kallt vatten, kondenserad mjölk och strösocker i en
-      blender. Pulsera eller mixa bara 10–15 sekunder, tills limen är grovt
-      sönderdelad. Mixa inte länge, då kan drycken bli besk.
+      Lägg limeklyftorna, {{kallt-vatten}}, {{sotad-kondenserad-mjolk}} och
+      {{strosocker}} i en blender. Pulsera eller mixa bara 10–15 sekunder, tills
+      limen är grovt sönderdelad. Mixa inte länge, då kan drycken bli besk.
   - title: Sila
     description: >-
       Sila drycken genom en finmaskig sil ner i en kanna. Pressa lätt med en
@@ -44,7 +44,7 @@ steps:
   - title: Smaka av och servera
     description: >-
       Smaka av med mer kondenserad mjölk eller socker om du vill ha den sötare.
-      Servera direkt i glas med mycket is.
+      Servera direkt i glas med mycket {{is}}.
 dietaryInfo:
   vegetarian: true
   vegan: false

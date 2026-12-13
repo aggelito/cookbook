@@ -53,4 +53,14 @@
       transparent 30rem
     );
   }
+
+  .step-qty {
+    white-space: nowrap;
+    border-radius: var(--radius-field);
+    background: color-mix(in oklab, var(--color-primary) 16%, transparent);
+    padding: 0 0.35em;
+    font-weight: 600;
+    color: var(--color-base-content);
+    font-variant-numeric: tabular-nums;
+  }
 }

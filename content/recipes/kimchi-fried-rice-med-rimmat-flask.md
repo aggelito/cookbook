@@ -53,9 +53,10 @@ ingredients:
 steps:
   - title: Förbered ingredienserna
     description: >
-      Skär fläsket i mindre bitar. Hacka kimchin grovt och spara 1 msk av spadet.
-      Skiva salladslöken och håll de vita och gröna delarna åtskilda. Finhacka vitlöken
-      och separera det kalla risets klumpar med händerna eller en gaffel.
+      Skär {{skivat-rimmat-flask}} i mindre bitar. Hacka {{kimchi}} grovt och
+      spara {{kimchispad}}. Skiva {{salladslok}} och håll de vita och gröna
+      delarna åtskilda. Finhacka {{vitloksklyfta}} och separera klumparna i
+      {{kallt-kokt-jasminris}} med händerna eller en gaffel.
   - title: Stek fläsket
     description: >
       Stek fläsket i en stor stekpanna eller wok på medelhög värme tills det är gyllene
@@ -63,21 +64,23 @@ steps:
       salt kan det först sjudas i vatten 1 minut och torkas torrt.
   - title: Fräs kimchin
     description: >
-      Höj till medelhög värme. Fräs kimchi, salladslökens vita delar och vitlök i
-      fläskfettet i 2 minuter. Rör ner gochujang och socker och stek ytterligare 30 sekunder.
+      Höj till medelhög värme. Fräs kimchin, salladslökens vita delar och vitlöken
+      i fläskfettet i 2 minuter. Rör ner {{gochujang}} och {{strosocker}} och
+      stek ytterligare 30 sekunder.
   - title: Stek riset
     description: >
-      Tillsätt riset och stek på hög värme i 3–5 minuter. Vänd och pressa isär riset tills
-      det är genomvarmt och börjar få lite färg. Rör ner kimchispad, sesamolja och det
-      stekta fläsket. Smaka av innan du tillsätter mer salt eller soja.
+      Tillsätt riset och stek på hög värme i 3–5 minuter. Vänd och pressa isär
+      riset tills det är genomvarmt och börjar få lite färg. Rör ner kimchispadet,
+      {{rostad-sesamolja}} och det stekta fläsket. Smaka av innan du tillsätter
+      mer salt eller soja.
   - title: Stek äggen
     description: >
-      Hetta upp neutral olja i en separat panna och stek äggen tills vitan har stelnat
-      men gulan fortfarande är krämig.
+      Hetta upp {{neutral-olja}} i en separat panna och stek {{agg}} tills vitan
+      har stelnat men gulan fortfarande är krämig.
   - title: Servera
     description: >
-      Fördela riset i två skålar. Toppa med stekt ägg, salladslökens gröna delar och
-      rostade sesamfrön. Servera direkt.
+      Fördela riset i två skålar. Toppa med stekt ägg, salladslökens gröna delar
+      och {{rostade-sesamfron}}. Servera direkt.
 dietaryInfo:
   vegetarian: false
   vegan: false

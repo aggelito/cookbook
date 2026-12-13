@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-12-09T14:31:43+01:00"
-updated: "2025-12-09T14:31:43+01:00"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: Korv stroganoff
 basePortions: 4
@@ -55,17 +55,27 @@ ingredients:
   - name: Ris (till servering)
 steps:
   - title: Förberedelser
-    description: Skär falukorven i stavar. Skala och skiva löken tunt. Finhacka vitlöken.
+    description: >-
+      Skär {{falukorv}} i stavar. Skala och skiva {{gul-lok}} tunt. Finhacka
+      {{vitloksklyfta}}.
   - title: Bryn korven
-    description: Hetta upp en stor stekpanna med smör eller olja och bryn korvstavarna på medelhög värme tills de får fin färg. Lyft ur och lägg åt sidan.
+    description: >-
+      Hetta upp {{smor-eller-rapsolja-till-stekning}} i en stor stekpanna och
+      bryn korvstavarna på medelhög värme tills de får färg. Lyft ur dem.
   - title: Fräs lök och tomatpuré
-    description: Sänk värmen något. Fräs lök och vitlök mjuka i samma panna. Tillsätt tomatpuré och paprikapulver och fräs cirka 1 minut.
+    description: >-
+      Sänk värmen något. Fräs lök och vitlök mjuka i samma panna. Tillsätt
+      {{tomatpure}} och {{paprikapulver}} och fräs cirka 1 minut.
   - title: Koka såsen
-    description: Rör ner dijonsenap, krossade tomater, vatten och grädde. Låt sjuda 5–10 minuter tills såsen tjocknar lätt.
+    description: >-
+      Rör ner {{dijonsenap}}, {{krossade-tomater}}, {{vatten}} och
+      {{vispgradde}}. Låt sjuda 5–10 minuter tills såsen tjocknar lätt.
   - title: Smaka av och lägg i korven
-    description: Lägg tillbaka korven. Smaka av med salt och peppar. Låt sjuda ytterligare 2–3 minuter. Strö eventuellt över hackad persilja.
+    description: >-
+      Lägg tillbaka korven. Smaka av med {{salt}} och {{svartpeppar}}. Låt sjuda
+      2–3 minuter till. Strö över hackad {{persilja-valfritt}} om du vill.
   - title: Servera
-    description: Servera korv stroganoff med nykokt ris och gärna en grönsallad.
+    description: Servera med {{ris-till-servering}} och gärna en grönsallad.
 dietaryInfo:
   vegetarian: false
   vegan: false

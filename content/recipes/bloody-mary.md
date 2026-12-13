@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-11-06T15:52:12+01:00"
-updated: "2026-11-06T15:52:12+01:00"
+updated: "2026-12-13T12:50:42+01:00"
 
 title: Bloody Mary
 basePortions: 4
@@ -46,24 +46,24 @@ ingredients:
 steps:
   - title: Kyl ner
     description: >-
-      Ställ vodkan och tomatjuicen kallt. Skaka tomatjuicen innan du mäter.
-      Använd ren tomatjuice, inte grönsaksjuice.
+      Ställ {{vodka}} och {{tomatjuice}} kallt. Skaka tomatjuicen innan du
+      mäter. Använd ren tomatjuice, inte grönsaksjuice.
   - title: Blanda basen
     description: >-
-      Rör ihop tomatjuice, citronjuice, worcestershiresås, tabascosås,
-      sellerisalt och peppar i en kanna. Smaka av. Den ska vara syrlig, salt
-      och lätt het. Tillsätt mer tabasco om du vill ha mer hetta, och mer
-      sellerisalt om den smakar platt. Vanlig worcestershiresås innehåller
-      ansjovis och maltvinäger av korn.
+      Rör ihop tomatjuicen, {{citronjuice-nypressad}}, {{worcestershiresas}},
+      {{tabascosas}}, {{sellerisalt}} och {{svartpeppar-nymald}} i en kanna.
+      Smaka av. Den ska vara syrlig, salt och lätt het. Tillsätt mer tabasco om
+      du vill ha mer hetta, och mer sellerisalt om den smakar platt. Vanlig
+      worcestershiresås innehåller ansjovis och maltvinäger av korn.
   - title: Rör med vodkan
     description: >-
-      Häll i vodkan och is. Rör försiktigt tills kannan känns kall, ungefär 20
-      sekunder. Skaka inte. Tomatjuice skummar och skiljer sig.
+      Häll i vodkan och {{is}}. Rör försiktigt tills kannan känns kall, ungefär
+      20 sekunder. Skaka inte. Tomatjuice skummar och skiljer sig.
   - title: Servera
     description: >-
-      Fyll höga glas med ny is och häll upp. Garnera med en selleristjälk och
-      en citronklyfta per glas. Utan is hör den hemma i ett lågt glas, silad.
-      Pepparrot, bacon och grönsaksjuice är senare påhitt.
+      Fyll höga glas med ny is och häll upp. Garnera med {{selleristjalk}} och
+      en klyfta {{citron-till-garnering}} per glas. Utan is hör den hemma i ett
+      lågt glas, silad. Pepparrot, bacon och grönsaksjuice är senare påhitt.
 dietaryInfo:
   vegetarian: false
   vegan: false

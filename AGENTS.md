@@ -49,6 +49,34 @@ Use familiar Swedish grocery-store terms and standard abbreviations:
 Keep preparation details in the steps unless they are needed to identify or measure an
 ingredient.
 
+### Ingredient amounts in steps
+
+Do not write an ingredient amount by hand in a step. Each ingredient has an id derived
+from its group name and its name. The id is not stored in frontmatter.
+
+The id is lowercase. Accents are folded (`å` and `ä` become `a`, `ö` becomes `o`). Any
+other character becomes a hyphen. With a group, the id is `<group-slug>-<ingredient-slug>`.
+Without a group, it is only the ingredient slug.
+
+- Group `Grekiska biffar med feta` and ingredient `Fetaost` → `grekiska-biffar-med-feta-fetaost`
+
+In the step text, write `{{grekiska-biffar-med-feta-fetaost}}`. The build replaces it with
+the ingredient name and its base amount, for example `fetaost (150 g)`. That amount uses
+the same portion scaler as the ingredient list.
+
+- The group in the id keeps two lines with the same name apart, such as oil for the patties
+  and oil for the potatoes.
+- A trailing parenthetical note, and any text after the first comma, is left out of the
+  visible step name. Both still count toward the id. `Pumpa, skalad och urkärnad` renders
+  as `pumpa`. `Färsk oregano (eller 1 tsk torkad)` renders as `färsk oregano`.
+- An ingredient without `amount` renders as the name only.
+- Put the placeholder in a YAML block scalar. A plain `{{` at the start of a YAML value can
+  be parsed as syntax.
+- Use the placeholder where the cook needs that line's amount. Do not repeat it for a later
+  `den` or `löken` in the same sentence.
+- The build fails if a placeholder does not match an ingredient, or if two ingredients in
+  one recipe produce the same id.
+
 ### Required chef review
 
 After creating or editing a recipe, review it as a cook and fix concrete problems before

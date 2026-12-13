@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-11-16T16:07:17+01:00"
-updated: "2026-11-16T16:07:17+01:00"
+updated: "2026-12-13T12:50:42+01:00"
 
 title: Gremolata
 basePortions: 4
@@ -26,14 +26,15 @@ ingredients:
 steps:
   - title: Förbered
     description: >-
-      Skölj citronen och persiljan. Torka persiljan ordentligt, våta blad
-      klumpar sig. Skrubba skalet om citronen inte är obehandlad.
+      Skölj {{citron-endast-det-gula-skalet}} och {{platt-persilja-endast-blad}}.
+      Torka persiljan ordentligt, våta blad klumpar sig. Skrubba skalet om
+      citronen inte är obehandlad.
   - title: Riv och hacka
     description: >-
-      Riv bara det gula skalet. Det vita är beskt. En medelstor citron ger
-      ungefär 1 msk. Skala vitlöken, ta bort den gröna grodden om den sticker
-      upp, och finhacka den så inga bitar blir kvar. Plocka bladen från
-      persiljan och finhacka dem.
+      Riv bara det gula skalet från {{citron-endast-det-gula-skalet}}. Det vita
+      är beskt. En medelstor citron ger ungefär 1 msk. Skala {{vitlok}}, ta bort
+      den gröna grodden om den sticker upp, och finhacka den så inga bitar blir
+      kvar. Plocka bladen från {{platt-persilja-endast-blad}} och finhacka dem.
   - title: Blanda
     description: >-
       Lägg skal, vitlök och persilja på brädan och hacka allt tillsammans tills

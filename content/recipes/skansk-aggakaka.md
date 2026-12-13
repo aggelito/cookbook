@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-05-13T16:32:04+02:00"
-updated: "2026-05-13T16:48:41+02:00"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: Skånsk äggakaka
 basePortions: 4
@@ -41,12 +41,12 @@ stepGroups:
     steps:
       - title: Gör smeten
         description: >
-          Vispa ihop vetemjöl, salt och hälften av mjölken till en klimpfri
-          smet. Vispa ner resten av mjölken och äggen.
+          Vispa ihop {{vetemjol}}, {{salt}} och hälften av {{mjolk}} till en klimpfri
+          smet. Vispa ner resten av mjölken och {{agg}}.
       - title: Skär fläsk och äpplen
         description: >
-          Skär fläsket i skivor eller strimlor. Kärna ur äpplena och skär dem i
-          skivor.
+          Skär {{rimmat-flask}} i skivor eller strimlor. Kärna ur {{applen}} och
+          skär dem i skivor.
       - title: Stek fläsk och äpplen
         description: >
           Stek fläsk och äpplen i en stekpanna tills fläsket fått fin färg och
@@ -55,9 +55,10 @@ stepGroups:
     steps:
       - title: Grädda på spisen
         description: >
-          Låt smöret bli ljusbrunt i en stor stekpanna. Häll i smeten och grädda
-          på medelstark värme tills kanterna börjar stelna. Stick i smeten med en
-          gaffel då och då så att lös smet rinner ner mot botten.
+          Låt {{smor-eller-margarin}} bli ljusbrunt i en stor stekpanna. Häll i
+          smeten och grädda på medelstark värme tills kanterna börjar stelna.
+          Stick i smeten med en gaffel då och då så att lös smet rinner ner mot
+          botten.
       - title: Vänd äggakakan
         description: >
           När äggakakan nästan har stelnat, lossa den runt kanten och vänd den
@@ -66,7 +67,7 @@ stepGroups:
       - title: Servera stekpannevarianten
         description: >
           Lägg upp äggakakan på fat och toppa med fläsket och äpplena. Servera
-          varm, gärna med lingonsylt.
+          varm, gärna med {{lingonsylt-till-servering}}.
   - groupName: Alternativ 2 - i ugn
     steps:
       - title: Förvärm ugnen
@@ -85,7 +86,7 @@ stepGroups:
       - title: Servera ugnsvarianten
         description: >
           Lägg upp äggakakan på fat och toppa med fläsket och äpplena. Servera
-          varm, gärna med lingonsylt.
+          varm, gärna med {{lingonsylt-till-servering}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

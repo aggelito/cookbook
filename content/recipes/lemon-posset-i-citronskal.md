@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-08-29T10:15:29+02:00"
-updated: "2026-08-29T10:15:29+02:00"
+updated: "2026-12-13T12:50:42+01:00"
 
 title: Lemon posset i citronskal
 basePortions: 8
@@ -34,20 +34,20 @@ ingredients:
 steps:
   - title: Förbered citronerna
     description: >-
-      Skölj citronerna och finriv skal motsvarande 1 msk innan de delas. Dela
+      Skölj {{citron}} och finriv {{finrivet-citronskal}} innan de delas. Dela
       citronerna på längden och gröp försiktigt ur fruktköttet utan att göra hål
-      i skalen. Pressa och sila juicen. Mät upp 0,83 dl och ställ citronhalvorna
-      stadigt i en form eller muffinsplåt.
+      i skalen. Pressa och sila juicen, och mät upp {{farskpressad-citronjuice}}.
+      Ställ citronhalvorna stadigt i en form eller muffinsplåt.
   - title: Koka gräddblandningen
     description: >-
-      Blanda vispgrädde, strösocker och citronskal i en liten kastrull. Värm på
-      medelvärme under ständig omrörning tills blandningen börjar sjuda. Sänk
-      värmen och låt sjuda försiktigt i 5 minuter medan du fortsätter röra.
+      Blanda {{vispgradde}}, {{strosocker}} och citronskalet i en liten kastrull.
+      Värm på medelvärme under ständig omrörning tills blandningen börjar sjuda.
+      Sänk värmen och låt sjuda försiktigt i 5 minuter medan du fortsätter röra.
   - title: Tillsätt citronjuicen
     description: >-
-      Ta kastrullen från värmen. Häll långsamt ner citronjuicen i en tunn stråle
-      under ständig omrörning. Blandningen börjar tjockna när syran möter
-      grädden.
+      Ta kastrullen från värmen. Häll långsamt ner {{farskpressad-citronjuice}} i
+      en tunn stråle under ständig omrörning. Blandningen börjar tjockna när
+      syran möter grädden.
   - title: Fyll citronhalvorna
     description: >-
       Fördela genast blandningen i de urgröpta citronhalvorna. Ställ dem direkt
@@ -55,7 +55,7 @@ steps:
       fast krämkonsistens.
   - title: Servera
     description: >-
-      Strö över lite krossat kandisocker precis före servering, eller servera
+      Strö över lite krossat {{kandisocker}} precis före servering, eller servera
       desserten som den är.
 dietaryInfo:
   vegetarian: true

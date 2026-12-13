@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-07T21:13:57+01:00"
-updated: "2025-11-10T22:41:59+01:00"
+updated: "2026-12-13T12:50:42+01:00"
 
 title: Svenska pannkakor
 basePortions: 4
@@ -37,19 +37,20 @@ ingredients:
 steps:
   - title: Blanda de torra ingredienserna
     description: |
-      Vispa ihop mjöl, socker och salt.
+      Vispa ihop {{vetemjol}}, {{strosocker}} och {{salt}}.
   - title: Blanda de blöta ingredienserna
     description: |
-      Vispa äggen och rör i mjölken.
+      Vispa {{agg}} och rör i {{mjolk}}.
   - title: Blanda samman
     description: >
       Vispa i de blöta ingredienserna i de torra till en slät smet.
   - title: Tillsätt smör och vila
     description: >
-      Smält 2 msk smör och rör ner. Låt smeten vila 10–15 minuter.
+      Smält {{smor}} och rör ner. Låt smeten vila 10–15 minuter.
   - title: Värm pannan
     description: >
-      Hetta upp en non-stick- eller crêpepanna på medelvärme. Tillsätt lite smör.
+      Hetta upp en non-stick- eller crêpepanna på medelvärme. Tillsätt
+      {{smor-till-stekning}}.
   - title: Grädda pannkakorna
     description: >
       Häll i lite smet och vinkla pannan så den blir tunn och jämn.

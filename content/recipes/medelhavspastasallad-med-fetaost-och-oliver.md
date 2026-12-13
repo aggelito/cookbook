@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-08-01T11:45:40+02:00"
-updated: "2026-08-01T11:45:40+02:00"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: "Medelhavspastasallad med fetaost och oliver"
 basePortions: 8
@@ -60,25 +60,31 @@ ingredients:
 steps:
   - title: Förbered löken och dressingen
     description: >
-      Skiva rödlöken tunt och lägg den i kallt vatten i 10 minuter så att smaken blir mildare.
-      Pressa 2 msk citronsaft i en skål och vispa ihop med olivolja, vitvinsvinäger, dijonsenap,
-      honung och svartpeppar. Smaka av med lite salt; fetaost, oliver och tomater ger redan mycket sälta.
+      Skiva {{rodlok}} tunt och lägg den i kallt vatten i 10 minuter så att
+      smaken blir mildare. Pressa saften från {{citron}} och vispa ihop med
+      {{olivolja}}, {{vitvinsvinager}}, {{dijonsenap}}, {{honung}} och
+      {{svartpeppar}}. Smaka av med lite {{salt}}. Fetaost, oliver och tomater
+      ger redan mycket sälta.
   - title: Koka pastan
     description: >
-      Koka pastan al dente enligt anvisningen på förpackningen. Häll av den och låt ånga av någon
-      minut. Blanda den fortfarande ljumma pastan med två tredjedelar av dressingen och låt svalna.
+      Koka {{kort-pasta-exempelvis-fusilli-eller-orecchiette}} al dente enligt
+      anvisningen på förpackningen. Häll av den och låt ånga av någon minut.
+      Blanda den fortfarande ljumma pastan med två tredjedelar av dressingen och
+      låt svalna.
   - title: Förbered resten
     description: >
-      Låt rödlöken rinna av ordentligt. Halvera oliverna, strimla de soltorkade tomaterna,
-      grovhacka örterna och smula fetaosten i stora bitar.
+      Låt rödlöken rinna av ordentligt. Halvera {{kalamataoliver-utan-karnor}},
+      strimla {{soltorkade-tomater-i-olja-avrunna}}, grovhacka
+      {{farsk-bladpersilja-eller-basilika}} och smula {{fetaost}} i stora bitar.
   - title: Blanda salladen
     description: >
       Vänd ihop den avsvalnade pastan med rödlök, oliver, soltorkade tomater, örter och fetaost.
       Tillsätt resten av dressingen efter behov. Förvara salladen kall om den inte ska serveras direkt.
   - title: Servera
     description: >
-      Vänd ner ruccola och solroskärnor strax före servering. Smaka av med citronsaft, svartpeppar
-      och vid behov lite salt. Servera rumstempererad.
+      Vänd ner {{ruccola}} och {{rostade-solroskarnor}} strax före servering.
+      Smaka av med mer citronsaft och peppar, och vid behov lite salt. Servera
+      rumstempererad.
 dietaryInfo:
   vegetarian: true
   vegan: false

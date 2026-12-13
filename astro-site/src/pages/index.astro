@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import { expandIngredientText, flattenIngredients } from "../lib/ingredientRef";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const recipes = (await getCollection("recipes")).sort((a, b) => {
@@ -20,11 +21,18 @@ const getSearchText = (recipe: (typeof recipes)[number]) => {
     ),
   ];
 
+  const ingredients = flattenIngredients(recipe.data);
   const stepText = [
-    ...(recipe.data.steps ?? []).flatMap((step) => [step.title, step.description]),
+    ...(recipe.data.steps ?? []).flatMap((step) => [
+      step.title,
+      expandIngredientText(step.description, ingredients, recipe.data.title),
+    ]),
     ...(recipe.data.stepGroups ?? []).flatMap((group) => [
       group.groupName,
-      ...group.steps.flatMap((step) => [step.title, step.description]),
+      ...group.steps.flatMap((step) => [
+        step.title,
+        expandIngredientText(step.description, ingredients, recipe.data.title),
+      ]),
     ]),
   ];
 

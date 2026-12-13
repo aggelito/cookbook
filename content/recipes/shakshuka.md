@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-07-21T16:37:35+02:00"
-updated: "2026-07-21T16:37:35+02:00"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: Shakshuka
 basePortions: 4
@@ -64,29 +64,32 @@ ingredients:
 steps:
   - title: Förbered grönsakerna
     description: >
-      Hacka löken. Kärna ur paprikan och skär den i små tärningar. Finhacka vitlöken.
+      Hacka {{gul-lok}}. Kärna ur {{rod-paprika}} och skär den i små tärningar.
+      Finhacka {{vitloksklyftor}}.
   - title: Mjuka upp lök och paprika
     description: >
-      Värm olivoljan i en stor stekpanna med lock på medelvärme. Stek lök och paprika
-      i 7–8 minuter tills de har mjuknat utan att få för mycket färg.
+      Värm {{olivolja}} i en stor stekpanna med lock på medelvärme. Stek lök och
+      paprika i 7–8 minuter tills de har mjuknat utan att få för mycket färg.
   - title: Fräs kryddorna
     description: >
-      Tillsätt vitlök, tomatpuré, spiskummin, paprikapulver och chiliflakes. Fräs under
-      omrörning i 1 minut så att kryddorna börjar dofta.
+      Tillsätt vitlöken, {{tomatpure}}, {{spiskummin}}, {{rokt-paprikapulver}} och
+      {{chiliflakes}}. Fräs under omrörning i 1 minut så att kryddorna börjar
+      dofta.
   - title: Koka tomatsåsen
     description: >
-      Häll i krossade tomater och tillsätt socker, salt och svartpeppar. Låt såsen sjuda
-      utan lock i 12–15 minuter tills den har tjocknat. Smaka av; såsen ska vara fyllig,
-      lätt het och välkryddad innan äggen tillsätts.
+      Häll i {{krossade-tomater}} och tillsätt {{strosocker}}, {{salt}} och
+      {{svartpeppar}}. Låt såsen sjuda utan lock i 12–15 minuter tills den har
+      tjocknat. Smaka av. Såsen ska vara fyllig, lätt het och välkryddad innan
+      äggen läggs i.
   - title: Tillaga äggen
     description: >
-      Gör sex gropar i såsen och knäck ett ägg i varje. Smula fetaosten runt äggen.
-      Lägg på locket och sjud på låg värme i 6–10 minuter, tills vitorna har stelnat men
-      gulorna fortfarande är krämiga. Tiden beror på pannans storlek och önskad äggula.
+      Gör sex gropar i såsen och knäck {{agg}}, ett i varje grop. Smula
+      {{fetaost}} runt äggen. Lägg på locket och sjud på låg värme i 6–10
+      minuter, tills vitorna har stelnat men gulorna fortfarande är krämiga.
   - title: Servera
     description: >
-      Grovhacka persilja eller koriander och strö över shakshukan. Servera direkt ur
-      pannan med bröd att doppa i såsen.
+      Grovhacka {{farsk-persilja-eller-koriander}} och strö över. Servera direkt
+      ur pannan med {{brod-till-servering}} att doppa i såsen.
 dietaryInfo:
   vegetarian: true
   vegan: false

@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-07T17:56:24+01:00"
-updated: "2025-11-25T12:19:48+01:00"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: Raggmunkar med fläsk
 basePortions: 4
@@ -45,28 +45,30 @@ ingredients:
 steps:
   - title: Förbered potatisen
     description: |
-      Skala och grovriv potatisen. Krama ur vätskan i en kökshandduk.
+      Skala och grovriv {{potatis}}. Krama ur vätskan i en kökshandduk.
   - title: Rör ihop smeten
     description: |
-      Blanda potatis med mjöl, ägg, mjölk och salt. Tillsätt ev. riven lök.
-      Rör till en tjock smet.
+      Blanda potatisen med {{vetemjol}}, {{agg}}, {{mjolk}} och {{salt}}.
+      Tillsätt riven {{lok-valfritt}} om du vill. Rör till en tjock smet.
   - title: Värm pannan
     description: |
-      Hetta upp smör/olja i en stor stekpanna på medelhög värme.
+      Hetta upp {{smor-eller-olja-till-stekning}} i en stor stekpanna på
+      medelhög värme.
   - title: Förbered rårörda lingon
     description: |
-      Blanda lingon och strösocker i en skål. Rör om då och då tills sockret lösts upp
-      och bären släppt lite saft. Låt stå medan du gör raggmunkarna.
+      Blanda {{lingon-frysta-eller-farska}} och {{strosocker}}. Rör om då och då
+      tills sockret lösts upp och bären släppt lite saft. Låt stå medan du gör
+      raggmunkarna.
   - title: Stek raggmunkar
     description: |
       Klicka i smet och platta till. Stek 3–4 min per sida tills gyllene och
       krispiga. Låt rinna av på papper. Upprepa.
   - title: Stek fläsket
     description: |
-      Stek sidfläsk/bacon i stekpanna tills krispigt, ca 5–7 min.
-      För mindre stekos kan du istället tillaga fläsket i ugnen:
-      Lägg skivorna på en plåt med bakplåtspapper och tillaga i 225°C (200°C varmluft)
-      i ca 10–15 minuter tills fläsket är gyllene och krispigt.
+      Stek {{sidflask-eller-bacon}} i stekpanna tills det är krispigt, cirka 5–7
+      minuter. För mindre stekos kan du lägga skivorna på en plåt med
+      bakplåtspapper och tillaga i 225 °C, eller 200 °C varmluft, i cirka 10–15
+      minuter.
   - title: Servera
     description: |
       Servera raggmunkar med krispigt fläsk och rårörda lingon.

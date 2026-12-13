@@ -1,4 +1,5 @@
 import { getCollection } from "astro:content";
+import { expandIngredientText, flattenIngredients, type IngredientLine } from "../lib/ingredientRef";
 
 type SearchItem = {
   type: "recipe";
@@ -22,6 +23,8 @@ export async function GET() {
   const recipes = await getCollection("recipes");
 
   const items: SearchItem[] = recipes.map((recipe) => {
+    const title = recipe.data.title ?? recipe.id;
+    const ingredients: IngredientLine[] = flattenIngredients(recipe.data);
     const ingredientText = joinText([
       ...(recipe.data.ingredients ?? []).map((ingredient) => ingredient.name),
       ...(recipe.data.ingredientGroups ?? []).flatMap((group) => [
@@ -31,14 +34,19 @@ export async function GET() {
     ]);
 
     const stepText = joinText([
-      ...(recipe.data.steps ?? []).flatMap((step) => [step.title, step.description]),
+      ...(recipe.data.steps ?? []).flatMap((step) => [
+        step.title,
+        expandIngredientText(step.description, ingredients, title),
+      ]),
       ...(recipe.data.stepGroups ?? []).flatMap((group) => [
         group.groupName,
-        ...group.steps.flatMap((step) => [step.title, step.description]),
+        ...group.steps.flatMap((step) => [
+          step.title,
+          expandIngredientText(step.description, ingredients, title),
+        ]),
       ]),
     ]);
 
-    const title = recipe.data.title ?? recipe.id;
     const description = recipe.data.description ?? "";
     const content = joinText([
       title,

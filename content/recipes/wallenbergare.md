@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-04-20T17:59:06+02:00"
-updated: "2026-04-20T18:07:56+02:00"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: Klassiska Wallenbergare
 basePortions: 4
@@ -50,25 +50,26 @@ ingredients:
 steps:
   - title: Förbered färsen
     description: >-
-      Se till att alla ingredienser är riktigt kalla. Blanda kalvfärsen med salt
-      och vitpeppar i en bunke. Arbeta i äggulorna, en i taget.
+      Se till att allt är riktigt kallt. Blanda {{kalvfars-finmalen}} med {{salt}}
+      och {{vitpeppar}}. Arbeta i {{aggulor}}, en i taget.
   - title: Tillsätt grädden
     description: >-
-      Rör ner vispgrädden lite i taget. Arbeta färsen smidig men rör inte för
-      mycket så att den blir varm eller tappar sin luftighet.
+      Rör ner {{vispgradde-kall}} lite i taget. Arbeta färsen smidig men rör inte
+      för mycket så att den blir varm eller tappar sin luftighet.
   - title: Forma biffarna
     description: >-
-      Forma färsen till åtta små eller fyra stora, runda biffar. Vänd dem försiktigt i ströbröd
-      på en tallrik.
+      Forma färsen till åtta små eller fyra stora, runda biffar. Vänd dem
+      försiktigt i {{strobrod-garna-panko-eller-ljust-brod}}.
   - title: Stek wallenbergarna
     description: >-
-      Hetta upp smör i en stekpanna på medelvärme. Stek biffarna cirka 3–4 minuter
-      per sida tills de är gyllenbruna och precis genomstekta. Sänk värmen om
-      ströbrödet får färg för snabbt.
+      Hetta upp {{smor-till-stekning}} i en stekpanna på medelvärme. Stek
+      biffarna cirka 3–4 minuter per sida tills de är gyllenbruna och precis
+      genomstekta. Sänk värmen om ströbrödet får färg för snabbt.
   - title: Servera
     description: >-
-      Servera genast med nylagat potatismos, kokta gröna ärter, rårörda lingon och
-      en generös skvätt skirat smör över biffarna.
+      Servera genast med mos på {{potatis-till-mos}}, kokta
+      {{grona-arter-till-servering}}, {{rarorda-lingon-till-servering}} och
+      {{skirat-smor-till-servering}} över biffarna.
 dietaryInfo:
   vegetarian: false
   vegan: false

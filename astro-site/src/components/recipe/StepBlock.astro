@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import { expandIngredientHtml, type IngredientLine } from "../../lib/ingredientRef";
 
 type Recipe = CollectionEntry<"recipes">;
 type Step = NonNullable<Recipe["data"]["steps"]>[number];
@@ -8,10 +9,13 @@ interface Props {
   step: Step;
   stepId: string;
   recipeId: string;
+  recipeTitle: string;
   index: number;
+  ingredients?: IngredientLine[];
 }
 
-const { step, stepId, recipeId, index } = Astro.props;
+const { step, stepId, recipeId, recipeTitle, index, ingredients = [] } = Astro.props;
+const description = expandIngredientHtml(step.description, ingredients, recipeTitle);
 ---
 
 <div
@@ -30,7 +34,7 @@ const { step, stepId, recipeId, index } = Astro.props;
       </span>
       <div class="min-w-0 flex-1">
         <h3 class="m-0 text-lg font-semibold leading-snug text-base-content">{step.title}</h3>
-        <div class="mt-2 leading-7 text-base-content/65" set:html={step.description} />
+        <div class="mt-2 leading-7 text-base-content/80" set:html={description} />
       </div>
     </div>
   </div>

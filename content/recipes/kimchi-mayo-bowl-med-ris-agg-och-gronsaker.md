@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-09T21:35:00+01:00"
-updated: "2025-11-15T21:14:41+01:00"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: Kimchi-mayo bowl med ris, ägg & grönsaker
 basePortions: 2
@@ -46,16 +46,21 @@ ingredients:
 steps:
   - title: Förbered basen
     description: >
-      Värm riset om det är kallt och lägg det i botten av två skålar.
+      Värm {{kokt-ris-garna-kallt-som-varms-upp}} om det är kallt och lägg det i
+      botten av två skålar.
   - title: Lägg på grönsaker
     description: >
-      Strimla moroten och skiva gurkan. Lägg morot, gurka och spenat eller sallad i små högar. Tillsätt ev. edamame eller majs.
+      Strimla {{morot}} och skiva {{gurka}}. Lägg morot, gurka och
+      {{spenat-eller-sallad}} i små högar. Tillsätt ev.
+      {{edamame-eller-majs-valfritt}}.
   - title: Tillaga äggen
     description: >
-      Stek eller pochera äggen och lägg ett ägg på varje skål.
+      Stek eller pochera {{agg}} och lägg ett ägg på varje skål.
   - title: Toppa och servera
     description: >
-      Toppa med kimchi, kimchi-mayo, lite soja och sesamfrön eller rostad lök. Servera direkt medan riset är varmt och grönsakerna är krispiga.
+      Toppa med {{kimchi}}, {{kimchi-mayo}}, {{soja}} och
+      {{sesamfron-eller-rostad-lok}}. Servera direkt medan riset är varmt och
+      grönsakerna är krispiga.
 dietaryInfo:
   vegetarian: true
   vegan: false

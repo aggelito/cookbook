@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-04-19T17:51:47Z"
-updated: "2026-04-19T17:51:47Z"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: Kycklingsoppa
 basePortions: 4
@@ -44,13 +44,22 @@ ingredients:
     unit: nypa
 steps:
   - title: Förberedelser
-    description: Tina kycklingen (om fryst används). Ansa, skölj, skala och skär grönsakerna i ca 1 cm stora tärningar.
+    description: >-
+      Tina {{kycklingfileer-a-ca-175-g}} om de är frysta. Ansa, skölj och skala
+      {{morotter-a-ca-100-g}}, {{purjolok}} och {{potatisar-a-ca-100-g}}, och
+      skär dem i tärningar på cirka 1 cm.
   - title: Koka upp buljong
-    description: Lägg grönsakerna och lagerbladet i en gryta. Häll på vatten och lägg i smulade buljongtärningar och koka upp.
+    description: >-
+      Lägg grönsakerna och {{lagerblad}} i en gryta. Häll på {{vatten}} och
+      smula i {{honsbuljongtarningar}}. Koka upp.
   - title: Tillsätt kyckling
-    description: Skär kycklingen i ca 1 cm stora tärningar och tillsätt i grytan. Koka upp och skumma av. Koka sakta i 5-10 minuter, eller till potatis och morötter är mjuka.
+    description: >-
+      Skär kycklingen i tärningar på cirka 1 cm och lägg i grytan. Koka upp och
+      skumma av. Koka sakta i 5–10 minuter, tills potatis och morötter är mjuka.
   - title: Smaka av och servera
-    description: Hacka persiljan. Smaka av soppan med salt och peppar. Tillsätt persiljan och servera.
+    description: >-
+      Hacka {{farsk-persilja-1-kruka-motsvarar-ca-3-msk-fryst}}. Smaka av med
+      {{salt}} och {{svartpeppar}}. Rör ner persiljan och servera.
 dietaryInfo:
   vegetarian: false
   vegan: false

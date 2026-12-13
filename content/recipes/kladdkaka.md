@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-07T22:19:58+01:00"
-updated: "2025-11-12T19:33:50+01:00"
+updated: "2026-12-13T12:50:42+01:00"
 
 title: Klassisk kladdkaka
 basePortions: 8
@@ -44,17 +44,18 @@ ingredients:
 steps:
   - title: Förbered ugnen
     description: >-
-      Sätt ugnen på 175 °C och smörj en rund bakform på cirka 22 cm i diameter.
-      Bröa formen lätt med ströbröd.
+      Sätt ugnen på 175 °C. Smörj en rund bakform på cirka 22 cm i diameter med
+      {{smor-till-formen}} och bröa den lätt med {{strobrod-till-formen}}.
   - title: Smält smöret
     description: >-
-      Smält smöret i en kastrull på låg värme. Låt svalna något så att det blir
+      Smält {{smor}} i en kastrull på låg värme. Låt svalna något så att det blir
       ljummet.
   - title: Blanda ihop smeten
     description: >-
-      Vispa ihop ägg, socker och vaniljsocker i en bunke tills det blir lätt och
-      luftigt. Sikta ner kakao, mjöl och salt och vänd försiktigt ihop till en
-      jämn smet. Rör slutligen ner det smälta smöret.
+      Vispa ihop {{agg}}, {{strosocker}} och {{vaniljsocker}} i en bunke tills det
+      blir lätt och luftigt. Sikta ner {{kakaopulver}}, {{vetemjol}} och {{salt}}
+      och vänd försiktigt ihop till en jämn smet. Rör slutligen ner det smälta
+      smöret.
   - title: Grädda kakan
     description: >-
       Häll smeten i formen och jämna till ytan. Grädda mitt i ugnen i 18–20

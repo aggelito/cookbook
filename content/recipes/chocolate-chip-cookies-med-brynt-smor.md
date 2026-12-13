@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-09-19T13:18:46+02:00"
-updated: "2026-09-19T13:18:46+02:00"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: Chocolate chip cookies med brynt smör
 basePortions: 16
@@ -50,26 +50,26 @@ steps:
   - title: Förbered ugnen och plåtarna
     description: >-
       Sätt ugnen på 190 °C över- och undervärme med ett galler i mitten. Klä två
-      stora plåtar med bakplåtspapper. Blanda vetemjöl och bikarbonat i en bunke.
+      stora plåtar med bakplåtspapper. Blanda {{vetemjol}} och {{bikarbonat}}.
   - title: Bryn smöret
     description: >-
-      Smält 141 g smör i en ljus stekpanna eller kastrull på medelhög värme.
-      Fortsätt värma under ständig rörelse tills smöret är mörkt gyllene och
-      doftar nötigt, cirka 1–3 minuter efter att det smält. Ta från värmen och
-      rör ner de återstående 57 g kalla smöret tills det har smält helt.
+      Smält {{osaltat-smor-till-bryning}} i en ljus stekpanna eller kastrull på
+      medelhög värme. Fortsätt värma under ständig rörelse tills smöret är mörkt
+      gyllene och doftar nötigt, cirka 1–3 minuter efter att det smält. Ta från
+      värmen och rör ner {{osaltat-smor-kallt}} tills det har smält helt.
   - title: Blanda smeten
     description: >-
-      Häll smöret i en stor värmetålig bunke. Vispa ner strösocker, farinsocker,
-      salt och vanilj. Tillsätt ägget och äggulan och vispa i 30 sekunder tills
-      blandningen är slät.
+      Häll smöret i en stor värmetålig bunke. Vispa ner {{strosocker}},
+      {{morkt-farinsocker}}, {{fint-salt}} och {{vaniljextrakt}}. Tillsätt {{agg}}
+      och {{aggula}} och vispa i 30 sekunder tills blandningen är slät.
   - title: Vispa och låt vila
     description: >-
       Låt smeten stå i 3 minuter och vispa sedan i 30 sekunder. Upprepa vila och
       vispning ytterligare två gånger. Smeten ska bli tjock, slät och blank.
   - title: Gör färdigt degen
     description: >-
-      Vänd ner mjölblandningen med en slickepott eller träsked tills den precis
-      har gått ihop. Rör ner den hackade chokladen och kontrollera att inga
+      Vänd ner mjölblandningen med en slickepott tills den precis har gått ihop.
+      Rör ner {{mork-choklad-55-65-grovhackad}} och kontrollera att inga
       mjölfickor finns kvar.
   - title: Forma kakorna
     description: >-

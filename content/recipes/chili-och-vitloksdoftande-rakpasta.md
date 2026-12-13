@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-04-20T12:15:41+02:00"
-updated: "2026-04-20T12:15:41+02:00"
+updated: "2026-12-13T13:00:00+01:00"
 
 title: Chili- och vitlöksdoftande räkpasta
 basePortions: 4
@@ -49,19 +49,27 @@ ingredients:
 steps:
   - title: Koka pastan
     description: |
-      Koka pastan i väl saltat vatten enligt anvisning på paketet tills den är al dente. Spara gärna lite av pastavattnet innan du häller av det.
+      Koka {{linguine-eller-spaghetti}} i väl saltat vatten enligt anvisningen på
+      paketet tills den är al dente. Spara gärna lite av pastavattnet.
   - title: Fräs aromater
     description: |
-      Hetta upp olivolja i en stor panna. Fräs finhackad chili och skivad vitlök på medelvärme i 1–2 minuter så att oljan tar smak utan att vitlöken bränns.
+      Hetta upp {{olivolja}} i en stor panna. Fräs finhackad {{rod-chili}} och
+      skivad {{vitloksklyftor}} på medelvärme i 1–2 minuter, så att oljan tar
+      smak utan att vitlöken bränns.
   - title: Tomater och vin
     description: |
-      Tillsätt halverade körsbärstomater och låt dem fräsa med tills de börjar mjukna. Häll på vitt vin (eller en skvätt pastavatten) och låt sjuda ihop i ca 2 minuter.
+      Tillsätt halverade {{korsbarstomater}} och låt dem fräsa med tills de börjar
+      mjukna. Häll på {{vitt-vin}}, eller en skvätt pastavatten, och låt sjuda
+      ihop i cirka 2 minuter.
   - title: Värm räkorna
     description: |
-      Lägg i räkorna och smöret i pannan. Vänd runt i 1–2 minuter tills räkorna är genomvarma. Undvik att steka för länge då räkorna kan bli sega.
+      Lägg i {{stora-skalade-rakor}} och {{smor}}. Vänd runt i 1–2 minuter tills
+      räkorna är genomvarma. Stek dem inte längre, då blir de sega.
   - title: Blanda och smaka av
     description: |
-      Vänd ner den nykokta pastan i pannan. Tillsätt finrivet citronskal, citronsaft och hackad persilja. Rör om ordentligt och tillsätt eventuellt lite pastavatten för önskad konsistens. Smaka av med salt och peppar.
+      Vänd ner pastan. Tillsätt skal och saft från {{citron}} och hackad
+      {{farsk-persilja}}. Späd med pastavatten om såsen är för tjock. Smaka av
+      med {{salt}} och {{svartpeppar}}.
 dietaryInfo:
   vegetarian: false
   vegan: false

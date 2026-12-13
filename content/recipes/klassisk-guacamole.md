@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-08-29T10:29:43+02:00"
-updated: "2026-08-29T10:29:43+02:00"
+updated: "2026-12-13T12:50:42+01:00"
 
 title: Klassisk guacamole
 basePortions: 4
@@ -41,17 +41,19 @@ ingredients:
 steps:
   - title: Förbered ingredienserna
     description: >-
-      Finhacka löken och koriandern. Tärna tomaterna och ta bort det vattniga
-      kärnhuset om de är mycket saftiga. Kärna ur och finhacka jalapeñon, finhacka
-      vitlöken och pressa limen.
+      Finhacka {{liten-gul-lok}} och {{farsk-koriander}}. Tärna {{plommontomat}}
+      och ta bort det vattniga kärnhuset om de är mycket saftiga. Kärna ur och
+      finhacka {{jalapeno}}, finhacka {{vitlok}} och pressa {{lime}}.
   - title: Mosa avokadon
     description: >-
-      Dela avokadorna, ta bort kärnorna och gröp ur fruktköttet i en skål. Mosa
-      med en gaffel till önskad konsistens; lämna gärna kvar några grövre bitar.
+      Dela {{mogen-avokado}}, ta bort kärnorna och gröp ur fruktköttet i en skål.
+      Mosa med en gaffel till önskad konsistens; lämna gärna kvar några grövre
+      bitar.
   - title: Blanda guacamolen
     description: >-
-      Vänd ner lök, tomat, koriander, jalapeño, vitlök, limejuice och salt. Rör
-      bara tills allt är jämnt fördelat så att konsistensen inte blir mosig.
+      Vänd ner löken, tomaten, koriandern, jalapeñon, vitlöken, saften från
+      {{lime}} och {{flingsalt}}. Rör bara tills allt är jämnt fördelat så att
+      konsistensen inte blir mosig.
   - title: Smaka av och servera
     description: >-
       Smaka av med mer lime och salt om det behövs. Servera direkt. Om guacamolen

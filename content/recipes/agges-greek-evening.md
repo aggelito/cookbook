@@ -1,6 +1,6 @@
 ---
 pubDate: "2025-11-07T14:13:31+01:00"
-updated: "2025-11-15T21:14:41+01:00"
+updated: "2026-12-13T12:50:42+01:00"
 
 title: Grekisk kväll
 basePortions: 4
@@ -95,13 +95,22 @@ stepGroups:
   - groupName: Grekiska biffar med feta
     steps:
       - title: Blanda ingredienser
-        description: Blanda färsen med riven lök, pressad vitlök, ägg och kryddor (oregano, persilja, spiskummin, salt, peppar).
+        description: >-
+          Blanda {{grekiska-biffar-med-feta-notfars-eller-lammfars}} med riven
+          {{grekiska-biffar-med-feta-gul-lok}}, pressad
+          {{grekiska-biffar-med-feta-vitloksklyftor}}, {{grekiska-biffar-med-feta-agg}}
+          och kryddor ({{grekiska-biffar-med-feta-farsk-oregano-eller-1-tsk-torkad}},
+          {{grekiska-biffar-med-feta-farsk-persilja-valfritt}},
+          {{grekiska-biffar-med-feta-spiskummin-valfritt}}, {{grekiska-biffar-med-feta-salt}},
+          {{grekiska-biffar-med-feta-svartpeppar}}).
       - title: Tillsätt feta
-        description: Smula i fetaosten och blanda försiktigt.
+        description: Smula i {{grekiska-biffar-med-feta-fetaost}} och blanda försiktigt.
       - title: Forma biffar
         description: Forma 8 små eller 4 stora biffar.
       - title: Stek biffarna
-        description: Stek i olivolja 4–5 min per sida tills genomstekta och fint brynta.
+        description: >-
+          Stek i {{grekiska-biffar-med-feta-olivolja-till-stekning}} 4–5 min per sida
+          tills genomstekta och fint brynta.
       - title: Alternativ tillagning
         description: Grilla i ugn på 225°C i ca 15–20 min, gärna på bakplåtspapper.
   - groupName: Ugnsrostad potatis
@@ -109,25 +118,37 @@ stepGroups:
       - title: Sätt ugnen
         description: Sätt ugnen på 225°C.
       - title: Förbered potatisen
-        description: Halvera potatisen (klyfta om de är stora).
+        description: >-
+          Halvera {{ugnsrostad-potatis-potatis-garna-sma-delikatess-eller-farskpotatis}}.
+          Klyfta dem om de är stora.
       - title: Krydda och lägg på plåt
-        description: Lägg på plåt med bakplåtspapper, ringla olivolja och krydda med salt, peppar och oregano.
+        description: >-
+          Lägg på plåt med bakplåtspapper, ringla {{ugnsrostad-potatis-olivolja}} och
+          krydda med {{ugnsrostad-potatis-salt}}, {{ugnsrostad-potatis-svartpeppar}} och
+          {{ugnsrostad-potatis-torkad-oregano}}.
       - title: Rosta
         description: Rosta ca 25–30 min tills gyllene.
       - title: Avsluta med citron
-        description: Pressa citronsaft över precis före servering.
+        description: Pressa saften från {{ugnsrostad-potatis-citron}} över precis före servering.
   - groupName: Tzatziki
     steps:
       - title: Förbered gurkan
-        description: Riv gurkan och krama ur vätskan (i sil eller med papper).
+        description: Riv {{tzatziki-gurka}} och krama ur vätskan (i sil eller med papper).
       - title: Blanda
-        description: Blanda med yoghurt, pressad vitlök, olivolja, salt, peppar och ev. några droppar citron.
+        description: >-
+          Blanda med {{tzatziki-grekisk-yoghurt-10}}, pressad {{tzatziki-vitloksklyfta}},
+          {{tzatziki-olivolja}}, {{tzatziki-salt}}, {{tzatziki-svartpeppar}} och ev. några
+          droppar {{tzatziki-citron-valfritt}}.
       - title: Kyl
         description: Låt stå i kylen minst 15 minuter.
   - groupName: Servering
     steps:
       - title: Lägg upp och servera
-        description: Servera biffarna med potatis, en rejäl klick tzatziki och ev. sallad med tomat, rödlök, oliver och extra feta. Avsluta med olivolja och oregano.
+        description: >-
+          Servera biffarna med
+          {{ugnsrostad-potatis-potatis-garna-sma-delikatess-eller-farskpotatis}} och en
+          rejäl klick tzatziki. En sallad med tomat, rödlök, oliver och extra feta är
+          valfri.
 dietaryInfo:
   vegetarian: false
   vegan: false

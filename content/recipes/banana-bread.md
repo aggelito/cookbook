@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-05-30T10:51:24+02:00"
-updated: "2026-05-30T10:51:24+02:00"
+updated: "2026-12-13T12:50:42+01:00"
 
 title: Banana bread
 basePortions: 12
@@ -47,19 +47,21 @@ ingredients:
 steps:
   - title: Förbered ugnen och formen
     description: >-
-      Sätt ugnen på 200 °C. Smöra och mjöla en brödform på cirka 1,5 liter.
+      Sätt ugnen på 200 °C. Smöra formen med {{smor-till-formen}} och mjöla den
+      med {{vetemjol-till-formen}}. Formen ska rymma cirka 1,5 liter.
   - title: Mosa bananerna
     description: >-
-      Skala fyra av bananerna och mosa dem väl. Spara den femte bananen till
-      topping.
+      Skala fyra av {{mogna-bananer}} och mosa dem väl. Spara den femte bananen
+      till topping.
   - title: Vispa smör och socker
     description: >-
-      Vispa rumsvarmt smör och socker poröst med elvisp. Vispa ner äggen ett i
-      taget och blanda sedan ner de mosade bananerna.
+      Vispa {{rumsvarmt-smor}} och {{strosocker}} poröst med elvisp. Vispa ner
+      {{agg}} ett i taget och blanda sedan ner de mosade bananerna.
   - title: Blanda smeten
     description: >-
-      Blanda vetemjöl, bakpulver, salt och vaniljpulver i en separat bunke. Vänd
-      ner de torra ingredienserna i banansmeten och rör bara tills smeten är jämn.
+      Blanda {{vetemjol}}, {{bakpulver}}, {{salt}} och {{vaniljpulver}} i en
+      separat bunke. Vänd ner de torra ingredienserna i banansmeten och rör bara
+      tills smeten är jämn.
   - title: Toppa med banan
     description: >-
       Häll smeten i formen. Skala den sista bananen, dela den på längden och lägg
