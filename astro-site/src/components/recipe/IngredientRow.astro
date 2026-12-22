@@ -14,8 +14,8 @@ interface Props {
 const { ingredient, itemId, recipeId } = Astro.props;
 ---
 
-<li class="rounded-field transition-colors hover:bg-primary/10">
-  <label class="flex min-h-12 cursor-pointer items-center gap-3 px-3 py-2 leading-6">
+<li class="transition-colors hover:bg-primary/5">
+  <label class="flex min-h-12 cursor-pointer items-center gap-3 py-2 leading-6">
     <input
       type="checkbox"
       class="checkbox checkbox-primary recipe-checkbox"
@@ -24,10 +24,10 @@ const { ingredient, itemId, recipeId } = Astro.props;
       data-type="ingredient"
     />
     <span class="flex min-w-0 flex-1 items-baseline justify-between gap-3">
-      <span class="ingredient-name min-w-0 text-base-content">{capitalizeFirstLetter(ingredient.name)}</span>
+      <span class="ingredient-name flex-1 min-w-0 text-base-content">{capitalizeFirstLetter(ingredient.name)}</span>
       {
         (ingredient.amount != null || ingredient.unit) && (
-          <span class="shrink-0 whitespace-nowrap text-right text-base-content/60 tabular-nums">
+          <span class="max-w-[46%] text-right text-base-content tabular-nums">
             {ingredient.amount != null && (
               <b class="ingredient-amount font-semibold" data-original-amount={ingredient.amount}>
                 {ingredient.amount}

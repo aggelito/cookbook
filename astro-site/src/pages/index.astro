@@ -2,6 +2,9 @@
 import { getCollection } from "astro:content";
 import { expandIngredientText, flattenIngredients } from "../lib/ingredientRef";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Masthead from '../components/Masthead.astro';
+import Thumbnail from '../components/Thumbnail.astro';
+import { artwork } from '../lib/artwork';
 
 const recipes = (await getCollection("recipes")).sort((a, b) => {
   const aTitle = a.data.title ?? a.id;
@@ -65,45 +68,33 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
     .filter(Boolean)
     .join("|");
 };
+
+const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.find(recipe => artwork(recipe.id));
 ---
-
-<BaseLayout title="Recept">
-  <main class="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
-    <header class="mb-8 flex items-end justify-between gap-4 sm:mb-10">
-      <div>
-        <p class="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-primary">Kokboken</p>
-        <h1 class="text-4xl font-bold tracking-tight text-base-content sm:text-5xl">Hitta något gott</h1>
-        <p class="mt-3 text-base leading-7 text-base-content/65">
-          Utforska {recipes.length} recept för vardag och helg.
-        </p>
-      </div>
-
-      <a
-        href="/rss.xml"
-        class="btn btn-circle btn-ghost text-base-content/50 hover:bg-primary/10 hover:text-primary"
-        title="Prenumerera via RSS"
-        aria-label="Prenumerera via RSS"
-      >
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          stroke-width="1.5"
-          stroke="currentColor"
-          class="h-5 w-5"
-          aria-hidden="true"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            d="M12.75 19.5v-.75a7.5 7.5 0 0 0-7.5-7.5H4.5m0-6.75h.75c7.87 0 14.25 6.38 14.25 14.25v.75M6 18.75a.75.75 0 1 1-1.5 0 .75.75.75 0 0 1 1.5 0Z"
-          />
-        </svg>
-      </a>
-    </header>
-
-    <form id="recipe-filters" class="card mb-8 border border-base-300 bg-base-100 p-4 shadow-sm sm:p-5">
-      <label class="input input-lg w-full border-base-300 bg-base-200 shadow-none focus-within:border-primary focus-within:outline-none">
+<BaseLayout title="Kokboken">
+  <Masthead count={recipes.length} />
+  <main>
+    {featured && (
+      <section class="bg-base-200">
+        <div class="wrap spread">
+          <div>
+            <p class="eyebrow text-primary">Utvalt recept</p>
+            <h1>{featured.data.title}</h1>
+            <p class="intro">{featured.data.description?.match(/^[^.!?]+[.!?]?/)?.[0]}</p>
+          </div>
+          {artwork(featured.id) && <img class="dish" width="560" height="360" src={artwork(featured.id)} alt="" />}
+          <div class="actions">
+            <a data-cookbook class="btn btn-primary" href={`/recipes/${featured.id}/`}>Visa recept</a>
+            <span class="font-bold">{featured.data.estimatedTime} min · {featured.data.basePortions} portioner</span>
+          </div>
+        </div>
+      </section>
+    )}
+    <section id="register" class="wrap py-9">
+    <form id="recipe-filters">
+      <div class="flex flex-wrap items-center justify-between gap-5">
+      <h2 class="text-4xl sm:text-5xl">Alla recept</h2>
+      <label class="input input-lg w-full max-w-xl rounded-full border-0 bg-base-content/5 text-base shadow-none">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           fill="none"
@@ -128,19 +119,20 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
           aria-label="Sök recept"
         />
       </label>
+      </div>
 
-      <div class="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
-        <label class="form-control gap-1">
-          <span class="text-xs font-semibold uppercase tracking-wide text-base-content/55">Tagg</span>
-          <select id="tag-filter" class="select w-full border-base-300 bg-base-100" aria-label="Filtrera på tagg">
+      <div class="mt-6 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
+        <label class="min-w-0 sm:last:ml-auto">
+          <span class="sr-only">Tagg</span>
+          <select id="tag-filter" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none sm:w-44" aria-label="Filtrera på tagg">
             <option value="">Alla taggar</option>
             {tags.map((tag) => <option value={tag}>{tag}</option>)}
           </select>
         </label>
 
-        <label class="form-control gap-1">
-          <span class="text-xs font-semibold uppercase tracking-wide text-base-content/55">Tid</span>
-          <select id="time-filter" class="select w-full border-base-300 bg-base-100" aria-label="Filtrera på tid">
+        <label class="min-w-0 sm:last:ml-auto">
+          <span class="sr-only">Tid</span>
+          <select id="time-filter" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none sm:w-44" aria-label="Filtrera på tid">
             <option value="">Alla tider</option>
             <option value="30">Högst 30 min</option>
             <option value="45">Högst 45 min</option>
@@ -149,9 +141,9 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
           </select>
         </label>
 
-        <label class="form-control gap-1">
-          <span class="text-xs font-semibold uppercase tracking-wide text-base-content/55">Kost</span>
-          <select id="dietary-filter" class="select w-full border-base-300 bg-base-100" aria-label="Filtrera på kost">
+        <label class="min-w-0 sm:last:ml-auto">
+          <span class="sr-only">Kost</span>
+          <select id="dietary-filter" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none sm:w-44" aria-label="Filtrera på kost">
             <option value="">Alla kostval</option>
             <option value="vegetarian">Vegetariskt</option>
             <option value="vegan">Veganskt</option>
@@ -159,9 +151,9 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
           </select>
         </label>
 
-        <label class="form-control gap-1">
-          <span class="text-xs font-semibold uppercase tracking-wide text-base-content/55">Sortera</span>
-          <select id="sort-order" class="select w-full border-base-300 bg-base-100" aria-label="Sortera recept">
+        <label class="min-w-0 sm:last:ml-auto">
+          <span class="sr-only">Sortera</span>
+          <select id="sort-order" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none sm:w-44" aria-label="Sortera recept">
             <option value="title">Namn A–Ö</option>
             <option value="time">Kortast tid</option>
             <option value="rating">Högst betyg</option>
@@ -169,8 +161,8 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
         </label>
       </div>
 
-      <div class="mt-4 flex min-h-8 items-center justify-between gap-4 border-t border-base-300 pt-3">
-        <p id="result-count" class="text-sm text-base-content/60" aria-live="polite">
+      <div class="mt-4 flex min-h-8 items-center justify-between gap-4 ">
+        <p id="result-count" class="text-sm text-base-content/75" aria-live="polite">
           Visar {recipes.length} recept
         </p>
         <button id="reset-filters" type="reset" class="btn btn-ghost btn-sm hidden text-base-content/65">
@@ -181,10 +173,10 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
 
     <div id="filter-empty" class="mb-8 hidden rounded-box border border-base-300 bg-base-100 p-6 text-center">
       <h2 class="text-lg font-semibold text-base-content">Inga recept matchar</h2>
-      <p class="mt-1 text-sm text-base-content/60">Prova att ändra sökningen eller rensa något filter.</p>
+      <p class="mt-1 text-sm text-base-content/75">Prova att ändra sökningen eller rensa något filter.</p>
     </div>
 
-    <ul id="recipe-grid" class="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+    <ul id="recipe-grid" class="divide-y divide-base-300 border-y border-base-300">
       {
         recipes.map((recipe) => (
           <li
@@ -197,52 +189,19 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
             data-rating={recipe.data.rating ?? -1}
             data-dietary={getDietaryFilters(recipe)}
           >
-            <a
-              href={`/recipes/${recipe.id}`}
-              class="group card h-full border border-base-300 bg-base-100 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-primary/60 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-base-200"
-            >
-              <div class="card-body gap-4 p-6">
-                <div class="space-y-2">
-                  <h2 class="text-xl font-semibold leading-snug tracking-tight text-base-content transition-colors group-hover:text-primary">
-                    {recipe.data.title ?? recipe.id}
-                  </h2>
-
-                  {
-                    recipe.data.description && (
-                      <p class="line-clamp-3 text-sm leading-6 text-base-content/65">
-                        {recipe.data.description}
-                      </p>
-                    )
-                  }
-                </div>
-
-                <div class="flex flex-wrap gap-1.5">
-                  {recipe.data.tags.map((tag) => (
-                    <span class="badge badge-outline badge-sm text-base-content/60">{tag}</span>
-                  ))}
-                </div>
-
-                <div class="mt-auto flex flex-wrap gap-2 text-sm text-base-content/65">
-                  <span class="badge badge-soft px-3 py-3">
-                    <span aria-hidden="true">⏱️</span>
-                    {recipe.data.estimatedTime} min
-                  </span>
-
-                  {
-                    recipe.data.rating != null && (
-                      <span class="badge badge-soft badge-warning px-3 py-3">
-                        <span aria-hidden="true">★</span>
-                        {recipe.data.rating}/5
-                      </span>
-                    )
-                  }
-                </div>
-              </div>
+            <a data-cookbook href={`/recipes/${recipe.id}/`} class="recipe-link group">
+              <Thumbnail id={recipe.id} />
+              <h3 class="group-hover:text-primary">{recipe.data.title}</h3>
+              <span class="tags">{recipe.data.tags.join('  /  ')}</span>
+              <span class="font-bold">{recipe.data.estimatedTime} min {(recipe.data.rating ?? 0) > 0 && ` · ★ ${recipe.data.rating}`}</span>
+              <span class="hidden text-2xl text-primary lg:block" aria-hidden="true">→</span>
             </a>
           </li>
         ))
       }
     </ul>
+    <a class="mt-8 inline-block text-primary" href="/rss.xml">Prenumerera via RSS</a>
+    </section>
   </main>
 
   <script>
@@ -299,7 +258,7 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
         });
 
         let visibleCount = 0;
-        sortedCards.forEach((card) => {
+        sortedCards.forEach((card, index) => {
           const searchText = card.dataset.search ?? "";
           const cardTags = (card.dataset.tags ?? "").split("|");
           const dietary = (card.dataset.dietary ?? "").split("|");
@@ -311,7 +270,10 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
 
           card.hidden = !matches;
           if (matches) visibleCount += 1;
-          recipeGrid.append(card);
+          // A change on search blur can occur between pointerdown and click.
+          if (recipeGrid.children[index] !== card) {
+            recipeGrid.insertBefore(card, recipeGrid.children[index] ?? null);
+          }
         });
 
         const hasActiveFilters = Boolean(

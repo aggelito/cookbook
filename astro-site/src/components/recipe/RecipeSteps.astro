@@ -1,10 +1,10 @@
 ---
-import type { CollectionEntry } from "astro:content";
-import { flattenIngredients, type IngredientLine } from "../../lib/ingredientRef";
-import StepBlock from "./StepBlock.astro";
-import t from "../../i18n";
+import type { CollectionEntry } from 'astro:content';
+import { flattenIngredients, type IngredientLine } from '../../lib/ingredientRef';
+import StepBlock from './StepBlock.astro';
+import t from '../../i18n';
 
-type Recipe = CollectionEntry<"recipes">;
+type Recipe = CollectionEntry<'recipes'>;
 
 interface Props {
   recipe: Recipe;
@@ -16,58 +16,53 @@ const recipeTitle = recipe.data.title;
 const ingredients: IngredientLine[] = flattenIngredients(recipe.data);
 ---
 
-<section class="recipe-steps-section">
-  {
-    recipe.data.steps && recipe.data.steps.length > 0 && (
-      <div class="space-y-3">
-        <div>
-          <h2 class="m-0 text-3xl font-bold tracking-tight text-base-content">{t("recipe.steps")}</h2>
-        </div>
-        {recipe.data.steps.map((step, index) => (
-          <StepBlock
-            step={step}
-            stepId={`step-${index}`}
-            recipeId={recipe.id}
-            recipeTitle={recipeTitle}
-            index={index}
-            ingredients={ingredients}
-          />
-        ))}
-      </div>
-    )
-  }
+<section class="recipe-steps-section min-w-0">
+  <div class="section-heading">
+    <h2>{t('recipe.steps')}</h2>
+    <button
+      id="reset-steps-btn"
+      class="btn btn-ghost btn-sm text-primary"
+      data-recipe-id={recipe.id}
+      data-confirm-message={t('recipe.confirmResetSteps')}
+    >
+      {t('recipe.resetSteps')}
+    </button>
+  </div>
+  {recipe.data.steps && recipe.data.steps.length > 0 && (
+    <div class="space-y-3">
+      {recipe.data.steps.map((step, index) => (
+        <StepBlock
+          step={step}
+          stepId={`step-${index}`}
+          recipeId={recipe.id}
+          recipeTitle={recipeTitle}
+          index={index}
+          ingredients={ingredients}
+        />
+      ))}
+    </div>
+  )}
 
-  {
-    recipe.data.stepGroups && recipe.data.stepGroups.length > 0 && (
-      <div class="space-y-5">
-        <div>
-          <h2 class="m-0 text-3xl font-bold tracking-tight text-base-content">{t("recipe.steps")}</h2>
-        </div>
-        {recipe.data.stepGroups.map((group, groupIndex) => (
-          <section class="space-y-4">
-            <h3 class="m-0 py-3 text-xl font-semibold text-base-content/80">{group.groupName}</h3>
-            {group.steps.map((step, stepIndex) => (
-              <StepBlock
-                step={step}
-                stepId={`step-group-${groupIndex}-${stepIndex}`}
-                recipeId={recipe.id}
-                recipeTitle={recipeTitle}
-                index={stepIndex}
-                ingredients={ingredients}
-              />
-            ))}
-          </section>
-        ))}
-      </div>
-    )
-  }
-
-  <button
-    id="reset-steps-btn"
-    class="btn btn-ghost mt-4 text-base-content/60"
-    data-recipe-id={recipe.id}
-    data-confirm-message={t("recipe.confirmResetSteps")}
-  >
-    {t("recipe.resetSteps")}
-  </button>
+  {recipe.data.stepGroups && recipe.data.stepGroups.length > 0 && (
+    <div class="space-y-5">
+      {recipe.data.stepGroups.map((group, groupIndex) => (
+        <details open>
+          <summary>
+            {group.groupName}
+            <span>{group.steps.length} steg</span>
+          </summary>
+          {group.steps.map((step, stepIndex) => (
+            <StepBlock
+              step={step}
+              stepId={`step-group-${groupIndex}-${stepIndex}`}
+              recipeId={recipe.id}
+              recipeTitle={recipeTitle}
+              index={stepIndex}
+              ingredients={ingredients}
+            />
+          ))}
+        </details>
+      ))}
+    </div>
+  )}
 </section>

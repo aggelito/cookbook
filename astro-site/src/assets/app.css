@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 @plugin "@tailwindcss/typography";
 
 @plugin "daisyui" {
@@ -7,53 +7,69 @@
 }
 
 @plugin "daisyui/theme" {
-  name: "cookbook";
+  name: 'cookbook';
   default: true;
   prefersdark: false;
   color-scheme: light;
 
-  --color-base-100: oklch(100% 0 0);
-  --color-base-200: oklch(97% 0.006 80);
-  --color-base-300: oklch(91% 0.01 80);
-  --color-base-content: oklch(28% 0.03 260);
+  --color-base-100: #ffffff;
+  --color-base-200: #fff9ed;
+  --color-base-300: #e0dcd7;
+  --color-base-content: #232039;
 
-  --color-primary: oklch(55% 0.15 160);
-  --color-primary-content: oklch(98% 0.01 160);
-  --color-secondary: oklch(62% 0.08 235);
-  --color-secondary-content: oklch(98% 0.01 235);
+  --color-primary: #bc301b;
+  --color-primary-content: #ffffff;
+  --color-secondary: #41528c;
+  --color-secondary-content: #ffffff;
   --color-accent: oklch(72% 0.14 75);
   --color-accent-content: oklch(30% 0.07 55);
-  --color-neutral: oklch(32% 0.025 260);
-  --color-neutral-content: oklch(97% 0.005 260);
+  --color-neutral: #232039;
+  --color-neutral-content: #ffffff;
 
   --color-info: oklch(70% 0.12 235);
   --color-info-content: oklch(28% 0.07 235);
-  --color-success: oklch(61% 0.15 160);
-  --color-success-content: oklch(20% 0.05 160);
+  --color-success: #21583c;
+  --color-success-content: #ffffff;
   --color-warning: oklch(84% 0.15 82);
   --color-warning-content: oklch(34% 0.09 55);
   --color-error: oklch(65% 0.2 25);
   --color-error-content: oklch(98% 0.01 25);
 
   --radius-selector: 1rem;
-  --radius-field: 0.75rem;
+  --radius-field: 0.5rem;
   --radius-box: 1rem;
   --size-selector: 0.25rem;
   --size-field: 0.25rem;
   --border: 1px;
-  --depth: 1;
+  --depth: 0;
   --noise: 0;
+}
+
+/* Inherit the cookbook theme, override only the palette. */
+[data-theme='blueberry'] {
+  --color-base-200: #eff3ff;
+  --color-base-300: #d7dfee;
+  --color-base-content: #172343;
+  --color-primary: #374da3;
+  --color-secondary: #953147;
+  --color-neutral: #192b57;
 }
 
 @layer base {
   body {
-    background-image: radial-gradient(
-      circle at top left,
-      color-mix(in oklab, var(--color-primary) 10%, transparent),
-      transparent 30rem
-    );
+    font-family: 'Lato', sans-serif;
   }
-
+  h1,
+  h2,
+  h3,
+  .brand {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-weight: 400;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+  }
   .step-qty {
     white-space: nowrap;
     border-radius: var(--radius-field);
@@ -62,5 +78,206 @@
     font-weight: 600;
     color: var(--color-base-content);
     font-variant-numeric: tabular-nums;
+  }
+}
+.wrap {
+  width: min(86%, 70.5rem);
+  margin-inline: auto;
+}
+.eyebrow {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.spread {
+  display: grid;
+  align-items: center;
+  padding-block: 2.75rem;
+  gap: 1.65rem 4%;
+}
+.spread h1 {
+  font-size: clamp(3rem, 7vw, 5.875rem);
+  line-height: 1.04;
+  margin-block: 1rem;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.intro {
+  font-size: clamp(1.05rem, 1.6vw, 1.3125rem);
+  max-width: 62ch;
+  line-height: 1.5;
+}
+.dish {
+  width: 100%;
+  max-width: 34rem;
+  justify-self: center;
+}
+.actions,
+.section-heading,
+summary,
+.portion-control {
+  display: flex;
+  align-items: center;
+}
+.actions {
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+.btn {
+  border-radius: 999px;
+  font-size: 1rem;
+}
+.btn:not(.btn-sm, .btn-circle) {
+  min-height: 2.75rem;
+  padding-inline: 1.55rem;
+}
+.btn-sm {
+  font-size: 0.875rem;
+}
+.portion-control {
+  background: var(--color-neutral);
+  color: var(--color-neutral-content);
+  font-weight: 700;
+  border-radius: 999px;
+}
+.portion-control .btn {
+  width: 44px;
+  height: 44px;
+  color: inherit;
+  font-size: 1.25rem;
+}
+.portion-control .btn:hover {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+.portion-control input {
+  appearance: textfield;
+}
+.portion-control input::-webkit-inner-spin-button,
+.portion-control input::-webkit-outer-spin-button {
+  appearance: none;
+}
+.portion-control :focus-visible {
+  outline-color: currentColor;
+  outline-offset: -4px;
+}
+.recipe-link {
+  display: grid;
+  align-items: center;
+  gap: 1.2rem;
+  grid-template-columns: 13% minmax(0, 1.65fr) minmax(0, 1fr) 8rem 2rem;
+  min-height: 7.875rem;
+  padding-block: 1rem;
+}
+.thumb {
+  grid-row: 1 / -1;
+  color: var(--color-primary);
+}
+.thumb img,
+.place-setting {
+  width: 100%;
+  aspect-ratio: 14/9;
+}
+.thumb img + svg {
+  display: none;
+}
+.recipe-link h3 {
+  font-size: 1.9rem;
+  line-height: 1.17;
+  overflow-wrap: anywhere;
+}
+.tags {
+  color: color-mix(in srgb, var(--color-base-content) 78%, var(--color-base-100));
+}
+.section-heading {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  gap: 0.25rem;
+}
+.section-heading h2 {
+  font-size: clamp(2rem, 3vw, 2.375rem);
+  line-height: 1.1;
+}
+summary {
+  background: color-mix(in srgb, var(--color-base-content) 5%, var(--color-base-100));
+  padding: 0.8rem 1rem;
+  font-weight: 700;
+  gap: 1rem;
+  cursor: pointer;
+  border-radius: var(--radius-field);
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary span {
+  margin-left: auto;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+summary::after {
+  content: '+';
+}
+details[open] > summary::after {
+  content: '−';
+}
+.recipe-ingredients-section label {
+  overflow-wrap: anywhere;
+}
+.recipe-ingredients-section label:has(:checked) .ingredient-name {
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+.recipe-step {
+  overflow-wrap: anywhere;
+}
+.recipe-step[aria-pressed='true'] .badge {
+  background: var(--color-primary);
+  color: var(--color-primary-content);
+}
+.recipe-step:hover h3 {
+  color: var(--color-primary);
+}
+@media (min-width: 64rem) {
+  .spread:has(.dish) {
+    grid-template-columns: 48% 48%;
+  }
+  .spread:has(.dish) > :first-child {
+    align-self: end;
+  }
+  .dish {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+  .actions {
+    align-self: start;
+  }
+}
+@media (max-width: 63.999rem) {
+  .wrap {
+    width: min(89%, 42rem);
+  }
+  .spread {
+    gap: 1rem;
+    padding-block: 1.6rem;
+  }
+  .spread h1 {
+    font-size: clamp(2.5rem, 13vw, 4.25rem);
+  }
+  .dish {
+    max-width: 19rem;
+  }
+  .recipe-link {
+    grid-template-columns: 22% minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    gap: 0.2rem 1rem;
+    min-height: 6.5rem;
+    font-size: 0.875rem;
+  }
+  .recipe-link h3 {
+    font-size: 1.32rem;
+  }
+  .actions {
+    font-size: 0.925rem;
   }
 }

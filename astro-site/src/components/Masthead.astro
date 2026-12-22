@@ -1,0 +1,10 @@
+---
+interface Props { count?: number }
+const { count } = Astro.props;
+---
+<header class="bg-base-200">
+  <div class="wrap flex items-center justify-between border-b border-base-300 py-4">
+    <a data-cookbook href="/" class="brand text-3xl text-primary sm:text-4xl">Kokboken</a>
+    {count != null ? <a href="#register" class="eyebrow">{count} recept</a> : <a data-cookbook href="/" class="font-bold hover:text-primary">← Alla recept</a>}
+  </div>
+</header>

@@ -1,109 +1,68 @@
 ---
-import type { CollectionEntry } from "astro:content";
-import t from "../../i18n";
+import type { CollectionEntry } from 'astro:content';
+import t from '../../i18n';
+import { artwork } from '../../lib/artwork';
 
-type Recipe = CollectionEntry<"recipes">;
+type Recipe = CollectionEntry<'recipes'>;
 
 interface Props {
   recipe: Recipe;
 }
 
 const { recipe } = Astro.props;
+const image = artwork(recipe.id);
 ---
 
-<section class="recipe-overview-section card overflow-hidden border border-base-300 bg-base-100 shadow-sm">
-  <div class:list={["grid gap-0", { "lg:grid-cols-[1.4fr_0.9fr]": recipe.data.heroImage }]}>
-    <div class="card-body gap-7 p-6 sm:p-8 lg:p-10">
-      <div class="space-y-4">
-        <div class="flex flex-wrap gap-2">
-          <span class="badge badge-soft badge-primary px-3 py-3">
-            <span aria-hidden="true">⏱</span>
-            {recipe.data.estimatedTime} min
-          </span>
-          <span class="badge badge-soft px-3 py-3 text-base-content/70">
-            {recipe.data.basePortions} portioner
-          </span>
-          {
-            recipe.data.rating != null && (
-              <span class="badge badge-soft badge-warning px-3 py-3">
-                <span aria-hidden="true">★</span>
-                {recipe.data.rating}/5
-              </span>
-            )
-          }
-          {recipe.data.tags.map((tag) => (
-            <span class="badge badge-outline px-3 py-3 text-base-content/60">{tag}</span>
-          ))}
-        </div>
-
-        <div>
-          <h1 class="m-0 max-w-3xl text-4xl font-bold leading-tight tracking-tight text-base-content sm:text-5xl">
-            {recipe.data.title}
-          </h1>
-          <p class="mt-4 max-w-2xl text-lg leading-8 text-base-content/65">
-            {recipe.data.description || t("recipe.noDescription")}
-          </p>
-        </div>
-      </div>
-
-      <div>
-        <div class="mb-3 text-sm font-semibold uppercase tracking-wide text-base-content/60">
-          {t("recipe.portions")}
-        </div>
-        <div class="flex flex-wrap items-center gap-2">
-          <div class="join">
-            <button
-              id="decrease-portions-btn"
-              class="btn btn-outline join-item min-h-11"
-              data-recipe-id={recipe.id}
-              data-base-portions={recipe.data.basePortions}
-              aria-label="Minska portioner"
-            >
-              −
-            </button>
-            <input
-              type="number"
-              id="portions-input"
-              class="input input-bordered join-item h-11 w-20 text-center font-semibold tabular-nums"
-              min="1"
-              data-recipe-id={recipe.id}
-              data-base-portions={recipe.data.basePortions}
-              value={recipe.data.basePortions}
-              aria-label="Antal portioner"
-            />
-            <button
-              id="increase-portions-btn"
-              class="btn btn-outline join-item min-h-11"
-              data-recipe-id={recipe.id}
-              data-base-portions={recipe.data.basePortions}
-              aria-label="Öka portioner"
-            >
-              +
-            </button>
-          </div>
-          <button
-            id="base-portions-label"
-            class="btn btn-ghost btn-sm hidden text-base-content/60"
-            data-base-portions={recipe.data.basePortions}
-            type="button"
-          >
-            {t("recipe.basePortions")}: {recipe.data.basePortions}
-          </button>
-        </div>
-      </div>
+<section class="recipe-overview-section bg-base-200">
+  <div class="wrap spread">
+    <div>
+      <p class="eyebrow text-primary">{recipe.data.tags.join(' / ')}</p>
+      <h1>{recipe.data.title}</h1>
+      <p class="intro">{recipe.data.description || t('recipe.noDescription')}</p>
     </div>
-
-    {
-      recipe.data.heroImage && (
-        <figure class="min-h-64 bg-base-200 lg:min-h-full">
-          <img
-            src={recipe.data.heroImage}
-            alt={recipe.data.title}
-            class="h-full w-full object-cover"
-          />
-        </figure>
-      )
-    }
-
+    {image && <img class="dish" width="560" height="360" src={image} alt="" />}
+    <div class="actions">
+      <span class="font-bold">{recipe.data.estimatedTime} min</span>
+      <div class="portion-control">
+        <button
+          id="decrease-portions-btn"
+          class="btn btn-circle btn-ghost text-xl"
+          data-recipe-id={recipe.id}
+          data-base-portions={recipe.data.basePortions}
+          aria-label="Minska portioner"
+        >
+          −
+        </button>
+        <input
+          type="number"
+          id="portions-input"
+          class="w-10 text-center tabular-nums"
+          min="1"
+          data-recipe-id={recipe.id}
+          data-base-portions={recipe.data.basePortions}
+          value={recipe.data.basePortions}
+          aria-label="Antal portioner"
+        />
+        <span class="pr-2">portioner</span>
+        <button
+          id="increase-portions-btn"
+          class="btn btn-circle btn-ghost text-xl"
+          data-recipe-id={recipe.id}
+          data-base-portions={recipe.data.basePortions}
+          aria-label="Öka portioner"
+        >
+          +
+        </button>
+      </div>
+      <button
+        id="base-portions-label"
+        class="btn btn-ghost btn-sm hidden text-base-content/60"
+        data-base-portions={recipe.data.basePortions}
+        type="button"
+      >
+        {t('recipe.basePortions')}: {recipe.data.basePortions}
+      </button>
+      {(recipe.data.rating ?? 0) > 0 && <span>★ {recipe.data.rating}/5</span>}
+    </div>
   </div>
 </section>

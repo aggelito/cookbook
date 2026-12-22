@@ -90,6 +90,34 @@ finishing. Check:
 - dietary flags against the actual ingredients
 - whether the instructions are complete and cookable
 
+## Recipe illustrations
+
+These instructions apply to every contributor. No Hermes skill, Penpot session or external
+image service is required. For each new recipe, include a matching illustration unless the
+user explicitly asks for text only. Existing unillustrated recipes may be migrated separately.
+
+1. Read `illustrations/STYLE.md` and the recipe. Compare with the approved SVGs in
+   `astro-site/public/illustrations/`. Pick a distinctive silhouette and real ingredients.
+2. Match the Markdown filename exactly: `content/recipes/<slug>.md` pairs with
+   `illustrations/recipes/<slug>.mjs` and `astro-site/public/illustrations/<slug>.svg`.
+   Do not add frontmatter fields or replace an existing `heroImage` for this workflow.
+3. Author the drawing module, not the output SVG. Reuse `illustrations/drawing.mjs` and
+   `illustrations/palette.mjs` with a fixed seed per dish. Keep a transparent 560 × 360
+   canvas, flat colors, organic shapes and a slightly elevated viewpoint.
+4. From the repository root, replace `<slug>` with the actual recipe slug and run:
+
+   ```bash
+   node illustrations/generate.mjs <slug>
+   node illustrations/generate.mjs --check <slug>
+   node illustrations/generate.mjs --check
+   ```
+
+   The explicit slug check catches missing artwork for a new recipe. The unscoped check
+   covers registered drawing modules only, not the entire Markdown backlog.
+5. Inspect the result at full and thumbnail size against the reference set. Verify no clipping
+   or unintended changes to other dishes. Include both source and SVG with the recipe.
+   Run the production build as described below.
+
 ## Code and UI
 
 - Follow the strict Astro TypeScript configuration. Avoid `any` unless there is a documented
@@ -104,6 +132,11 @@ finishing. Check:
 - Define palette, radii, borders, and depth centrally in `astro-site/src/assets/app.css`.
   DaisyUI is already configured there; do not add a CDN import.
 - Keep user-facing interface text in Swedish.
+- Preview the default `cookbook` palette at `/` and the alternative at `/?theme=blueberry`.
+  Add palettes by overriding semantic DaisyUI variables in `astro-site/src/assets/app.css`
+  and allowing the theme name in `astro-site/src/layouts/BaseLayout.astro`. Mark internal
+  recipe and register links with `data-cookbook` to retain the preview while navigating.
+  Do not recolor the recipe illustrations. Verify both themes at desktop and mobile widths.
 
 ## Verification
 

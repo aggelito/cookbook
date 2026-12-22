@@ -1,9 +1,12 @@
 ---
 import { ClientRouter } from "astro:transitions";
-import "../assets/app.css";
+import '@fontsource/lato/latin-400.css';
+import '@fontsource/lato/latin-700.css';
+import '@fontsource/dm-serif-display/latin-400.css';
+import '../assets/app.css';
 const { title } = Astro.props;
 ---
-<html lang="sv" class="bg-base-200" data-theme="cookbook" transition:name="root" transition:animate="slide">
+<html lang="sv" class="bg-base-100" data-theme="cookbook" transition:name="root" transition:animate="slide">
   <head>
     <link rel="sitemap" href="/sitemap-index.xml" />
     <title>{title}</title>
@@ -14,11 +17,32 @@ const { title } = Astro.props;
         <script defer src="https://umami.aghost.io/script.js" data-website-id="672e27d8-f1f3-4fb6-9d31-53bab92dc6ec"></script>
       )
     }
+    <script is:inline data-astro-rerun>
+      document.documentElement.dataset.theme = new URLSearchParams(location.search).get('theme') === 'blueberry'
+        ? 'blueberry' : 'cookbook';
+    </script>
+    <script>
+      // A broken illustration should behave like an absent one, including lazy thumbnails.
+      document.addEventListener('error', event => {
+        const image = event.target;
+        if (image instanceof HTMLImageElement && image.matches('.dish, .thumb img')) image.remove();
+      }, true);
+      document.addEventListener('astro:page-load', () => {
+        document.querySelectorAll<HTMLImageElement>('.dish, .thumb img').forEach(image => {
+          if (image.complete && !image.naturalWidth) image.remove();
+        });
+        const theme = document.documentElement.dataset.theme;
+        if (!theme || theme === 'cookbook') return;
+        for (const link of document.querySelectorAll<HTMLAnchorElement>('a[data-cookbook]')) {
+          const url = new URL(link.href);
+          url.searchParams.set('theme', theme);
+          link.href = url.href;
+        }
+      });
+    </script>
     <ClientRouter />
   </head>
-  <body class="min-h-screen bg-base-200 py-6 text-base-content antialiased sm:py-10">
-    <article>
-      <slot /> <!-- your content is injected here -->
-    </article>
+  <body class="min-h-screen bg-base-100 text-base-content antialiased">
+    <slot />
   </body>
 </html>
