@@ -19,8 +19,8 @@
 - `astro-site/src/assets/app.css` — Tailwind CSS and DaisyUI setup.
 - `astro-site/` — npm package and all Astro commands.
 
-The site uses Astro 7, strict TypeScript, Tailwind CSS 4, and DaisyUI 5. Node.js 22.12 or
-newer is required.
+The site uses Astro 7, strict TypeScript, Tailwind CSS 4, and DaisyUI 5. Use Node.js 26 LTS
+as in CI (Astro 7.5.3 requires at least Node.js 22.23.4).
 
 ## Recipe files
 
