@@ -25,7 +25,7 @@ const ingredients: IngredientLine[] = flattenIngredients(recipe.data);
       data-recipe-id={recipe.id}
       data-confirm-message={t('recipe.confirmResetSteps')}
     >
-      {t('recipe.resetSteps')}
+      <span aria-hidden="true">Återställ</span><span class="sr-only">{t('recipe.resetSteps')}</span>
     </button>
   </div>
   {recipe.data.steps && recipe.data.steps.length > 0 && (

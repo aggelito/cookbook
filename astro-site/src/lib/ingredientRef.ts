@@ -108,8 +108,8 @@ export function expandIngredientHtml(description: string, ingredients: Ingredien
     if (ingredient.amount != null) {
       const amount = escapeHtml(formatAmount(ingredient.amount));
       const unit = ingredient.unit ? ` ${escapeHtml(ingredient.unit)}` : "";
-      html += ` <span class="step-qty">(<b class="ingredient-amount" data-original-amount="${amount}">${amount}</b>${
-        unit ? `<b class="ingredient-unit">${unit}</b>` : ""
+      html += ` <span class="step-qty">(<span class="ingredient-amount" data-original-amount="${amount}">${amount}</span>${
+        unit ? `<span class="ingredient-unit">${unit}</span>` : ""
       })</span>`;
     }
     cursor = indexAt + match[0].length;

@@ -1,6 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import t from '../../i18n';
+import { headingSize } from '../../utils';
 import { artwork } from '../../lib/artwork';
 
 type Recipe = CollectionEntry<'recipes'>;
@@ -17,12 +18,15 @@ const image = artwork(recipe.id);
   <div class="wrap spread">
     <div>
       <p class="eyebrow text-primary">{recipe.data.tags.join(' / ')}</p>
-      <h1>{recipe.data.title}</h1>
+      <h1 data-size={headingSize(recipe.data.title)}>{recipe.data.title}</h1>
       <p class="intro">{recipe.data.description || t('recipe.noDescription')}</p>
     </div>
     {image && <img class="dish" width="560" height="360" src={image} alt="" />}
     <div class="actions">
-      <span class="font-bold">{recipe.data.estimatedTime} min</span>
+      <div class="flex items-center gap-3 font-bold">
+        <span>{recipe.data.estimatedTime} min</span>
+        {(recipe.data.rating ?? 0) > 0 && <span>★ {recipe.data.rating?.toLocaleString('sv-SE')}/5</span>}
+      </div>
       <div class="portion-control">
         <button
           id="decrease-portions-btn"
@@ -31,19 +35,19 @@ const image = artwork(recipe.id);
           data-base-portions={recipe.data.basePortions}
           aria-label="Minska portioner"
         >
-          −
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
         </button>
         <input
           type="number"
           id="portions-input"
-          class="w-10 text-center tabular-nums"
+          class="w-9 text-right tabular-nums"
           min="1"
           data-recipe-id={recipe.id}
           data-base-portions={recipe.data.basePortions}
           value={recipe.data.basePortions}
           aria-label="Antal portioner"
         />
-        <span class="pr-2">portioner</span>
+        <span id="portion-unit" class="pl-1 pr-5">{recipe.data.basePortions === 1 ? 'portion' : 'portioner'}</span>
         <button
           id="increase-portions-btn"
           class="btn btn-circle btn-ghost text-xl"
@@ -51,18 +55,17 @@ const image = artwork(recipe.id);
           data-base-portions={recipe.data.basePortions}
           aria-label="Öka portioner"
         >
-          +
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M9 3v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" /></svg>
         </button>
       </div>
       <button
         id="base-portions-label"
-        class="btn btn-ghost btn-sm hidden text-base-content/60"
+        class="btn btn-ghost btn-sm hidden text-primary"
         data-base-portions={recipe.data.basePortions}
         type="button"
       >
-        {t('recipe.basePortions')}: {recipe.data.basePortions}
+        Återgå till {recipe.data.basePortions} {recipe.data.basePortions === 1 ? 'portion' : 'portioner'}
       </button>
-      {(recipe.data.rating ?? 0) > 0 && <span>★ {recipe.data.rating}/5</span>}
     </div>
   </div>
 </section>

@@ -85,6 +85,8 @@ const { recipe } = Astro.props;
   }
 
   function updateBasePortionsLabel(basePortions: number, currentPortions: number) {
+    const unit = document.getElementById("portion-unit");
+    if (unit) unit.textContent = currentPortions === 1 ? "portion" : "portioner";
     const label = getElement<HTMLButtonElement>("#base-portions-label");
     if (label) {
       if (currentPortions !== basePortions) {
@@ -96,7 +98,6 @@ const { recipe } = Astro.props;
   }
 
   function setStepCompleted(step: HTMLElement, completed: boolean) {
-    step.classList.toggle("line-through", completed);
     step.setAttribute("aria-pressed", completed ? "true" : "false");
   }
 
@@ -246,7 +247,7 @@ const { recipe } = Astro.props;
 
       const toggleStepState = () => {
         toggleStep(recipeId, stepId);
-        setStepCompleted(newStepDiv, !newStepDiv.classList.contains("line-through"));
+        setStepCompleted(newStepDiv, newStepDiv.getAttribute("aria-pressed") !== "true");
         
         // Update reset steps button state
         updateResetStepsButtonState(recipeId);
@@ -339,7 +340,7 @@ const { recipe } = Astro.props;
           // Clear from store
           clearSteps(recipeId);
 
-          // Remove line-through from all steps in the UI
+          // Clear completion state from all steps in the UI
           const steps = document.querySelectorAll(".recipe-step");
           steps.forEach((step) => {
             setStepCompleted(step as HTMLElement, false);

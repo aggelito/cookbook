@@ -4,6 +4,7 @@ import { expandIngredientText, flattenIngredients } from "../lib/ingredientRef";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Masthead from '../components/Masthead.astro';
 import Thumbnail from '../components/Thumbnail.astro';
+import { headingSize } from '../utils';
 import { artwork } from '../lib/artwork';
 
 const recipes = (await getCollection("recipes")).sort((a, b) => {
@@ -69,32 +70,89 @@ const getDietaryFilters = (recipe: (typeof recipes)[number]) => {
     .join("|");
 };
 
-const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.find(recipe => artwork(recipe.id));
+const pageSize = 20;
+const picks = recipes.map(({ id, data }) => ({
+  href: `/recipes/${id}/`,
+  title: data.title,
+  size: headingSize(data.title),
+  intro: data.description?.match(/^[^.!?]+[.!?]?/)?.[0] ?? '',
+  image: artwork(id),
+  meta: `${data.estimatedTime} min · ${data.basePortions} ${data.basePortions === 1 ? 'portion' : 'portioner'}`,
+})).filter(pick => pick.image);
+const featured = picks[0];
 ---
 <BaseLayout title="Kokboken">
   <Masthead count={recipes.length} />
   <main>
     {featured && (
-      <section class="bg-base-200">
+      <section id="featured" class="bg-base-200" data-picks={JSON.stringify(picks)}>
+        <div class="wrap flex items-center gap-3 pt-6 text-primary">
+          <p class="eyebrow">Slumpat recept</p>
+          <button type="button" hidden aria-label="Slumpa nytt recept" title="Slumpa nytt recept"
+            class="btn btn-circle btn-ghost size-11 bg-primary/10 text-primary hover:bg-primary/20">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" transform="rotate(-12)">
+              <rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2" />
+              <circle cx="8" cy="8" r="1.5"/><circle cx="16" cy="8" r="1.5"/>
+              <circle cx="12" cy="12" r="1.5"/>
+              <circle cx="8" cy="16" r="1.5"/><circle cx="16" cy="16" r="1.5"/>
+            </svg>
+          </button>
+        </div>
         <div class="wrap spread">
           <div>
-            <p class="eyebrow text-primary">Utvalt recept</p>
-            <h1>{featured.data.title}</h1>
-            <p class="intro">{featured.data.description?.match(/^[^.!?]+[.!?]?/)?.[0]}</p>
+            <h1 data-size={featured.size} aria-live="polite" aria-atomic="true">{featured.title}</h1>
+            <p class="intro">{featured.intro}</p>
           </div>
-          {artwork(featured.id) && <img class="dish" width="560" height="360" src={artwork(featured.id)} alt="" />}
+          {featured.image && <img class="dish" width="560" height="360" src={featured.image} alt="" />}
           <div class="actions">
-            <a data-cookbook class="btn btn-primary" href={`/recipes/${featured.id}/`}>Visa recept</a>
-            <span class="font-bold">{featured.data.estimatedTime} min · {featured.data.basePortions} portioner</span>
+            <a data-cookbook class="btn btn-primary" href={featured.href}>Visa recept</a>
+            <span class="font-bold">{featured.meta}</span>
           </div>
         </div>
       </section>
     )}
+    <script is:inline data-astro-rerun>
+      (() => {
+        const section = document.getElementById('featured');
+        if (!section) return;
+        const picks = JSON.parse(section.dataset.picks);
+        if (picks.length < 2) return;
+        const button = section.querySelector('button');
+        const link = section.querySelector('a');
+        let current = -1;
+
+        function roll() {
+          // After the first draw, skip the current index without retrying.
+          const count = current < 0 ? picks.length : picks.length - 1;
+          const index = Math.floor(Math.random() * count);
+          current = current >= 0 && index >= current ? index + 1 : index;
+          const pick = picks[current];
+          const heading = section.querySelector('h1');
+          heading.textContent = pick.title;
+          heading.dataset.size = pick.size;
+          section.querySelector('.intro').textContent = pick.intro;
+          section.querySelector('.actions span').textContent = pick.meta;
+          link.pathname = pick.href;
+          section.querySelector('.dish')?.remove();
+          if (pick.image) {
+            const image = new Image(560, 360);
+            image.className = 'dish';
+            image.alt = '';
+            image.src = pick.image;
+            link.parentElement.before(image);
+          }
+        }
+
+        roll();
+        button.hidden = false;
+        button.onclick = roll;
+      })();
+    </script>
     <section id="register" class="wrap py-9">
     <form id="recipe-filters">
       <div class="flex flex-wrap items-center justify-between gap-5">
       <h2 class="text-4xl sm:text-5xl">Alla recept</h2>
-      <label class="input input-lg w-full max-w-xl rounded-full border-0 bg-base-content/5 text-base shadow-none">
+      <label class="input input-lg w-full lg:max-w-xl rounded-full border-0 bg-base-content/5 text-base shadow-none">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           fill="none"
@@ -113,37 +171,37 @@ const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.fi
         <input
           id="site-search"
           type="search"
-          class="grow"
-          placeholder="Sök efter recept eller ingrediens"
+          class="min-w-0 grow placeholder:text-base-content/65 placeholder:opacity-100"
+          placeholder="Sök recept eller ingrediens"
           autocomplete="off"
           aria-label="Sök recept"
         />
       </label>
       </div>
 
-      <div class="mt-6 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap">
-        <label class="min-w-0 sm:last:ml-auto">
+      <div class="mt-4 grid grid-cols-2 gap-3 md:grid-cols-4 lg:flex">
+        <label class="min-w-0 lg:last:ml-auto">
           <span class="sr-only">Tagg</span>
-          <select id="tag-filter" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none sm:w-44" aria-label="Filtrera på tagg">
+          <select id="tag-filter" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none lg:w-44" aria-label="Filtrera på tagg">
             <option value="">Alla taggar</option>
             {tags.map((tag) => <option value={tag}>{tag}</option>)}
           </select>
         </label>
 
-        <label class="min-w-0 sm:last:ml-auto">
+        <label class="min-w-0 lg:last:ml-auto">
           <span class="sr-only">Tid</span>
-          <select id="time-filter" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none sm:w-44" aria-label="Filtrera på tid">
+          <select id="time-filter" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none lg:w-44" aria-label="Filtrera på tid">
             <option value="">Alla tider</option>
-            <option value="30">Högst 30 min</option>
-            <option value="45">Högst 45 min</option>
-            <option value="60">Högst 60 min</option>
-            <option value="120">Högst 2 timmar</option>
+            <option value="30">Max 30 min</option>
+            <option value="45">Max 45 min</option>
+            <option value="60">Max 60 min</option>
+            <option value="120">Max 2 tim</option>
           </select>
         </label>
 
-        <label class="min-w-0 sm:last:ml-auto">
+        <label class="min-w-0 lg:last:ml-auto">
           <span class="sr-only">Kost</span>
-          <select id="dietary-filter" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none sm:w-44" aria-label="Filtrera på kost">
+          <select id="dietary-filter" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none lg:w-44" aria-label="Filtrera på kost">
             <option value="">Alla kostval</option>
             <option value="vegetarian">Vegetariskt</option>
             <option value="vegan">Veganskt</option>
@@ -151,12 +209,12 @@ const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.fi
           </select>
         </label>
 
-        <label class="min-w-0 sm:last:ml-auto">
+        <label class="min-w-0 lg:last:ml-auto">
           <span class="sr-only">Sortera</span>
-          <select id="sort-order" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none sm:w-44" aria-label="Sortera recept">
+          <select id="sort-order" class="select w-full rounded-full border-0 bg-base-content/5 text-base shadow-none lg:w-44" aria-label="Sortera recept">
             <option value="title">Namn A–Ö</option>
             <option value="time">Kortast tid</option>
-            <option value="rating">Högst betyg</option>
+            <option value="rating">Max betyg</option>
           </select>
         </label>
       </div>
@@ -193,13 +251,41 @@ const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.fi
               <Thumbnail id={recipe.id} />
               <h3 class="group-hover:text-primary">{recipe.data.title}</h3>
               <span class="tags">{recipe.data.tags.join('  /  ')}</span>
-              <span class="font-bold">{recipe.data.estimatedTime} min {(recipe.data.rating ?? 0) > 0 && ` · ★ ${recipe.data.rating}`}</span>
-              <span class="hidden text-2xl text-primary lg:block" aria-hidden="true">→</span>
+              <span class="row-meta">
+                {recipe.data.rating != null && recipe.data.rating > 0 && (
+                  <span class="score">
+                    <svg aria-hidden="true" class="text-primary" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5">
+                      <path d="m12 2 3 6.5 7 1-5.1 5 .9 7-5.8-3.3-5.8 3.3.9-7-5.1-5 7-1Z" />
+                    </svg>
+                    <span class="sr-only">Betyg: </span>
+                    {recipe.data.rating.toLocaleString('sv-SE', { minimumFractionDigits: 1 })}
+                    <span class="sr-only"> av 5</span>
+                  </span>
+                )}
+                <span class="duration">{recipe.data.estimatedTime} min</span>
+              </span>
             </a>
           </li>
         ))
       }
     </ul>
+    <nav id="pagination" data-size={pageSize} aria-label="Receptsidor" hidden>
+      <button type="button" class="btn btn-ghost btn-circle size-11" id="prev-page" aria-label="Föregående sida">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 5l-7 7 7 7" />
+        </svg>
+      </button>
+      {Array.from({ length: Math.ceil(recipes.length / pageSize) }, (_, index) => (
+        <button type="button" class="btn btn-ghost btn-circle size-11" data-page aria-label={`Sida ${index + 1}`}>
+          {index + 1}
+        </button>
+      ))}
+      <button type="button" class="btn btn-ghost btn-circle size-11" id="next-page" aria-label="Nästa sida">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+    </nav>
     <a class="mt-8 inline-block text-primary" href="/rss.xml">Prenumerera via RSS</a>
     </section>
   </main>
@@ -217,6 +303,7 @@ const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.fi
       const resetButton = document.querySelector<HTMLButtonElement>("#reset-filters");
       const resultCount = document.querySelector<HTMLElement>("#result-count");
       const emptyState = document.querySelector<HTMLElement>("#filter-empty");
+      const pagination = document.querySelector<HTMLElement>("#pagination");
       const recipeGrid = document.querySelector<HTMLUListElement>("#recipe-grid");
 
       if (
@@ -230,6 +317,7 @@ const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.fi
         !resultCount ||
         !emptyState ||
         !recipeGrid ||
+        !pagination ||
         form.dataset.initialized
       ) {
         return;
@@ -238,7 +326,17 @@ const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.fi
       form.dataset.initialized = "true";
       const cards = Array.from(recipeGrid.querySelectorAll<HTMLElement>("[data-recipe-card]"));
 
-      const applyFilters = () => {
+      const pageSize = Number(pagination.dataset.size);
+      const previous = pagination.querySelector<HTMLButtonElement>('#prev-page');
+      const next = pagination.querySelector<HTMLButtonElement>('#next-page');
+      if (!previous || !next) return;
+      const pages = Array.from(pagination.querySelectorAll<HTMLButtonElement>('button[data-page]'));
+      let currentPage = 1;
+      const controls = [searchInput, tagFilter, timeFilter, dietaryFilter, sortOrder];
+      const saved = history.state?.recipeRegister;
+      if (saved) controls.forEach((field, index) => field.value = saved.values[index]);
+
+      const applyFilters = (requestedPage = 1) => {
         const terms = normalize(searchInput.value).split(/\s+/).filter(Boolean);
         const selectedTag = tagFilter.value;
         const maxTime = timeFilter.value ? Number(timeFilter.value) : Number.POSITIVE_INFINITY;
@@ -257,19 +355,18 @@ const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.fi
           return (a.dataset.title ?? "").localeCompare(b.dataset.title ?? "", "sv");
         });
 
-        let visibleCount = 0;
+        const matches: HTMLElement[] = [];
         sortedCards.forEach((card, index) => {
           const searchText = card.dataset.search ?? "";
           const cardTags = (card.dataset.tags ?? "").split("|");
           const dietary = (card.dataset.dietary ?? "").split("|");
-          const matches =
+          const matched =
             terms.every((term) => searchText.includes(term)) &&
             (!selectedTag || cardTags.includes(selectedTag)) &&
             Number(card.dataset.time) <= maxTime &&
             (!selectedDietary || dietary.includes(selectedDietary));
 
-          card.hidden = !matches;
-          if (matches) visibleCount += 1;
+          if (matched) matches.push(card);
           // A change on search blur can occur between pointerdown and click.
           if (recipeGrid.children[index] !== card) {
             recipeGrid.insertBefore(card, recipeGrid.children[index] ?? null);
@@ -279,20 +376,48 @@ const featured = recipes.find(recipe => recipe.id === 'shakshuka') ?? recipes.fi
         const hasActiveFilters = Boolean(
           searchInput.value || selectedTag || timeFilter.value || selectedDietary || sortOrder.value !== "title",
         );
-        resultCount.textContent = `Visar ${visibleCount} av ${cards.length} recept`;
+        const count = matches.length;
+        const pageCount = Math.ceil(count / pageSize);
+        const page = Math.max(1, Math.min(requestedPage, pageCount));
+        const start = (page - 1) * pageSize;
+        const visible = new Set(matches.slice(start, start + pageSize));
+        cards.forEach(card => card.hidden = !visible.has(card));
+        currentPage = page;
+        previous.disabled = page <= 1;
+        next.disabled = page >= pageCount;
+        pagination.hidden = pageCount <= 1;
+        pages.forEach((button, index) => {
+          button.hidden = index >= pageCount;
+          if (index + 1 === page) button.setAttribute('aria-current', 'page');
+          else button.removeAttribute('aria-current');
+        });
+        resultCount.textContent = pageCount > 1
+          ? `Visar ${start + 1}–${start + visible.size} av ${count} recept`
+          : `${count} recept`;
         resetButton.classList.toggle("hidden", !hasActiveFilters);
-        emptyState.classList.toggle("hidden", visibleCount > 0);
-        recipeGrid.classList.toggle("hidden", visibleCount === 0);
+        emptyState.classList.toggle("hidden", count > 0);
+        recipeGrid.classList.toggle("hidden", count === 0);
+        history.replaceState({ ...history.state, recipeRegister: {
+          page, values: controls.map(field => field.value),
+        } }, '');
       };
 
-      form.addEventListener("input", applyFilters);
-      form.addEventListener("change", applyFilters);
+      const goToPage = (page: number) => {
+        applyFilters(page);
+        recipeGrid.querySelector<HTMLAnchorElement>('li:not([hidden]) a')?.focus({ preventScroll: true });
+        form.scrollIntoView({ block: 'start' });
+      };
+      previous.addEventListener('click', () => goToPage(currentPage - 1));
+      next.addEventListener('click', () => goToPage(currentPage + 1));
+      pages.forEach((button, index) => button.addEventListener('click', () => goToPage(index + 1)));
+      form.addEventListener("input", () => applyFilters());
+      form.addEventListener("change", () => applyFilters());
       form.addEventListener("submit", (event) => {
         event.preventDefault();
         applyFilters();
       });
       form.addEventListener("reset", () => window.setTimeout(applyFilters));
-      applyFilters();
+      applyFilters(saved?.page);
     };
 
     initializeFilters();

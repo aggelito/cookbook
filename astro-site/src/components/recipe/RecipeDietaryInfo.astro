@@ -25,11 +25,11 @@ const items = dietaryInfo ? [
     dietaryInfo && (
       <div class="border-t border-base-300 pt-6">
         <div class="space-y-4">
-          <h2 class="m-0 text-2xl text-base-content">{t("recipe.dietaryInfo")}</h2>
-          <ul class="m-0 flex flex-wrap gap-2 p-0">
+          <h2 class="text-2xl text-base-content">{t("recipe.dietaryInfo")}</h2>
+          <ul class="flex flex-wrap gap-2 p-0">
             {items.map(([label, enabled]) => (
               <li class="list-none">
-                <span class:list={["badge py-3", enabled ? "badge-success" : "badge-outline text-base-content/75"]}>
+                <span class:list={["badge border-0 py-3.5", enabled ? "badge-soft badge-success" : "bg-base-content/5 text-base-content/80"]}>
                   {label} {enabled ? t("common.yes") : t("common.no")}
                 </span>
               </li>
