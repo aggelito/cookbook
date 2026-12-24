@@ -96,6 +96,11 @@ These instructions apply to every contributor. No Hermes skill, Penpot session o
 image service is required. For each new recipe, include a matching illustration unless the
 user explicitly asks for text only. Existing unillustrated recipes may be migrated separately.
 
+Draw new and redrawn illustrations with OpenRouter model `openai/gpt-6.3-astra`, not with
+the session's chat model. Astra writes only `illustrations/recipes/<slug>.mjs`. It returns
+text, so do not set `image_gen.model` to it and do not send the dish through a pixel image
+service. Generate and check the SVG with the commands below.
+
 1. Read `illustrations/STYLE.md` and the recipe. Compare with the approved SVGs in
    `astro-site/public/illustrations/`. Pick a distinctive silhouette and real ingredients.
 2. Match the Markdown filename exactly: `content/recipes/<slug>.md` pairs with
