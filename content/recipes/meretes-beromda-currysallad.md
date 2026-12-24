@@ -1,6 +1,6 @@
 ---
 pubDate: "2026-12-24T10:43:05+01:00"
-updated: "2026-12-24T10:43:05+01:00"
+updated: "2026-12-24T10:56:53+01:00"
 
 title: "Meretes berömda currysallad"
 basePortions: 8
@@ -12,9 +12,10 @@ tags:
 rating: 0
 description: >-
   Gul currysallad med majonnäs, hackad ansjovis och hårdkokt ägg,
-  garnerad med vit sparris och äten på kavring. Familjerecept som
-  mamma sparat, döpt efter faster Merete. Troligen farmor Ingas.
-  Åtta portioner som pålägg, inte en hel middag.
+  garnerad med vit sparris och äten på kavring. Familjens
+  julklassiker, sparad av mamma och döpt efter faster Merete.
+  Troligen farmor Ingas. Åtta portioner som pålägg, inte en hel
+  middag.
 ingredients:
   - name: "Ägg"
     amount: 4
